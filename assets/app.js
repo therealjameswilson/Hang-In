@@ -339,9 +339,9 @@
               </a>
               ${
                 record.pdfUrl
-                  ? `<a class="link-button secondary" href="${escapeHtml(record.pdfUrl)}" target="_blank" rel="noreferrer">
+                  ? `<a class="link-button secondary" href="${escapeHtml(record.pdfUrl.replace('https://s3.amazonaws.com/NARAprodstorage/lz/', 'https://catalog.archives.gov/medialz/'))}" target="_blank" rel="noreferrer">
                       <i data-lucide="file-text" aria-hidden="true"></i>
-                      <span>PDF</span>
+                      <span>Folder PDF</span>
                     </a>`
                   : ""
               }
@@ -509,9 +509,9 @@
         </a>
         ${
           record.pdfUrl
-            ? `<a class="link-button secondary" href="${escapeHtml(record.pdfUrl)}" target="_blank" rel="noreferrer">
+            ? `<a class="link-button secondary" href="${escapeHtml(record.pdfUrl.replace('https://s3.amazonaws.com/NARAprodstorage/lz/', 'https://catalog.archives.gov/medialz/'))}" target="_blank" rel="noreferrer">
                 <i data-lucide="file-text" aria-hidden="true"></i>
-                <span>PDF</span>
+                <span>Folder PDF</span>
               </a>`
             : ""
         }
