@@ -1,4 +1,6 @@
 (function () {
+  // Verified standalone PDF extracts; original folder links remain on each record.
+  const standalonePdfs = Object.freeze({ "nara-470417446-direct-supplement-press-release-remarks-kit-bond-fundraiser-st-louis": "assets/documents/1991-11-13-bush-kit-bond-fundraiser.pdf" });
   const folderData = window.HANG_IN_DAILY_FILES;
   const documentData = window.HANG_IN_SEEN_DOCUMENTS;
   const records = documentData?.documents?.length ? documentData.documents : folderData?.records || [];
@@ -337,6 +339,7 @@
                 <i data-lucide="external-link" aria-hidden="true"></i>
                 <span>Catalog</span>
               </a>
+              ${standalonePdfs[record.id] ? `<a class="link-button secondary" href="${escapeHtml(standalonePdfs[record.id])}" target="_blank" rel="noreferrer">Document PDF</a>` : ""}
               ${
                 record.pdfUrl
                   ? `<a class="link-button secondary" href="${escapeHtml(record.pdfUrl.replace('https://s3.amazonaws.com/NARAprodstorage/lz/', 'https://catalog.archives.gov/medialz/'))}" target="_blank" rel="noreferrer">
@@ -507,7 +510,8 @@
           <i data-lucide="search" aria-hidden="true"></i>
           <span>Bush Search</span>
         </a>
-        ${
+        ${standalonePdfs[record.id] ? `<a class="link-button secondary" href="${escapeHtml(standalonePdfs[record.id])}" target="_blank" rel="noreferrer">Document PDF</a>` : ""}
+              ${
           record.pdfUrl
             ? `<a class="link-button secondary" href="${escapeHtml(record.pdfUrl.replace('https://s3.amazonaws.com/NARAprodstorage/lz/', 'https://catalog.archives.gov/medialz/'))}" target="_blank" rel="noreferrer">
                 <i data-lucide="file-text" aria-hidden="true"></i>
