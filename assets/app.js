@@ -1,6 +1,6 @@
 (function () {
   // Verified standalone PDF extracts; original folder links remain on each record.
-  const standalonePdfs = Object.freeze({ "nara-470417446-direct-supplement-press-release-remarks-kit-bond-fundraiser-st-louis": "assets/documents/1991-11-13-bush-kit-bond-fundraiser.pdf" });
+  const standalonePdfs = Object.freeze({ "nara-470417446-direct-supplement-press-release-remarks-kit-bond-fundraiser-st-louis": "assets/documents/1991-11-13-bush-kit-bond-fundraiser.pdf", "nara-470417863-direct-supplement-proclamation-year-reconciliation-american-indians-non-indians": "assets/documents/1992-06-23-year-of-reconciliation.pdf", "nara-470417863-direct-supplement-proclamation-national-scleroderma-awareness-month-1992": "assets/documents/1992-06-23-scleroderma-awareness-month.pdf" });
   const folderData = window.HANG_IN_DAILY_FILES;
   const documentData = window.HANG_IN_SEEN_DOCUMENTS;
   const records = documentData?.documents?.length ? documentData.documents : folderData?.records || [];
