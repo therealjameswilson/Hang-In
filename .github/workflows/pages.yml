@@ -41,6 +41,6 @@ jobs:
         with:
           path: _site
 
-      - name: Deploy to GitHub Pages
+      # Pages may not list a just-finalized artifact immediately.\n      - name: Wait for Pages artifact indexing\n        run: sleep 15\n\n      - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
