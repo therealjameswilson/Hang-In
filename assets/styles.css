@@ -643,6 +643,33 @@ select {
   line-height: 1.55;
 }
 
+.chapter-epigraph {
+  max-width: 1240px;
+  margin: 1rem auto 0;
+  scroll-margin-top: 6rem;
+}
+
+.chapter-epigraph figure {
+  margin: 0;
+}
+
+.chapter-epigraph blockquote {
+  margin: 0 0 0.65rem;
+  font: italic 1.3rem Georgia, "Times New Roman", serif;
+}
+
+.chapter-epigraph figcaption {
+  max-width: 72ch;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.chapter-epigraph a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .chapter-count {
   display: flex;
   align-items: center;
