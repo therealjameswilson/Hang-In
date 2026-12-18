@@ -1,0 +1,28 @@
+[
+  {
+    "path": "assets/documents/1992-10-30-st-louis-october30-arrival-remarks.pdf",
+    "id": "ppp-1992-book2-st-louis-october30-arrival-remarks",
+    "first": 2097,
+    "last": 2097,
+    "title": "Remarks on Arrival in St. Louis, Missouri",
+    "slug": "2097",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2097.htm",
+    "sha256": "d1ca58b08a116be40fb5a5f8a8242b1f732d7fc856d8399df1f0d94703d84ede",
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/3876da56efd6dd2e2191ae06acccbed80a67a3cd/assets/documents/1992-10-30-st-louis-october30-arrival-remarks.pdf"
+  },
+  {
+    "path": "assets/documents/1992-10-30-st-louis-october30-rally-remarks.pdf",
+    "id": "ppp-1992-book2-st-louis-october30-rally-remarks",
+    "first": 2097,
+    "last": 2101,
+    "title": "Remarks at a Rally in St. Louis",
+    "slug": "2097-2",
+    "status": "full",
+    "pages": 5,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2097-2.htm",
+    "sha256": "d3d19e5fd0c221ee6032766999584fa8043c680c8c0987b113d5cf70ae4e36b7",
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/3876da56efd6dd2e2191ae06acccbed80a67a3cd/assets/documents/1992-10-30-st-louis-october30-rally-remarks.pdf"
+  }
+]
