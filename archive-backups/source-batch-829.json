@@ -1,0 +1,20 @@
+[
+  {
+    "path": "assets/documents/1992-09-01-white-house-florida-schools-disaster-relief.pdf",
+    "id": "ppp-1992-book2-florida-schools-disaster-relief",
+    "first": 1458,
+    "last": 1458,
+    "title": "White House Statement on Additional Disaster Relief for Florida Schools",
+    "slug": "1458-2",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1458-2.htm",
+    "sha256": "b97083cffb55e08b00ab21a02ac2823684272c155d2c21e662d8daff14217793",
+    "bytes": 146373,
+    "official_pdf_extent": [
+      1,
+      1
+    ],
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/d994912e210b5b598e760ef37cfdcca8a30bccbf/assets/documents/1992-09-01-white-house-florida-schools-disaster-relief.pdf"
+  }
+]
