@@ -1,0 +1,56 @@
+[
+  {
+    "path": "assets/documents/1991-04-15-fitzwater-bentsen-fast-track.pdf",
+    "id": "ppp-1991-book1-fitzwater-bentsen-fast-track",
+    "first": 371,
+    "last": 371,
+    "title": "Statement by Press Secretary Fitzwater on the President’s Meeting With Senator Lloyd Bentsen of Texas",
+    "slug": "371",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1991-book1/html/PPP-1991-book1-doc-pg371.htm",
+    "sha256": "b11bc392ce3c21d9641d2c4b9871ca35ed582a34d7179059f26afaadbfe5a8ed",
+    "bytes": 157672,
+    "official_pdf_extent": [
+      1,
+      1
+    ],
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/e09b1c7e1df10004f612e0d5588eaf0ee2f54bd5/assets/documents/1991-04-15-fitzwater-bentsen-fast-track.pdf"
+  },
+  {
+    "path": "assets/documents/1991-05-17-bush-basel-convention-transmittal.pdf",
+    "id": "ppp-1991-book1-bush-basel-convention-transmittal",
+    "first": 523,
+    "last": 523,
+    "title": "Message to the Senate Transmitting the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and Their Disposal",
+    "slug": "523",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1991-book1/html/PPP-1991-book1-doc-pg523.htm",
+    "sha256": "a37ed1bcf4240afd1355e68e6be1c5b7d7d3f9a9fd7b1134b70b283fa3d2fbd2",
+    "bytes": 291740,
+    "official_pdf_extent": [
+      1,
+      1
+    ],
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/e09b1c7e1df10004f612e0d5588eaf0ee2f54bd5/assets/documents/1991-05-17-bush-basel-convention-transmittal.pdf"
+  },
+  {
+    "path": "assets/documents/1991-06-19-fitzwater-rose-garden-trade-agreement.pdf",
+    "id": "ppp-1991-book1-fitzwater-rose-garden-trade-agreement",
+    "first": 700,
+    "last": 700,
+    "title": "Statement by Press Secretary Fitzwater on the Establishment of the Council on Trade and Investment",
+    "slug": "700",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1991-book1/html/PPP-1991-book1-doc-pg700.htm",
+    "sha256": "0b314eb984f35c9cdb43df11c4e2228a652b114273bad73786b2c8cd1900bc76",
+    "bytes": 249080,
+    "official_pdf_extent": [
+      1,
+      1
+    ],
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/e09b1c7e1df10004f612e0d5588eaf0ee2f54bd5/assets/documents/1991-06-19-fitzwater-rose-garden-trade-agreement.pdf"
+  }
+]
