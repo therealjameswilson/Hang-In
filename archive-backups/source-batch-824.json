@@ -1,0 +1,74 @@
+[
+  {
+    "path": "assets/documents/1992-12-15-women-armed-forces-commission-report-transmittal.pdf",
+    "id": "ppp-1992-book2-women-armed-forces-commission-report-transmittal",
+    "first": 2194,
+    "last": 2194,
+    "title": "Letter to Congressional Leaders Transmitting the Report of the Presidential Commission on the Assignment of Women in the Armed Forces",
+    "slug": "2194",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2194.htm",
+    "sha256": "51b7249258b89d92b806d53f88134bd77968d3a2134d709545c5d8585c642f64",
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/0c36488e660999954f214e4ebd9273ce6c56964f/assets/documents/1992-12-15-women-armed-forces-commission-report-transmittal.pdf",
+    "bytes": 87561,
+    "official_pdf_extent": [
+      916,
+      916
+    ]
+  },
+  {
+    "path": "assets/documents/1993-01-15-rubber-thread-imports-ustr-letter.pdf",
+    "id": "ppp-1992-book2-rubber-thread-imports-ustr-letter",
+    "first": 2259,
+    "last": 2259,
+    "title": "Letter to the United States Trade Representative on Rubber Thread Imports",
+    "slug": "2259-2",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2259-2.htm",
+    "sha256": "a52fd2d44d4886477de67b4656a8ae48635a9a69278314701d6c1e56640b3fa7",
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/0c36488e660999954f214e4ebd9273ce6c56964f/assets/documents/1993-01-15-rubber-thread-imports-ustr-letter.pdf",
+    "bytes": 26690,
+    "official_pdf_extent": [
+      981,
+      981
+    ]
+  },
+  {
+    "path": "assets/documents/1993-01-19-lithuania-fishery-agreement-transmittal.pdf",
+    "id": "ppp-1992-book2-lithuania-fishery-agreement-transmittal",
+    "first": 2273,
+    "last": 2273,
+    "title": "Letter to Congressional Leaders Transmitting the Lithuania-United States Fishery Agreement",
+    "slug": "2273-2",
+    "status": "full",
+    "pages": 1,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2273-2.htm",
+    "sha256": "cb9955a7d3246f49a6daa2bcaa84fe7352ef7a6b2f1394c913b9a47b14565b2f",
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/0c36488e660999954f214e4ebd9273ce6c56964f/assets/documents/1993-01-19-lithuania-fishery-agreement-transmittal.pdf",
+    "bytes": 26815,
+    "official_pdf_extent": [
+      995,
+      995
+    ]
+  },
+  {
+    "path": "assets/documents/1993-01-19-argentina-investment-treaty-senate-transmittal.pdf",
+    "id": "ppp-1992-book2-argentina-investment-treaty-senate-transmittal",
+    "first": 2273,
+    "last": 2274,
+    "title": "Message to the Senate Transmitting the Argentina-United States Investment Treaty",
+    "slug": "2273-3",
+    "status": "full",
+    "pages": 2,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2273-3.htm",
+    "sha256": "1cec35064becfaffc02931a25172b3eddfc2a5e2dfcfce87a107f5340cc8321f",
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/0c36488e660999954f214e4ebd9273ce6c56964f/assets/documents/1993-01-19-argentina-investment-treaty-senate-transmittal.pdf",
+    "bytes": 28323,
+    "official_pdf_extent": [
+      995,
+      996
+    ]
+  }
+]
