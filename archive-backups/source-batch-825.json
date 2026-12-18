@@ -1,0 +1,20 @@
+[
+  {
+    "path": "assets/documents/1992-08-15-fitzwater-international-broadcasters.pdf",
+    "id": "ppp-1992-book2-fitzwater-international-broadcasters",
+    "first": 1360,
+    "last": 1361,
+    "title": "Statement by Press Secretary Fitzwater on America’s International Broadcasters",
+    "slug": "1360-2",
+    "status": "full",
+    "pages": 2,
+    "html": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1360-2.htm",
+    "sha256": "4299db74647d92384f1dbf79513674d854a5868150524473aa9b1179bc1db92e",
+    "pinned_pdf": "https://raw.githubusercontent.com/therealjameswilson/Hang-In/26616927c4048a453dcfd207120574b94a74fa6d/assets/documents/1992-08-15-fitzwater-international-broadcasters.pdf",
+    "bytes": 88777,
+    "official_pdf_extent": [
+      82,
+      83
+    ]
+  }
+]
