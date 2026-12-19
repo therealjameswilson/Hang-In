@@ -83,3 +83,5 @@ Standalone extracts from other presidential collections retain the catalog and o
 
 GitHub Pages is deployed by `.github/workflows/pages.yml` from the root of the
 `main` branch.
+
+- [December 1992 U.S.–Chile foreign-assistance debt agreement](https://therealjameswilson.github.io/Hang-In/assets/documents/1992-12-15-us-chile-foreign-assistance-debt.pdf): Treasury’s full signed English facsimile and both appendices, Annex 3, report pp. 30–37; separate from the Bush Presidential Daily Files. [Source and checksum](reports/chile-foreign-assistance-debt-1992-12-15-checksum.tsv).
