@@ -75,6 +75,10 @@ The audit script reads `assets/data/seen-documents.js` and writes
 `reports/coverage-audit.json`, including direct-scan records that still need
 item-by-item review.
 
+## Supplemental archival records
+
+Standalone extracts from other presidential collections retain the catalog and original PDF links, and are not treated as Presidential Daily File folder items. For the July 17, 1991 Lancaster House meeting, the standalone PDF contains the 13 released meeting pages; the NARA copy retains the separate citation marker on scan 14. The [checksum manifest](reports/g7-gorbachev-lancaster-house-1991-07-17-checksum.tsv) identifies both scopes.
+
 ## Publish
 
 GitHub Pages is deployed by `.github/workflows/pages.yml` from the root of the
