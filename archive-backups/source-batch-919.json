@@ -1,0 +1,105 @@
+{
+  "commit": "f785cebc5d768f8f56b084ef5f411ffa61d73546",
+  "tree": "adef6b25882c540b95232eac59a47f60630e8de6",
+  "count": 919,
+  "totalPdfBytes": 61314103,
+  "bytes": 165320,
+  "gitBlob": "074b8e540c5e53e28b3e7b6a07bfe4e0abb265e6",
+  "sha256": "c828fe2c227f2d10b559724de57d6c38ca2f45ca046bee90e1edc929b3e81b69",
+  "pinnedExactPaths": 12,
+  "previousLiveCount": 909,
+  "preservedOriginalFolderLinks": 1028,
+  "change": "Ten independently verified NARA archival White House releases of June and August 1992; prior publication editions remain separate.",
+  "records": [
+    {
+      "id": "nara-470417851-direct-supplement-trade-relations-agreement-russia-release",
+      "path": "assets/documents/1992-06-17-us-russia-trade-relations-agreement-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "89",
+      "sha256": "ba182f8b3c077d9136bb3745728d611a120dccbd0479778c694719eca80b2a7e",
+      "size": 34122,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-eximbank-operations-russia-release",
+      "path": "assets/documents/1992-06-17-eximbank-operations-russia-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "90",
+      "sha256": "7184dccadaeb1eb5d8d827e1439185eb45609b8960946eaf9abfb598e1b17c91",
+      "size": 28273,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-opening-us-russian-consulates-release",
+      "path": "assets/documents/1992-06-17-us-russian-consulates-vladivostok-seattle-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "95",
+      "sha256": "02355096dd40b410ed89e0352f3c6594ebb505e6cdb3b829cf1825638ba9bdb4",
+      "size": 29849,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417856-direct-supplement-new-mexico-disaster-declaration-release",
+      "path": "assets/documents/1992-06-19-new-mexico-major-disaster-declaration-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "84",
+      "sha256": "ab291ff43d77a35ba31ee43024d3ae908ab10f90b8fd08b4dc9676dd3d70c688",
+      "size": 28824,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90690-003.pdf"
+    },
+    {
+      "id": "nara-470417856-direct-supplement-statement-signing-los-padres-condor-range-act",
+      "path": "assets/documents/1992-06-19-los-padres-condor-range-river-protection-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "95",
+      "sha256": "de8126f2e1945cd02e140e4adbf4826b7c89bc455f0c032fb514154a7bb10ab8",
+      "size": 44491,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90690-003.pdf"
+    },
+    {
+      "id": "nara-470417878-direct-supplement-statement-balanced-budget-amendment-june-30-1992",
+      "path": "assets/documents/1992-06-30-balanced-budget-amendment-statement-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "12",
+      "sha256": "fe9e0a44352c9ce73d6631a4566fe57adeaf487ac37b8153186a71d1e054e091",
+      "size": 21214,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90693-004.pdf"
+    },
+    {
+      "id": "nara-470417957-direct-supplement-saint-vincents-center-point-of-light-release",
+      "path": "assets/documents/1992-08-05-saint-vincents-center-point-of-light-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "6",
+      "sha256": "666f90129fa326b9dfd3e2db7b167d5fd5e995ba5652f53cd432f565d98065e7",
+      "size": 38687,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90704-003.pdf"
+    },
+    {
+      "id": "nara-470417970-direct-supplement-bill-signing-release-zuni-catawba",
+      "path": "assets/documents/1992-08-11-zuni-watershed-catawba-claims-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "13",
+      "sha256": "11f802aebcf10de0bee76eaf6bfba22b2a0e441179bf814d16e12d4c1ee86e67",
+      "size": 8614,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90705-009.pdf"
+    },
+    {
+      "id": "nara-470418010-direct-supplement-statement-sentencing-commission-members",
+      "path": "assets/documents/1992-08-26-us-sentencing-commission-terms-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "20",
+      "sha256": "df895286f6b16927ba42b75604869d9fe3c74108de9715cae086bfb240a2f3f2",
+      "size": 23311,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90711-002.pdf"
+    },
+    {
+      "id": "nara-470418010-direct-supplement-statement-albania-most-favored-nation-status",
+      "path": "assets/documents/1992-08-26-albania-most-favored-nation-status-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "21",
+      "sha256": "f6b5a3651b5e286a89bd72aa9f0ef301334218bf4a6763e95a768c950b25322b",
+      "size": 27168,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90711-002.pdf"
+    }
+  ]
+}
