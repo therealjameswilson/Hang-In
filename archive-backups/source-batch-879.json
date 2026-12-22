@@ -1,0 +1,13 @@
+{
+  "commit": "67912742af2f9c035b2e1b56a034e04e1bb1e50c",
+  "tree": "9339ecefbd02637fdb0c95e1a8078d3fa37ef3d9",
+  "count": 879,
+  "totalPdfBytes": 59070105,
+  "bytes": 157517,
+  "gitBlob": "5a68e7e1971b784f369db433d182956397bad4ea",
+  "sha256": "d03da8e3bd340159e34ca13af0e429f7afe0fa31c82768ab334afe0ec35cd5b8",
+  "pinnedExactPaths": 12,
+  "scope": "Exactly 879 indexed standalone public PDFs from this publishing commit. Original archival folders are not mirrored.",
+  "site": "https://therealjameswilson.github.io/Hang-In/",
+  "batchManifest": "assets/documents/1992-10-14-27-ten-archives-extracts-checksums.tsv"
+}
