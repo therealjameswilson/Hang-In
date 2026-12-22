@@ -1,0 +1,105 @@
+{
+  "commit": "e656b59be0f6aa006a8aeba25df6d289fc0e9e0b",
+  "tree": "41e8b0292786cd6de6ea954369e77fa38f28633f",
+  "count": 889,
+  "totalPdfBytes": 59564056,
+  "bytes": 159426,
+  "gitBlob": "68507875691106907f75dd48a6e272c543c95a3a",
+  "sha256": "575e812559bec45b5ec6f60e8d4dd134cda611fb04c5ee98aa2a045d9aadb50a",
+  "pinnedExactPaths": 12,
+  "previousLiveCount": 879,
+  "preservedOriginalFolderLinks": 1028,
+  "change": "Ten independently verified NARA archival White House releases and memoranda; different publication formats remain separately identified.",
+  "records": [
+    {
+      "id": "nara-470418129-direct-supplement-daily-point-of-light-center-parenting-excellence",
+      "path": "assets/documents/1992-10-14-point-of-light-center-parenting-excellence-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "72",
+      "sha256": "86e1fbcdc6a0f426de400c17522648f1ba7bf240d5ac17d5b9cd925199f43b43",
+      "size": 31060,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90727-007.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-statement-child-custody-domestic-violence-hr-1253",
+      "path": "assets/documents/1992-10-27-child-custody-domestic-violence-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "64",
+      "sha256": "ec61cf51d98f6f3250b79308083dbb16f0f76edbb0fef6eb81ba8924b7a33ab9",
+      "size": 27875,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-daily-point-of-light-san-diego-rescue-mission",
+      "path": "assets/documents/1992-10-27-point-of-light-san-diego-rescue-mission-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "69",
+      "sha256": "1b5c23d5f1ef413201497a058713237890751aa7e868ff5eee767e4f1e86dfdb",
+      "size": 35929,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-harold-shapiro-pcast-vice-chairman-designation",
+      "path": "assets/documents/1992-10-27-harold-shapiro-pcast-vice-chair-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "70",
+      "sha256": "54e542d1cc7eb028b732fd93c36a92b84899bfc0488a4e886b8721239e3bdf6b",
+      "size": 10231,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-statement-international-dolphin-conservation-act",
+      "path": "assets/documents/1992-10-26-dolphin-conservation-act-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "71",
+      "sha256": "7a2e2afd52aee3b3ebe6c783634090b121f12f7ae15d37ad4790d1cf567365ca",
+      "size": 15449,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-signed-legislation-list-october-27-1992",
+      "path": "assets/documents/1992-10-27-signed-legislation-list-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "73",
+      "sha256": "14b1e4e555cb31eb23a6178061bcfa05a53601fca02de53582071f66f56144a4",
+      "size": 32400,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-signed-legislation-list-fire-administration-fallen-firefighters",
+      "path": "assets/documents/1992-10-27-fire-administration-and-firefighters-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "74",
+      "sha256": "98d38980fa91c7fb8bb6a62fd3e6119d251548f71b892cd60daca9dd366d07e5",
+      "size": 12058,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-memorandum-disapproval-lynn-historic-sites-hr-2859",
+      "path": "assets/documents/1992-10-26-lynn-historic-sites-disapproval-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "75",
+      "sha256": "06f5a9b897090ab945ae06279e76d5b67655fe966f5228e2d54017bdee7b4b46",
+      "size": 38418,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-memorandum-disapproval-revere-beach-hr-2109",
+      "path": "assets/documents/1992-10-27-revere-beach-disapproval-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "78",
+      "sha256": "cd1c5ee1e4b3dc0928f3755dab6d9df36aac7d30e74ceee94594fa3feea88981",
+      "size": 38051,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    },
+    {
+      "id": "nara-470418156-direct-supplement-paducah-welcome-remarks",
+      "path": "assets/documents/1992-10-27-paducah-welcome-remarks-nara-release.pdf",
+      "pages": 5,
+      "physicalPages": "79\u201383",
+      "sha256": "3e04dba003cb1b24c35eab00cc8d9d73b8ddc0a3524778e386a179617aee9440",
+      "size": 252480,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90731-004.pdf"
+    }
+  ]
+}
