@@ -1,0 +1,105 @@
+{
+  "commit": "c1e908a96c52e8e0e0b689ba7505e817fe759a09",
+  "tree": "3b6f7f22227123b79c8596b2882be3e360394661",
+  "count": 899,
+  "totalPdfBytes": 60400636,
+  "bytes": 161405,
+  "gitBlob": "2a81cdc57076d87f3a025b78e529da13d3c2f510",
+  "sha256": "806695aac3f42029fc039e7efe25ae6a626308e514c1a94a44c2c511b2af2921",
+  "pinnedExactPaths": 12,
+  "previousLiveCount": 889,
+  "preservedOriginalFolderLinks": 1028,
+  "change": "Ten independently verified NARA archival White House releases of August and October 1992; prior publication editions remain separate.",
+  "records": [
+    {
+      "id": "nara-470417953-direct-supplement-presidential-determination-92-37-haitian-refugees",
+      "path": "assets/documents/1992-08-03-haitian-refugee-assistance-determination-92-37-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "38",
+      "sha256": "b93b349a3b9689110b4a7c37546d1497bf0eac18e9fbadf763d568b568d3e215",
+      "size": 15775,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf"
+    },
+    {
+      "id": "nara-470417953-direct-supplement-bill-signing-release-s2938-capitol-grounds",
+      "path": "assets/documents/1992-08-04-capitol-grounds-signing-s2938-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "39",
+      "sha256": "5497f871225cd5c97a788dd9c581e43f0877fc7c8ab8be37fa753c96213453c5",
+      "size": 6151,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf"
+    },
+    {
+      "id": "nara-470417953-direct-supplement-statement-president-child-care-rules",
+      "path": "assets/documents/1992-08-04-parental-choice-child-care-rules-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "46",
+      "sha256": "799281c0efb9a6d35c0f86668547d34e109b2c2caff47ed4ae85d2e7dea21d33",
+      "size": 20552,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf"
+    },
+    {
+      "id": "nara-470417953-direct-supplement-bill-signing-release-hr479-national-trails",
+      "path": "assets/documents/1992-08-04-pony-express-california-trails-signing-hr479-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "48",
+      "sha256": "33408a047c49c83923c0f97abb4c98f2b983484292375fa2967aa900c874f55d",
+      "size": 6877,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf"
+    },
+    {
+      "id": "nara-470418148-direct-supplement-emergency-appropriations-andrew-iniki-omar-release",
+      "path": "assets/documents/1992-10-23-emergency-appropriations-andrew-iniki-omar-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "40",
+      "sha256": "62097d77e404e980e4f3120e0d8d920f2db0638639dd8e9e00a65393b5ed8f07",
+      "size": 371445,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-002.pdf"
+    },
+    {
+      "id": "nara-470418148-direct-supplement-canada-free-trade-rules-of-origin-letter-text",
+      "path": "assets/documents/1992-10-23-canada-free-trade-rules-of-origin-congress-letter-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "46",
+      "sha256": "8db2a5391e2e001a6fefe8e3cfd3aa69eee1587e4f697b918c059b1d26645e4f",
+      "size": 11821,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-002.pdf"
+    },
+    {
+      "id": "nara-470418148-direct-supplement-depository-institutions-disaster-relief-act-statement",
+      "path": "assets/documents/1992-10-23-depository-institutions-disaster-relief-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "48",
+      "sha256": "71e7292da793dce39320120b0a8f37348f8580b548f46aca7805a540c0287634",
+      "size": 28254,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-002.pdf"
+    },
+    {
+      "id": "nara-470418148-direct-supplement-asian-pacific-american-heritage-month-statement",
+      "path": "assets/documents/1992-10-23-asian-pacific-american-heritage-month-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "49",
+      "sha256": "9be9095ef5a2ef611bc37ea53a0bf61991c04ad745e0a71ec0ec05afe020af76",
+      "size": 225421,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-002.pdf"
+    },
+    {
+      "id": "nara-470418148-direct-supplement-open-bidding-construction-projects-executive-order",
+      "path": "assets/documents/1992-10-23-executive-order-12818-open-bidding-nara-release.pdf",
+      "pages": 3,
+      "physicalPages": "50\u201352",
+      "sha256": "4ebdbece73af9c2b7835aa5286d70a5fb3a9ae0f71832e083f4a1f3ed47541a4",
+      "size": 113791,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-002.pdf"
+    },
+    {
+      "id": "nara-470418148-direct-supplement-wild-bird-conservation-act-statement",
+      "path": "assets/documents/1992-10-23-wild-bird-conservation-signing-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "53",
+      "sha256": "07344e0e1dfdb77a29a0a930e2cc7a222b06d3be9a196e8a96c7038c5d74756c",
+      "size": 36493,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-002.pdf"
+    }
+  ]
+}
