@@ -1,0 +1,105 @@
+{
+  "commit": "90898adc9392a1da31e828b8857d81db85d02582",
+  "tree": "875bea649fdfac3670af1e075b4fd3fea3d20daf",
+  "count": 929,
+  "totalPdfBytes": 61613688,
+  "bytes": 167254,
+  "gitBlob": "c6bf8b6d97c3466b88118a2e21f07a1e5b930500",
+  "sha256": "925766ef878b2316da1b7aa97fef103459264963ae7f13f94b3b959f8b06dd04",
+  "pinnedExactPaths": 12,
+  "previousLiveCount": 919,
+  "preservedOriginalFolderLinks": 1028,
+  "change": "Ten independently verified NARA White House archival releases: nine diplomatic and civilian policy releases and one presidential proclamation.",
+  "records": [
+    {
+      "id": "nara-470417851-direct-supplement-double-taxation-treaty-russia-release",
+      "path": "assets/documents/1992-06-17-us-russia-double-taxation-treaty-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "87",
+      "sha256": "1aea3df256070d587da0a86b83d12a7f8b2cbf52bd5a60dc3cb42b3946437293",
+      "size": 35300,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-bilateral-investment-treaty-russia-release",
+      "path": "assets/documents/1992-06-17-us-russia-bilateral-investment-treaty-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "88",
+      "sha256": "21d158d6355560fec19e71bae7fbaf5660f2064e4810bc008be3c6686dae3dbb",
+      "size": 27448,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-fuels-energy-agreement-fact-sheet",
+      "path": "assets/documents/1992-06-17-us-russia-fuels-energy-agreement-fact-sheet-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "91",
+      "sha256": "5ce7073bf42d16eb6f59fccf1e00fdd158b6a936c614ed41a9f5a037d77189b2",
+      "size": 18659,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-open-lands-mou-russia-release",
+      "path": "assets/documents/1992-06-17-us-russia-open-lands-mou-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "93",
+      "sha256": "6a64b14bdf3dca27b4c8e4d50c2a0d6c4e151efb0e1d0f026732c050a9d13e21",
+      "size": 18462,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-opic-investment-incentive-agreement-russia",
+      "path": "assets/documents/1992-06-17-opic-investment-incentive-agreement-russia-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "94",
+      "sha256": "41d9a1351ba2d33153e44e42072c96cf7d6697a39a0d1d580202891e2ec18fd3",
+      "size": 21622,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-personnel-ceilings-fact-sheet",
+      "path": "assets/documents/1992-06-17-us-russia-diplomatic-personnel-ceilings-fact-sheet-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "96",
+      "sha256": "44653b93fa3a83439f657ed19e8e7e63e6d1407532dfbb0ea08e290b8b419fe9",
+      "size": 16817,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-peace-corps-program-russia-release",
+      "path": "assets/documents/1992-06-17-us-russia-peace-corps-program-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "105",
+      "sha256": "acc962c5057d685dc0221f3d241e9ffedef0debb2f2af5426a83512b07317a25",
+      "size": 30014,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-us-russian-civil-aviation-mou",
+      "path": "assets/documents/1992-06-17-us-russia-civil-aviation-mou-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "108",
+      "sha256": "5f937b7406109c12e86c163c9dbd8c1f3a8e9a5b770d7fc78a17f4374c527d25",
+      "size": 27816,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470417851-direct-supplement-technical-migration-assistance-russia",
+      "path": "assets/documents/1992-06-17-us-russia-iom-migration-assistance-nara-release.pdf",
+      "pages": 1,
+      "physicalPages": "109",
+      "sha256": "d88b974339ec3365e314210d0d16eb9570dcfd46e59c5fda5348864ee82770eb",
+      "size": 23244,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf"
+    },
+    {
+      "id": "nara-470418010-direct-supplement-national-dare-day-proclamation-1992",
+      "path": "assets/documents/1992-08-26-national-dare-day-proclamation-6466-nara-release.pdf",
+      "pages": 2,
+      "physicalPages": "22\u201323",
+      "sha256": "ba15c48f091d669dce0788a0522e6a5794abdf4824f1fa740f7dcabc754ac889",
+      "size": 80203,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90711-002.pdf"
+    }
+  ]
+}
