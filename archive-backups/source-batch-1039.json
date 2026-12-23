@@ -1,0 +1,207 @@
+{
+  "commit": "9fccb072c2257a3b69ff13db8cae8e0d36191dfc",
+  "tree": "bb78cdace5c95346010f22ca248159b77d2cf61d",
+  "count": 1039,
+  "totalPdfBytes": 71007916,
+  "bytes": 189736,
+  "gitBlob": "7c62e847ffc45e0878672e89761909f300784285",
+  "sha256": "546e60c7fdad1ec0f319d277bcfe101ee188e2d1822937d535a25d3f708aa7d5",
+  "pinnedExactPaths": 12,
+  "originalFolderCount": 1028,
+  "preservedPriorPdfCount": 1029,
+  "archiveZipBytes": 68753984,
+  "archiveZipObservedSha256": "b8b364a845244f2770e86d1413deef2e9db595fd8fcdc4d446ba88352dfd31ab",
+  "previousLiveCount": 1029,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 21,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/9fccb072c2257a3b69ff13db8cae8e0d36191dfc",
+  "change": "Ten exact archival PDFs from three official NARA folders and 21 physical folios. Eight January 11 press leaves were itemized independently, leaving the old grouping, citations and links intact; the intervening medal order and neighboring records were not included. Three press witness facsimiles have existing typeset equivalents, explicitly distinguished. The Wilson Center nomination sheet has a printed 1992 date, but the official event digest corroborates 1993. December NAFTA and January Points of Light texts are clearly labeled preparatory drafts, not delivered transcripts.",
+  "liveVerified": {
+    "assets/app.js": "e812db0443edd9b0bf2b311382218a48f0490157c679172b2b9062151ce3d867",
+    "assets/documents/1992-12-11-bush-nafta-signing-oas-remarks-draft-and-integral-insert-nara.pdf": "679aa6cd57c7e7a36322db1389f625e36f202111f0cc487537032d0453f0d9d9",
+    "assets/documents/1993-01-11-woodrow-wilson-center-trustee-announcement-baker-fitzwater-porter-nara.pdf": "bb83becf1112931248127fc7c5020f8fb101a1618b4faf1c2a6e0ee8239de268",
+    "assets/documents/1993-01-11-vander-myde-administrative-conference-vice-chair-designation-nara.pdf": "9c67ad431a6bd1ad7c688933d0c48fecaab95b4745793073f7505b00e9e0a4e0",
+    "assets/documents/1993-01-11-boyden-gray-administrative-conference-council-appointment-intent-nara.pdf": "a9dc8e4e44660d192d31bcca3fa507f17ae67fb66b9bae79676d6f55ba7b912b",
+    "assets/documents/1993-01-11-federal-advisory-committees-fy1992-transmittal-nara-press-facsimile.pdf": "9178f393e9333155b4149bd5f85e07376b4b498e03c35285f74d42086c3a9371",
+    "assets/documents/1993-01-11-martin-luther-king-jr-federal-holiday-proclamation-6524-nara-press-facsimile.pdf": "ed933145d20a887f60c0fd69cdc33b2ce5a666d6e11838ed7e91b6b74d788c22",
+    "assets/documents/1993-01-11-commodity-credit-corporation-fy1989-report-transmittal-nara-press-facsimile.pdf": "a6537d29db76fc204881fc7563bd2b6e7ab527c0a2916ec5642edfcdf593225b",
+    "assets/documents/1993-01-11-iva-kaufman-daily-point-of-light-1011-nara-press-release.pdf": "a2c36f7c8946e29892b6a8c3dce97f9a73340706a21f7537980f366f3e348aba",
+    "assets/documents/1993-01-11-barnett-bank-community-involvement-daily-point-of-light-1012-nara.pdf": "5a370db8835e6586a9f099532bedbdf1a1ef547c39ff036718d3aedfcb43b413",
+    "assets/documents/1993-01-08-bush-points-of-light-january-14-celebration-speech-draft-one-nara.pdf": "af1e067658c4c99bd66247b2d4cdab785b0a0a303165f25b907482cd7d220878",
+    "assets/documents/1992-12-11-1993-01-11-press-facsimiles-and-annotated-drafts-checksums.tsv": "93c6b17a4844846cd252be807aba5f2d14beae4ee9399330497bb319fae66a9a"
+  },
+  "records": [
+    {
+      "id": "nara-470418248-direct-supplement-nafta-signing-oas-remarks-draft",
+      "path": "assets/documents/1992-12-11-bush-nafta-signing-oas-remarks-draft-and-integral-insert-nara.pdf",
+      "pages": 7,
+      "physicalPages": "7–13",
+      "derivativeToOriginalPhysicalPages": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "679aa6cd57c7e7a36322db1389f625e36f202111f0cc487537032d0453f0d9d9",
+      "size": 171562,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90742-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418248",
+      "originalScanSha256": "2e08e51599e90c61e226d5046708f47d46cf5628052f3c04fddddd41752d39c1",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2200.htm",
+      "officialCorroborationScope": "Delivered speech is an independent later version, not the selected archival draft"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-woodrow-wilson-center-trustees-appointments",
+      "path": "assets/documents/1993-01-11-woodrow-wilson-center-trustee-announcement-baker-fitzwater-porter-nara.pdf",
+      "pages": 1,
+      "physicalPages": "53",
+      "derivativeToOriginalPhysicalPages": [
+        53
+      ],
+      "sha256": "bb83becf1112931248127fc7c5020f8fb101a1618b4faf1c2a6e0ee8239de268",
+      "size": 9885,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2277.htm",
+      "officialCorroborationScope": "Official digest associates the three nominees with January 11, 1993; original facsimile shows 1992 and is unchanged"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-vander-myde-administrative-conference-vice-chair-designation",
+      "path": "assets/documents/1993-01-11-vander-myde-administrative-conference-vice-chair-designation-nara.pdf",
+      "pages": 1,
+      "physicalPages": "54",
+      "derivativeToOriginalPhysicalPages": [
+        54
+      ],
+      "sha256": "9c67ad431a6bd1ad7c688933d0c48fecaab95b4745793073f7505b00e9e0a4e0",
+      "size": 14261,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2277.htm",
+      "officialCorroborationScope": "Official event digest confirms designation"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-gray-administrative-conference-council-appointment-intent",
+      "path": "assets/documents/1993-01-11-boyden-gray-administrative-conference-council-appointment-intent-nara.pdf",
+      "pages": 1,
+      "physicalPages": "55",
+      "derivativeToOriginalPhysicalPages": [
+        55
+      ],
+      "sha256": "a9dc8e4e44660d192d31bcca3fa507f17ae67fb66b9bae79676d6f55ba7b912b",
+      "size": 7993,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2277.htm",
+      "officialCorroborationScope": "Official event digest confirms appointment announcement"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-federal-advisory-committees-fy1992-transmittal-press-facsimile",
+      "path": "assets/documents/1993-01-11-federal-advisory-committees-fy1992-transmittal-nara-press-facsimile.pdf",
+      "pages": 1,
+      "physicalPages": "56",
+      "derivativeToOriginalPhysicalPages": [
+        56
+      ],
+      "sha256": "9178f393e9333155b4149bd5f85e07376b4b498e03c35285f74d42086c3a9371",
+      "size": 10738,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2241-2.htm",
+      "officialCorroborationScope": "Same transmittal in distinct typeset witness, not a second transmittal"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-mlk-federal-holiday-1993-proclamation-6524-press-facsimile",
+      "path": "assets/documents/1993-01-11-martin-luther-king-jr-federal-holiday-proclamation-6524-nara-press-facsimile.pdf",
+      "pages": 2,
+      "physicalPages": "57–58",
+      "derivativeToOriginalPhysicalPages": [
+        57,
+        58
+      ],
+      "sha256": "ed933145d20a887f60c0fd69cdc33b2ce5a666d6e11838ed7e91b6b74d788c22",
+      "size": 75376,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/WCPD-1993-01-18/html/WCPD-1993-01-18-Pg33-2.htm",
+      "officialCorroborationScope": "Same proclamation in distinct printed witness, not a second proclamation"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-commodity-credit-corporation-fy1989-report-transmittal-press-facsimile",
+      "path": "assets/documents/1993-01-11-commodity-credit-corporation-fy1989-report-transmittal-nara-press-facsimile.pdf",
+      "pages": 1,
+      "physicalPages": "59",
+      "derivativeToOriginalPhysicalPages": [
+        59
+      ],
+      "sha256": "a6537d29db76fc204881fc7563bd2b6e7ab527c0a2916ec5642edfcdf593225b",
+      "size": 9629,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2241-3.htm",
+      "officialCorroborationScope": "Same transmittal in distinct typeset witness, not a second transmittal"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-iva-kaufman-daily-point-of-light-1011",
+      "path": "assets/documents/1993-01-11-iva-kaufman-daily-point-of-light-1011-nara-press-release.pdf",
+      "pages": 1,
+      "physicalPages": "61",
+      "derivativeToOriginalPhysicalPages": [
+        61
+      ],
+      "sha256": "a2c36f7c8946e29892b6a8c3dce97f9a73340706a21f7537980f366f3e348aba",
+      "size": 21819,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2329.htm",
+      "officialCorroborationScope": "Official recipient listing, not full text of the press release"
+    },
+    {
+      "id": "nara-470418294-direct-leaf-barnett-bank-community-involvement-daily-point-of-light-1012",
+      "path": "assets/documents/1993-01-11-barnett-bank-community-involvement-daily-point-of-light-1012-nara.pdf",
+      "pages": 1,
+      "physicalPages": "62",
+      "derivativeToOriginalPhysicalPages": [
+        62
+      ],
+      "sha256": "5a370db8835e6586a9f099532bedbdf1a1ef547c39ff036718d3aedfcb43b413",
+      "size": 37383,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2329.htm",
+      "officialCorroborationScope": "Official recipient listing, not full text of the press release"
+    },
+    {
+      "id": "nara-470418300-direct-supplement-points-of-light-celebration-remarks-draft",
+      "path": "assets/documents/1993-01-08-bush-points-of-light-january-14-celebration-speech-draft-one-nara.pdf",
+      "pages": 5,
+      "physicalPages": "26–30",
+      "derivativeToOriginalPhysicalPages": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "sha256": "af1e067658c4c99bd66247b2d4cdab785b0a0a303165f25b907482cd7d220878",
+      "size": 107264,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418300",
+      "originalScanSha256": "27489155dc78336033ce22956690932dd6e39a4b95f410891fbf966f8d9933ee",
+      "officialCorroboration": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2249.htm",
+      "officialCorroborationScope": "Delivered speech is an independent later version, not the selected archival draft"
+    }
+  ]
+}
