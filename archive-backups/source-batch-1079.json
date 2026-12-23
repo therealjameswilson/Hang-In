@@ -1,0 +1,207 @@
+{
+  "commit": "025d4ebe3f47ca66a8642447672a0a4302edbcdd",
+  "tree": "ed5594e05b2042ef74c976b411be3c44645b183a",
+  "count": 1079,
+  "totalPdfBytes": 71825244,
+  "bytes": 197143,
+  "gitBlob": "8b91e4727a70e1f8f63786dddf41fc298614b8b3",
+  "sha256": "6dba528d8796861fc9408285d806410f9ae89513c5fc77998fea540eeb4cfdae",
+  "pinnedExactPaths": 12,
+  "originalFolderCount": 1028,
+  "preservedPriorPdfCount": 1069,
+  "archiveZipBytes": 69560735,
+  "archiveZipObservedSha256": "d454cf9ec82488804d7e79c7bc360d7edfa9c83c7a79d8bfb7b936214700d2a1",
+  "previousLiveCount": 1069,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 11,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/025d4ebe3f47ca66a8642447672a0a4302edbcdd",
+  "change": "Ten archival presidential farewell letters dated January 13, 1993, independently isolated from a larger folder filed under January 11. The letter to Boris Yeltsin includes its signed second leaf and distinguishes seeking START II ratification from its completion. Other complete individual letters use one leaf each; adjacent correspondence is not duplicated or copied. All previous links, citations and bytes were preserved.",
+  "liveVerified": {
+    "assets/app.js": "8626fb48004fa6ec2293ff49565b5f7707ba68260b92437d6d4f84976181822a",
+    "assets/documents/1993-01-13-george-bush-farewell-deng-xiaoping-nara.pdf": "c85f9b120cd5e712ecc5427d72fb81ce64b4d16c6cc97e82cecb3118e371100e",
+    "assets/documents/1993-01-13-george-bush-farewell-yang-shangkun-nara.pdf": "aeb2cb72e7111cd8b686e59bc089a3fe7849688f5bd3bce8aba5cb4341cc9cde",
+    "assets/documents/1993-01-13-george-bush-farewell-wan-li-nara.pdf": "a0214bdb6d86cc7c3bad1c0664ac361a9f86f95b12f85ef415fd0911f60060d6",
+    "assets/documents/1993-01-13-george-bush-farewell-goh-chok-tong-nara.pdf": "b5dec44aefc95df71f46f011122e524c3216acb7f8be92117bbb7a3f30594f9a",
+    "assets/documents/1993-01-13-george-bush-farewell-fidel-ramos-nara.pdf": "99ebcc1f2a147177c353ce9a3683f74f917c6affe7097eb283162deb9b96e821",
+    "assets/documents/1993-01-13-george-bush-farewell-emperor-akihito-nara.pdf": "b22c26338d18b4abeba545e14801cf7b6ae18f616947ee7009a062b6d3385825",
+    "assets/documents/1993-01-13-george-bush-farewell-eduard-shevardnadze-nara.pdf": "1f175ae4c148982b0bc783cea95f44183fec7e18b1b9845b3eb4a0dcf20d4a22",
+    "assets/documents/1993-01-13-george-bush-farewell-boris-yeltsin-nara.pdf": "90c30bd84004210e894614d669ca6ea2906669ae5571b072e91c11459774075f",
+    "assets/documents/1993-01-13-george-bush-farewell-levon-ter-petrosyan-nara.pdf": "f3702e88da95dad506bf300511fc7a6e2f57915354b9fb56beed6a5852c42a5e",
+    "assets/documents/1993-01-13-george-bush-farewell-stanislav-shushkevich-nara.pdf": "e7835f9776c2861c0fb4f71d503bfaa6fee47d2e99710d599aa9c3c834b7e446",
+    "assets/documents/1993-01-13-presidential-farewell-letters-diplomatic-series-4-checksums.tsv": "2af13f811389033c1c2eb81ad3e6afefa46aeecde925d5ec6d61e4eed8daaf51"
+  },
+  "records": [
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-deng-xiaoping",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-deng-xiaoping-nara.pdf",
+      "pages": 1,
+      "physicalPages": "126",
+      "derivativeToOriginalPhysicalPages": [
+        126
+      ],
+      "sha256": "c85f9b120cd5e712ecc5427d72fb81ce64b4d16c6cc97e82cecb3118e371100e",
+      "size": 14876,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-yang-shangkun",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-yang-shangkun-nara.pdf",
+      "pages": 1,
+      "physicalPages": "127",
+      "derivativeToOriginalPhysicalPages": [
+        127
+      ],
+      "sha256": "aeb2cb72e7111cd8b686e59bc089a3fe7849688f5bd3bce8aba5cb4341cc9cde",
+      "size": 15706,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-wan-li",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-wan-li-nara.pdf",
+      "pages": 1,
+      "physicalPages": "128",
+      "derivativeToOriginalPhysicalPages": [
+        128
+      ],
+      "sha256": "a0214bdb6d86cc7c3bad1c0664ac361a9f86f95b12f85ef415fd0911f60060d6",
+      "size": 14665,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-goh-chok-tong",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-goh-chok-tong-nara.pdf",
+      "pages": 1,
+      "physicalPages": "130",
+      "derivativeToOriginalPhysicalPages": [
+        130
+      ],
+      "sha256": "b5dec44aefc95df71f46f011122e524c3216acb7f8be92117bbb7a3f30594f9a",
+      "size": 14453,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/travels/president/singapore",
+      "officialCrossReferenceScope": "State’s travel register independently confirms that Goh was Prime Minister and met Bush in Singapore on January 3–5, 1992. It does not establish receipt of the farewell letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-fidel-ramos",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-fidel-ramos-nara.pdf",
+      "pages": 1,
+      "physicalPages": "131",
+      "derivativeToOriginalPhysicalPages": [
+        131
+      ],
+      "sha256": "99ebcc1f2a147177c353ce9a3683f74f917c6affe7097eb283162deb9b96e821",
+      "size": 14448,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-emperor-akihito",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-emperor-akihito-nara.pdf",
+      "pages": 1,
+      "physicalPages": "134",
+      "derivativeToOriginalPhysicalPages": [
+        134
+      ],
+      "sha256": "b22c26338d18b4abeba545e14801cf7b6ae18f616947ee7009a062b6d3385825",
+      "size": 17332,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/pdf/PPP-1992-book1.pdf#page=77",
+      "officialCrossReferenceScope": "The January 9, 1992 remarks independently identify Emperor Akihito of Japan; the outgoing 1993 letter uses his title only."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-eduard-shevardnadze",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-eduard-shevardnadze-nara.pdf",
+      "pages": 1,
+      "physicalPages": "135",
+      "derivativeToOriginalPhysicalPages": [
+        135
+      ],
+      "sha256": "1f175ae4c148982b0bc783cea95f44183fec7e18b1b9845b3eb4a0dcf20d4a22",
+      "size": 18425,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-boris-yeltsin",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-boris-yeltsin-nara.pdf",
+      "pages": 2,
+      "physicalPages": "136–137",
+      "derivativeToOriginalPhysicalPages": [
+        136,
+        137
+      ],
+      "sha256": "90c30bd84004210e894614d669ca6ea2906669ae5571b072e91c11459774075f",
+      "size": 33247,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://www.govinfo.gov/app/details/PPP-1992-book2/PPP-1992-book2-doc-pg2222-2",
+      "officialCrossReferenceScope": "The official January 3, 1993 news conference account is separate from this January 13 letter and corroborates the meeting and the treaty signing, not ratification."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-levon-ter-petrosyan",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-levon-ter-petrosyan-nara.pdf",
+      "pages": 1,
+      "physicalPages": "138",
+      "derivativeToOriginalPhysicalPages": [
+        138
+      ],
+      "sha256": "f3702e88da95dad506bf300511fc7a6e2f57915354b9fb56beed6a5852c42a5e",
+      "size": 25024,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/visits/armenia",
+      "officialCrossReferenceScope": "State’s foreign-visit chronology confirms the form Levon Ter-Petrosyan; the later visit is not evidence of the issuance or receipt of this 1993 letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-stanislav-shushkevich",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-stanislav-shushkevich-nara.pdf",
+      "pages": 1,
+      "physicalPages": "141",
+      "derivativeToOriginalPhysicalPages": [
+        141
+      ],
+      "sha256": "e7835f9776c2861c0fb4f71d503bfaa6fee47d2e99710d599aa9c3c834b7e446",
+      "size": 19948,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/visits/belarus",
+      "officialCrossReferenceScope": "State’s foreign-visit chronology corroborates Chairman Shushkevich’s identity and the role title; not proof of a treaty action or letter delivery."
+    }
+  ]
+}
