@@ -1,0 +1,224 @@
+{
+  "commit": "a7a707a387a97532995d6152364277643d3dadab",
+  "tree": "3a17fcb4043aa250539e5df8504372203ee20a48",
+  "count": 1139,
+  "totalPdfBytes": 73996182,
+  "sha256": "74c55da9f40ba30cddbd4e4ff86d2bc6fc63bac1f4402dae44b1db4f4c4cb5a4",
+  "preservedPriorPdfCount": 1129,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/a7a707a387a97532995d6152364277643d3dadab",
+  "archiveZipBytes": 71653518,
+  "archiveZipObservedSha256": "9b63a9ba8ad7e49575c209063934cea875d2ed2969b2ee9771d6a3625526b6d2",
+  "previousLiveCount": 1129,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 10,
+  "records": [
+    {
+      "id": "nara-470417446-direct-supplement-boskin-note-october-cpi-retail-sales",
+      "path": "assets/documents/1991-11-13-boskin-note-october-cpi-retail-sales-nara.pdf",
+      "pages": 1,
+      "physicalPages": "68",
+      "derivativeToOriginalPhysicalPages": [
+        68
+      ],
+      "sha256": "da79eb639e1557cac89ade2f0ec968adc9538687218433f6b276503a77303af4",
+      "size": 14047,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Bush Library daily record confirms the November 13 folder date; source index and NARA PDF verify local ID, NAID, and page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Complete one-page CEA note reporting October retail sales down 0.1%, prices up 0.1%, and annualized first-ten-month inflation of 2.7%. The last figure is not the twelve-month CPI rate."
+    },
+    {
+      "id": "nara-470417446-direct-supplement-boskin-consumer-price-indexes-october",
+      "path": "assets/documents/1991-11-13-boskin-consumer-price-indexes-october-nara.pdf",
+      "pages": 1,
+      "physicalPages": "69",
+      "derivativeToOriginalPhysicalPages": [
+        69
+      ],
+      "sha256": "a7d86bc00cea466087ae1c7ca6203a9ef8387e14cc23684e055f1a60404e86c0",
+      "size": 25590,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Bush Library daily record confirms the November 13 folder date; source index and NARA PDF verify local ID, NAID, and page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "October consumer prices increased 0.1%; twelve-month inflation was 2.9%, lowest since FEBRUARY 1987 as the source states (correcting the prior index excerpt's June 1987)."
+    },
+    {
+      "id": "nara-470417446-direct-supplement-boskin-october-retail-sales",
+      "path": "assets/documents/1991-11-13-boskin-october-retail-sales-nara.pdf",
+      "pages": 1,
+      "physicalPages": "70",
+      "derivativeToOriginalPhysicalPages": [
+        70
+      ],
+      "sha256": "db42d59315ea9d7107700fddd8164287f3d164c02abe99dd38ab9e775e7e763b",
+      "size": 23378,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Bush Library daily record confirms the November 13 folder date; source index and NARA PDF verify local ID, NAID, and page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "October retail sales declined 0.1% after September's 0.6% rise; sales excluding automotive items were flat."
+    },
+    {
+      "id": "nara-470417718-direct-supplement-boskin-march-housing-starts-note",
+      "path": "assets/documents/1992-04-16-boskin-march-housing-starts-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "20",
+      "derivativeToOriginalPhysicalPages": [
+        20
+      ],
+      "sha256": "8b05910edc5ddc0976b26e06c03d2cfdd4dfa1953c77be2707d3822de92fce59",
+      "size": 23805,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Reports housing starts up over 6% relative to February and predicts first-quarter growth could exceed 2%; the latter is a forecast, not published GDP."
+    },
+    {
+      "id": "nara-470417718-direct-supplement-cea-march-housing-starts-release-memo",
+      "path": "assets/documents/1992-04-16-cea-march-housing-starts-release-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "21",
+      "derivativeToOriginalPhysicalPages": [
+        21
+      ],
+      "sha256": "b0ee312f48aed4f97440ac09bf85441ebcd88bcc1465185a3cb5206d74e0cbf2",
+      "size": 26460,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Reports a 6.4% rise to 1.365 million annualized units, while building permits fell 6.5%."
+    },
+    {
+      "id": "nara-470417718-direct-supplement-boskin-february-merchandise-trade-note",
+      "path": "assets/documents/1992-04-15-boskin-february-merchandise-trade-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "27",
+      "derivativeToOriginalPhysicalPages": [
+        27
+      ],
+      "sha256": "b7f3e5395255c0e6d68cd3d0c9ad9cfce39474a80cbe6f9b2926e65456188d48",
+      "size": 35182,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The February merchandise deficit was reported at $3.4bn and exports at $37.8bn; initial unemployment insurance claims were reported as 415,000, with no necessary direct equivalence to the unemployment rate."
+    },
+    {
+      "id": "nara-470417718-direct-supplement-cea-february-merchandise-exports-imports-memo",
+      "path": "assets/documents/1992-04-15-cea-february-merchandise-exports-imports-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "28",
+      "derivativeToOriginalPhysicalPages": [
+        28
+      ],
+      "sha256": "82615a3f9f13cdd8b8d4942ac71d9dee61f47906232b067e1b9dc5fd0ff1987d",
+      "size": 28166,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Reports February merchandise deficit down to $3.4bn from $5.9bn in January, lowest since March 1983, and exports up 6.8%."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-boskin-personal-income-outlays-note",
+      "path": "assets/documents/1992-05-29-boskin-personal-income-outlays-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "70cc728a27796589d3bd049658bbbc9dae2d2ae4c6df7403a7ad4046ee3793d1",
+      "size": 33642,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C33%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "separate from previously grouped two-memo record",
+      "summary": "Reports April personal income up 0.1% and personal spending up 0.3% nominal / 0.1% real; previews forthcoming May Purchasing Managers' Index."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-boskin-personal-income-outlays-formal-memo",
+      "path": "assets/documents/1992-05-29-boskin-personal-income-outlays-formal-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "3",
+      "derivativeToOriginalPhysicalPages": [
+        3
+      ],
+      "sha256": "2e856d45b0b9348e1df3caa32fa5a22d4e6ad52af6a6b47b08514fcb90df8204",
+      "size": 26933,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C33%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "separate from previously grouped two-memo record",
+      "summary": "Reports April personal income up 0.1%, real disposable personal income down 0.2%, real consumer spending up 0.1%; includes the original expenditure chart."
+    },
+    {
+      "id": "nara-470418117-direct-supplement-mike-boskin-initial-state-claims-memo",
+      "path": "assets/documents/1992-10-07-mike-boskin-initial-state-claims-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "144",
+      "derivativeToOriginalPhysicalPages": [
+        144
+      ],
+      "sha256": "2855b438cb9d73785456a629c2d5f9ab765c059e1060d01b5e9b7f6dd80bbeda",
+      "size": 22853,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90726-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418117",
+      "originalScanSha256": "305ff58b13914e87770898eb0d181f96417fc189b43f884a0fbf062c1eec7cf6",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C39%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "scope": "Council of Economic Advisers memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Anticipates Labor Department release reporting a decline of about 29,000 initial claims for the week ending September 26; a contemporary release forecast, not the final revised series."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "4e4da253d3375547df865f558a61150e07bd04b4877c2eb104edab65a32f0593",
+    "assets/documents/1991-11-13-boskin-note-october-cpi-retail-sales-nara.pdf": "da79eb639e1557cac89ade2f0ec968adc9538687218433f6b276503a77303af4",
+    "assets/documents/1991-11-13-boskin-consumer-price-indexes-october-nara.pdf": "a7d86bc00cea466087ae1c7ca6203a9ef8387e14cc23684e055f1a60404e86c0",
+    "assets/documents/1991-11-13-boskin-october-retail-sales-nara.pdf": "db42d59315ea9d7107700fddd8164287f3d164c02abe99dd38ab9e775e7e763b",
+    "assets/documents/1992-04-16-boskin-march-housing-starts-note-nara.pdf": "8b05910edc5ddc0976b26e06c03d2cfdd4dfa1953c77be2707d3822de92fce59",
+    "assets/documents/1992-04-16-cea-march-housing-starts-release-memo-nara.pdf": "b0ee312f48aed4f97440ac09bf85441ebcd88bcc1465185a3cb5206d74e0cbf2",
+    "assets/documents/1992-04-15-boskin-february-merchandise-trade-note-nara.pdf": "b7f3e5395255c0e6d68cd3d0c9ad9cfce39474a80cbe6f9b2926e65456188d48",
+    "assets/documents/1992-04-15-cea-february-merchandise-exports-imports-memo-nara.pdf": "82615a3f9f13cdd8b8d4942ac71d9dee61f47906232b067e1b9dc5fd0ff1987d",
+    "assets/documents/1992-05-29-boskin-personal-income-outlays-note-nara.pdf": "70cc728a27796589d3bd049658bbbc9dae2d2ae4c6df7403a7ad4046ee3793d1",
+    "assets/documents/1992-05-29-boskin-personal-income-outlays-formal-memo-nara.pdf": "2e856d45b0b9348e1df3caa32fa5a22d4e6ad52af6a6b47b08514fcb90df8204",
+    "assets/documents/1992-10-07-mike-boskin-initial-state-claims-memo-nara.pdf": "2855b438cb9d73785456a629c2d5f9ab765c059e1060d01b5e9b7f6dd80bbeda",
+    "assets/documents/1991-11-to-1992-10-boskin-briefings-checksums.tsv": "48c32cb8133a59f637ab0075eb2d6e574e094eab7c6c56c86948771b32a2b2f4"
+  },
+  "change": "Ten complete separate Council of Economic Advisers memoranda from four public Presidential Daily File folders, ten exact physical folios. Eight existing registry IDs gain exact copies and scan-verified citations; two previously grouped one-page memoranda are separately itemized. The October 1991 CPI release says February 1987, correcting the prior excerpt. All three formerly classified aggregate-economic notes have visible declassification markings. No prior bytes, IDs, or source routes removed."
+}
