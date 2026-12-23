@@ -1,0 +1,207 @@
+{
+  "commit": "eb9e54226c5823538228c66dfae3504f480a1463",
+  "tree": "818fcaf5d1566081b4a68a876794e62dc83e03ce",
+  "count": 1119,
+  "totalPdfBytes": 72715022,
+  "sha256": "a9cfc33c396efded6c8fad5eec6dbdb7016c1160907a401d7408575f7efabe83",
+  "preservedPriorPdfCount": 1109,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/eb9e54226c5823538228c66dfae3504f480a1463",
+  "archiveZipBytes": 70441306,
+  "archiveZipObservedSha256": "d14eaf51bf1c6bf86e838eaad9779dc26d0da23f18831c78ce76f1f3c67fb3dd",
+  "previousLiveCount": 1109,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 11,
+  "records": [
+    {
+      "id": "nara-470418299-direct-leaf-bradford-december-producer-prices",
+      "path": "assets/documents/1993-01-13-bradford-december-producer-prices-nara.pdf",
+      "pages": 1,
+      "physicalPages": "7",
+      "derivativeToOriginalPhysicalPages": [
+        7
+      ],
+      "sha256": "b87717abd124d312b433512226df3d433a922c67075b484ed2e33d8f3cba397f",
+      "size": 21055,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Council of Economic Advisers memorandum"
+    },
+    {
+      "id": "nara-470418299-direct-leaf-bradford-december-retail-sales",
+      "path": "assets/documents/1993-01-13-bradford-december-retail-sales-nara.pdf",
+      "pages": 1,
+      "physicalPages": "8",
+      "derivativeToOriginalPhysicalPages": [
+        8
+      ],
+      "sha256": "32578f4a93f00afb89603e4bed5de0169b10deab7a5c980dc48599c0eb43fdba",
+      "size": 26523,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Council of Economic Advisers memorandum"
+    },
+    {
+      "id": "nara-470418299-direct-leaf-urban-families-commission-recommendations-summary",
+      "path": "assets/documents/1993-01-14-urban-families-commission-recommendations-summary-nara.pdf",
+      "pages": 2,
+      "physicalPages": "27–28",
+      "derivativeToOriginalPhysicalPages": [
+        27,
+        28
+      ],
+      "sha256": "44b53aaf6132af923bfb0175549b8331b21f5af5fc02d2ce2650ba747cdd623a",
+      "size": 49173,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Commission recommendations summary (meeting attachment)"
+    },
+    {
+      "id": "nara-470418299-direct-leaf-urban-families-commission-presidential-talking-cards",
+      "path": "assets/documents/1993-01-14-urban-families-commission-presidential-talking-cards-nara.pdf",
+      "pages": 1,
+      "physicalPages": "29",
+      "derivativeToOriginalPhysicalPages": [
+        29
+      ],
+      "sha256": "0e606c184a6c6b7a0d093642823a6911ed100c7dd824acccc168f27ef7afac2d",
+      "size": 15670,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Presidential talking points"
+    },
+    {
+      "id": "nara-470418299-direct-leaf-bush-ede-cabinet-wrap-up",
+      "path": "assets/documents/1993-01-14-bush-ede-cabinet-wrap-up-nara.pdf",
+      "pages": 1,
+      "physicalPages": "59",
+      "derivativeToOriginalPhysicalPages": [
+        59
+      ],
+      "sha256": "024b99fb5d6c1ef8e7d0c0bcff18e27204a2ce5f11eace5d2c7583fe9dd7b7d6",
+      "size": 9051,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Presidential note"
+    },
+    {
+      "id": "nara-470418301-direct-leaf-bradford-december-industrial-production",
+      "path": "assets/documents/1993-01-14-bradford-december-industrial-production-nara.pdf",
+      "pages": 1,
+      "physicalPages": "57",
+      "derivativeToOriginalPhysicalPages": [
+        57
+      ],
+      "sha256": "8bc5212d1d45a61b3f25dcd88fea4ad404bf1a02d351c1923db23365a787324f",
+      "size": 20444,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418301",
+      "originalScanSha256": "2a010910905785046a486247075102ae286c2ec0558da5388b30ea9eec0e1676",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Council of Economic Advisers memorandum"
+    },
+    {
+      "id": "nara-470418301-direct-leaf-bradford-november-merchandise-trade",
+      "path": "assets/documents/1993-01-14-bradford-november-merchandise-trade-nara.pdf",
+      "pages": 1,
+      "physicalPages": "58",
+      "derivativeToOriginalPhysicalPages": [
+        58
+      ],
+      "sha256": "1d7b9762a9fb804a3979b5d86b00c34d29e7d46d9b43f46776d33d2ba401787d",
+      "size": 21165,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418301",
+      "originalScanSha256": "2a010910905785046a486247075102ae286c2ec0558da5388b30ea9eec0e1676",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Council of Economic Advisers memorandum"
+    },
+    {
+      "id": "nara-470418301-direct-leaf-bradford-december-consumer-prices",
+      "path": "assets/documents/1993-01-14-bradford-december-consumer-prices-nara.pdf",
+      "pages": 1,
+      "physicalPages": "59",
+      "derivativeToOriginalPhysicalPages": [
+        59
+      ],
+      "sha256": "f44a9dcbe33a4c14ebbb380f7a0d4b7808200e4ef902493eec1d082382dda809",
+      "size": 20830,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418301",
+      "originalScanSha256": "2a010910905785046a486247075102ae286c2ec0558da5388b30ea9eec0e1676",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Council of Economic Advisers memorandum"
+    },
+    {
+      "id": "nara-470418301-direct-leaf-forests-future-prepared-talking-points",
+      "path": "assets/documents/1993-01-15-forests-future-prepared-talking-points-nara.pdf",
+      "pages": 1,
+      "physicalPages": "69",
+      "derivativeToOriginalPhysicalPages": [
+        69
+      ],
+      "sha256": "c4f7cef303f914793392cb24f63f54c8faf38c44ad160c7ed2bd321b25dfedb1",
+      "size": 35420,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418301",
+      "originalScanSha256": "2a010910905785046a486247075102ae286c2ec0558da5388b30ea9eec0e1676",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "Presidential talking points (one-page staff version)",
+      "officialCrossReference": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2253-2.htm",
+      "officialCrossReferenceScope": "Public Papers dated January 15 confirms delivered remarks; it is not identical to this complete prepared text."
+    },
+    {
+      "id": "nara-470418302-direct-leaf-shirley-green-annual-correspondence-cover-memo",
+      "path": "assets/documents/1993-01-14-shirley-green-annual-correspondence-cover-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "51",
+      "derivativeToOriginalPhysicalPages": [
+        51
+      ],
+      "sha256": "94b890199fea2ac6d7c3e41d0bf5f7c5aceb9e99027af4eae07c7bece1a13689",
+      "size": 33019,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418302",
+      "originalScanSha256": "3328d11d5e357f1debb177ea138ffb1e0501fc9770a8437d599d42faf543aacf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The document dates and exact physical extent derive from the scanned leaves and, for two undated urban-families attachments, the adjacent dated meeting memorandum.",
+      "scope": "White House administrative memorandum (cover only)"
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "07b38ca5bb03cf19782281e5dfd722ed37011350d7e12e3e28a6eb7b3f75081e",
+    "assets/documents/1993-01-13-bradford-december-producer-prices-nara.pdf": "b87717abd124d312b433512226df3d433a922c67075b484ed2e33d8f3cba397f",
+    "assets/documents/1993-01-13-bradford-december-retail-sales-nara.pdf": "32578f4a93f00afb89603e4bed5de0169b10deab7a5c980dc48599c0eb43fdba",
+    "assets/documents/1993-01-14-urban-families-commission-recommendations-summary-nara.pdf": "44b53aaf6132af923bfb0175549b8331b21f5af5fc02d2ce2650ba747cdd623a",
+    "assets/documents/1993-01-14-urban-families-commission-presidential-talking-cards-nara.pdf": "0e606c184a6c6b7a0d093642823a6911ed100c7dd824acccc168f27ef7afac2d",
+    "assets/documents/1993-01-14-bush-ede-cabinet-wrap-up-nara.pdf": "024b99fb5d6c1ef8e7d0c0bcff18e27204a2ce5f11eace5d2c7583fe9dd7b7d6",
+    "assets/documents/1993-01-14-bradford-december-industrial-production-nara.pdf": "8bc5212d1d45a61b3f25dcd88fea4ad404bf1a02d351c1923db23365a787324f",
+    "assets/documents/1993-01-14-bradford-november-merchandise-trade-nara.pdf": "1d7b9762a9fb804a3979b5d86b00c34d29e7d46d9b43f46776d33d2ba401787d",
+    "assets/documents/1993-01-14-bradford-december-consumer-prices-nara.pdf": "f44a9dcbe33a4c14ebbb380f7a0d4b7808200e4ef902493eec1d082382dda809",
+    "assets/documents/1993-01-15-forests-future-prepared-talking-points-nara.pdf": "c4f7cef303f914793392cb24f63f54c8faf38c44ad160c7ed2bd321b25dfedb1",
+    "assets/documents/1993-01-14-shirley-green-annual-correspondence-cover-memo-nara.pdf": "94b890199fea2ac6d7c3e41d0bf5f7c5aceb9e99027af4eae07c7bece1a13689",
+    "assets/documents/1993-01-13-to-15-economic-domestic-administrative-checksums.tsv": "3dba6e82bb68312a5fccf3bcb5e6e3e352eb835e10bbf353d7626ffe1547db50"
+  },
+  "change": "Ten independently itemized official government economic, domestic, and administrative records from three January 14–16 Presidential Daily File folders, eleven physical folios. Two undated commission attachments are positioned by meeting context; the Forests prepared points are not the delivered transcript; the Green cover memorandum is complete but excludes the incomplete adjacent attachment. All prior files, citations and original links retained."
+}
