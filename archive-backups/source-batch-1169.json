@@ -1,0 +1,241 @@
+{
+  "commit": "25ddbbce08db5f7a9694103443040f8a88bbc491",
+  "tree": "12076f3da4248b3c0a533412024b62fe944406b2",
+  "count": 1169,
+  "totalPdfBytes": 76363631,
+  "sha256": "fb3dca7e07978c8cca1bcdd82e1610ad5bc4390f198bf4df7d7a904ef3c4e3fb",
+  "preservedPriorPdfCount": 1159,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/25ddbbce08db5f7a9694103443040f8a88bbc491",
+  "archiveZipBytes": 73920189,
+  "archiveZipObservedSha256": "7109cee610f61d19685a749504baa16dfe46fd3449d1dd8fd03466be5f30c196",
+  "previousLiveCount": 1159,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 17,
+  "records": [
+    {
+      "id": "nara-470417483-direct-supplement-white-house-response-nam-team-b-japan",
+      "path": "assets/documents/1991-06-12-white-house-response-nam-team-b-japan-nara.pdf",
+      "pages": 3,
+      "physicalPages": "28-30",
+      "derivativeToOriginalPhysicalPages": [
+        28,
+        29,
+        30
+      ],
+      "sha256": "bc6bb47e19fbe4fdbaa91a435e7ad90df3bb3ac8de98781a82e179dc2fe601cd",
+      "size": 385757,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90638-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417483",
+      "originalScanSha256": "a5ac114a114f8f11e635021bc01e71944dd4e6c5c4f6290df07348e25aa53482",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-12-05",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "Official White House correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Porter describes the administration's trade-policy review and market-opening negotiations with Japan, rejects managed trade, and says a separate Team B reassessment would not be productive."
+    },
+    {
+      "id": "nara-470417483-direct-supplement-porter-response-nam-economic-policy-letter",
+      "path": "assets/documents/1991-11-12-porter-response-nam-economic-policy-letter-nara.pdf",
+      "pages": 2,
+      "physicalPages": "34-35",
+      "derivativeToOriginalPhysicalPages": [
+        34,
+        35
+      ],
+      "sha256": "3ccf86c7f0fe96b9cf8eb4e860338592e0b7aea758f595caed0d94c947293a61",
+      "size": 37524,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90638-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417483",
+      "originalScanSha256": "a5ac114a114f8f11e635021bc01e71944dd4e6c5c4f6290df07348e25aa53482",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-12-05",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "Official White House correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Porter conveys presidential priorities on fiscal restraint, credit availability, regulatory costs, export expansion and investment."
+    },
+    {
+      "id": "nara-470417483-direct-supplement-acceleration-project-fact-sheet",
+      "path": "assets/documents/1991-12-05-acceleration-project-fact-sheet-nara.pdf",
+      "pages": 2,
+      "physicalPages": "78-79",
+      "derivativeToOriginalPhysicalPages": [
+        78,
+        79
+      ],
+      "sha256": "2f9c70ea4698b5fc0856cb1c72efcfdc0d3b60ca7910d35a52aecf9ce4d0a4bf",
+      "size": 50395,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90638-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417483",
+      "originalScanSha256": "a5ac114a114f8f11e635021bc01e71944dd4e6c5c4f6290df07348e25aa53482",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-12-05",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "Official White House fact sheet",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The administration reports OMB action facilitating earlier availability of already appropriated funds and direct loans, with a stated $9.785 billion total, subject to efficiency and legal constraints."
+    },
+    {
+      "id": "nara-470417851-direct-supplement-beringia-international-park-joint-statement",
+      "path": "assets/documents/1992-06-17-beringia-international-park-joint-statement-nara.pdf",
+      "pages": 1,
+      "physicalPages": "112",
+      "derivativeToOriginalPhysicalPages": [
+        112
+      ],
+      "sha256": "7dd79d69e3650f09227e200fd0bcc92f1ce6c4a14e2d850dc9745cc7583a6863",
+      "size": 31115,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417851",
+      "originalScanSha256": "736d53f65f57d611247dc6953a348aee0abaf512a0db74ced13fb2696d7ad1ea",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C34%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-app-pg1263.htm",
+      "scope": "Official joint public statement",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush and Yeltsin support the concept of a shared international park and parallel legislative efforts to recognize the region's natural and cultural heritage."
+    },
+    {
+      "id": "nara-470417851-direct-supplement-lake-baikal-conservation-joint-statement",
+      "path": "assets/documents/1992-06-17-lake-baikal-conservation-joint-statement-nara.pdf",
+      "pages": 1,
+      "physicalPages": "113",
+      "derivativeToOriginalPhysicalPages": [
+        113
+      ],
+      "sha256": "deff462d2ddeaf6c560a7477eeeb788aaf511b23a9f9ea08f501c958b2ef2b61",
+      "size": 16553,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417851",
+      "originalScanSha256": "736d53f65f57d611247dc6953a348aee0abaf512a0db74ced13fb2696d7ad1ea",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C34%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-app-pg1263.htm",
+      "scope": "Official joint public statement",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The United States and Russia express intent to conserve the Lake Baikal ecosystem and expand cooperative basic scientific research."
+    },
+    {
+      "id": "nara-470417851-direct-supplement-central-bering-sea-fishing-joint-statement",
+      "path": "assets/documents/1992-06-17-central-bering-sea-fishing-joint-statement-nara.pdf",
+      "pages": 1,
+      "physicalPages": "114",
+      "derivativeToOriginalPhysicalPages": [
+        114
+      ],
+      "sha256": "7a2b4f181cb8c54df6cddc3d13af336505cb7e4bcb73bf60cc343f44f1d97551",
+      "size": 28672,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417851",
+      "originalScanSha256": "736d53f65f57d611247dc6953a348aee0abaf512a0db74ced13fb2696d7ad1ea",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C34%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-app-pg1263.htm",
+      "scope": "Official joint public statement",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush and Yeltsin call for states fishing the central Bering Sea to suspend fishing voluntarily in view of declining pollock stocks."
+    },
+    {
+      "id": "nara-470417851-direct-supplement-bering-sea-ecosystem-research-conservation",
+      "path": "assets/documents/1992-06-17-bering-sea-ecosystem-research-conservation-nara.pdf",
+      "pages": 1,
+      "physicalPages": "115",
+      "derivativeToOriginalPhysicalPages": [
+        115
+      ],
+      "sha256": "c9b311c954081b02940a84051cbf5d4b4cce78df2fb967ca6d7274356027aaf6",
+      "size": 29316,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417851",
+      "originalScanSha256": "736d53f65f57d611247dc6953a348aee0abaf512a0db74ced13fb2696d7ad1ea",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C34%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-app-pg1263.htm",
+      "scope": "Official joint public statement",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The United States and Russia agree on the importance of protecting Bering Sea biodiversity and studying declines in marine populations to support sustainable fisheries."
+    },
+    {
+      "id": "nara-470417851-direct-leaf-fathers-day-proclamation-6448-first-release-copy",
+      "path": "assets/documents/1992-06-17-fathers-day-proclamation-6448-first-release-copy-nara.pdf",
+      "pages": 2,
+      "physicalPages": "130-131",
+      "derivativeToOriginalPhysicalPages": [
+        130,
+        131
+      ],
+      "sha256": "c55c0afc0f05ec5e746aca86b4bf40259767ea8a9473e327b8cf2f9da5d8e3bd",
+      "size": 80636,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90689-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417851",
+      "originalScanSha256": "736d53f65f57d611247dc6953a348aee0abaf512a0db74ced13fb2696d7ad1ea",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C34%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg5326.pdf",
+      "scope": "Presidential proclamation",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush proclaims Sunday, June 21, 1992, Father's Day, and directs officials to display the United States flag on federal buildings."
+    },
+    {
+      "id": "nara-470418010-direct-supplement-letter-to-congress-gsp-former-yugoslav-republics",
+      "path": "assets/documents/1992-08-25-letter-to-congress-gsp-former-yugoslav-republics-nara.pdf",
+      "pages": 1,
+      "physicalPages": "15",
+      "derivativeToOriginalPhysicalPages": [
+        15
+      ],
+      "sha256": "719429373a6a149edb8e7d0291b75d1762a7de8149d262ace9ac788f8a035395",
+      "size": 20072,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90711-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418010",
+      "originalScanSha256": "eedb96689afb007e8259cbea479ac862bbde0468de5dd8653d2defefad0e8545",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-26",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/app/details/PPP-1992-book2/PPP-1992-book2-doc-pg1428-3",
+      "scope": "Official White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush advises congressional leaders of his intent to add former Yugoslav republics other than Serbia and Montenegro to the list of GSP beneficiaries."
+    },
+    {
+      "id": "nara-470418057-direct-supplement-caring-for-americas-forests-fact-sheet",
+      "path": "assets/documents/1992-09-14-caring-for-americas-forests-fact-sheet-nara.pdf",
+      "pages": 3,
+      "physicalPages": "110-112",
+      "derivativeToOriginalPhysicalPages": [
+        110,
+        111,
+        112
+      ],
+      "sha256": "98b4d823010277de0a08a60c06573c0d9a4a637ade07f0e21e43c16f49eb7a65",
+      "size": 96006,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90717-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418057",
+      "originalScanSha256": "e463257ad454b1cfd20ed7d9771d4edb70e7f76b58c1084891ac9184b0cf1347",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C38%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Official White House fact sheet",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The administration describes its approach to national forest recreation, economic activity, ecosystem management, reforestation, international forest conservation and fisheries."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "10ecc0558e3161c77141edec6052e5da59954851e97b01b48566634d8ef2c7b0",
+    "assets/documents/1991-06-12-white-house-response-nam-team-b-japan-nara.pdf": "bc6bb47e19fbe4fdbaa91a435e7ad90df3bb3ac8de98781a82e179dc2fe601cd",
+    "assets/documents/1991-11-12-porter-response-nam-economic-policy-letter-nara.pdf": "3ccf86c7f0fe96b9cf8eb4e860338592e0b7aea758f595caed0d94c947293a61",
+    "assets/documents/1991-12-05-acceleration-project-fact-sheet-nara.pdf": "2f9c70ea4698b5fc0856cb1c72efcfdc0d3b60ca7910d35a52aecf9ce4d0a4bf",
+    "assets/documents/1992-06-17-beringia-international-park-joint-statement-nara.pdf": "7dd79d69e3650f09227e200fd0bcc92f1ce6c4a14e2d850dc9745cc7583a6863",
+    "assets/documents/1992-06-17-lake-baikal-conservation-joint-statement-nara.pdf": "deff462d2ddeaf6c560a7477eeeb788aaf511b23a9f9ea08f501c958b2ef2b61",
+    "assets/documents/1992-06-17-central-bering-sea-fishing-joint-statement-nara.pdf": "7a2b4f181cb8c54df6cddc3d13af336505cb7e4bcb73bf60cc343f44f1d97551",
+    "assets/documents/1992-06-17-bering-sea-ecosystem-research-conservation-nara.pdf": "c9b311c954081b02940a84051cbf5d4b4cce78df2fb967ca6d7274356027aaf6",
+    "assets/documents/1992-06-17-fathers-day-proclamation-6448-first-release-copy-nara.pdf": "c55c0afc0f05ec5e746aca86b4bf40259767ea8a9473e327b8cf2f9da5d8e3bd",
+    "assets/documents/1992-08-25-letter-to-congress-gsp-former-yugoslav-republics-nara.pdf": "719429373a6a149edb8e7d0291b75d1762a7de8149d262ace9ac788f8a035395",
+    "assets/documents/1992-09-14-caring-for-americas-forests-fact-sheet-nara.pdf": "98b4d823010277de0a08a60c06573c0d9a4a637ade07f0e21e43c16f49eb7a65",
+    "assets/documents/1991-06-to-1992-09-environment-trade-administration-checksums.tsv": "d3425d0d6c1c0ba5fa8c7a0df1180224bf89e10907ac72db24db31a5f5500899"
+  },
+  "change": "Ten complete official public economic, trade, environmental and ceremonial historical documents from four NARA Presidential Daily Files folders; 17 scan-exact physical folios. Nine existing entries gain exact PDF scans and one parent-group component separately identifies the first of two duplicate proclamation copies; no duplicate copied. Four June 17 summit joint environmental statements independently corroborated by Public Papers release checklist, not treaties or proof of implementation. The September 14 forestry factsheet retains inverted first and third scan pages; the August 25 GSP letter was released August 26. No prior bytes, IDs or source routes removed."
+}
