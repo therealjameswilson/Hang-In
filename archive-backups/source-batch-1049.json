@@ -1,0 +1,197 @@
+{
+  "commit": "4aaf3e5202d238997283d00b443904de1de83eb5",
+  "tree": "e9af25f25010ac788665bc768e9c0e8f79520ec9",
+  "count": 1049,
+  "totalPdfBytes": 71183590,
+  "bytes": 191599,
+  "gitBlob": "4f298c088ba2db1a3a9670c5c5333fb3c81e6926",
+  "sha256": "868d1d2c9cdc717ce00ac4b5c12a608e62d1b88719ef133c4dd305085e874f70",
+  "pinnedExactPaths": 12,
+  "originalFolderCount": 1028,
+  "preservedPriorPdfCount": 1039,
+  "archiveZipBytes": 68927509,
+  "archiveZipObservedSha256": "e0a71fd84a955d2e92a597bc19bb81b35409f7cac887266170f61179b46fe54d",
+  "previousLiveCount": 1039,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 11,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/4aaf3e5202d238997283d00b443904de1de83eb5",
+  "change": "Ten archival presidential farewell letters dated January 13, 1993, independently isolated from a larger folder filed under January 11. The South African State President letter retains both physically consecutive pages. Other complete individual letters use one leaf each; adjacent correspondence is not duplicated or copied. All previous links, citations and bytes were preserved.",
+  "liveVerified": {
+    "assets/app.js": "7605b34a51db0e00f370885fd950162c1a8bab2849b1228114ff1a57cbd99e83",
+    "assets/documents/1993-01-13-george-bush-farewell-richard-von-weizsaecker-nara.pdf": "c0f1b4dcce1510c30b2e5706ac7bd17206d299053dcd7f578872521a3d95db49",
+    "assets/documents/1993-01-13-george-bush-farewell-mario-soares-nara.pdf": "4a36a418ec05f9db3e8f57b23fbfda5eb20bf62fad432adc6a3950857b900783",
+    "assets/documents/1993-01-13-george-bush-farewell-jacques-delors-nara.pdf": "c84961fde9e45e7ca85350a3e5575f03eea7acb5041817617c9b5da50df73a74",
+    "assets/documents/1993-01-13-george-bush-farewell-franz-vranitzky-nara.pdf": "b6655cf9d09d8a365b86956730437e161dda6ecd8588072b48c7195aa5d84fbc",
+    "assets/documents/1993-01-13-george-bush-farewell-queen-beatrix-nara.pdf": "735f72fd9e14c668649d4ceb2a6e7631e46ed9a71377c32f4fa8fe3981d20cf3",
+    "assets/documents/1993-01-13-george-bush-farewell-juan-carlos-i-nara.pdf": "70b939b67b7931b81b14d62de5f3dfcdc74c9aa0d9bbb154ee75a6569e97060e",
+    "assets/documents/1993-01-13-george-bush-farewell-pope-john-paul-ii-nara.pdf": "2173becc738f008ccd690d680e099cb3450c61ee24012bd7da5dfe087264b110",
+    "assets/documents/1993-01-13-george-bush-farewell-fw-de-klerk-nara.pdf": "326ae87cf78bfd42f68468ce2e955cfde498e6ac3dc404c848db5ee268d0671d",
+    "assets/documents/1993-01-13-george-bush-farewell-nelson-mandela-nara.pdf": "b533581872390353cb4e052a243123cca173ec63c1e9aaa26f2d87b704a233e1",
+    "assets/documents/1993-01-13-george-bush-farewell-boutros-boutros-ghali-nara.pdf": "fd9d208933f389bb04002ceeb42f8512a112b4a2c05e14920ef178be42a4c79b",
+    "assets/documents/1993-01-13-presidential-farewell-letters-checksums.tsv": "495c8edf3581de0cd1ca5dc4b8249f2c13acadf6c1114e89339d994e87838ec8"
+  },
+  "records": [
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-richard-von-weizsaecker",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-richard-von-weizsaecker-nara.pdf",
+      "pages": 1,
+      "physicalPages": "73",
+      "derivativeToOriginalPhysicalPages": [
+        73
+      ],
+      "sha256": "c0f1b4dcce1510c30b2e5706ac7bd17206d299053dcd7f578872521a3d95db49",
+      "size": 13964,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-mario-soares",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-mario-soares-nara.pdf",
+      "pages": 1,
+      "physicalPages": "74",
+      "derivativeToOriginalPhysicalPages": [
+        74
+      ],
+      "sha256": "4a36a418ec05f9db3e8f57b23fbfda5eb20bf62fad432adc6a3950857b900783",
+      "size": 15715,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-jacques-delors",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-jacques-delors-nara.pdf",
+      "pages": 1,
+      "physicalPages": "75",
+      "derivativeToOriginalPhysicalPages": [
+        75
+      ],
+      "sha256": "c84961fde9e45e7ca85350a3e5575f03eea7acb5041817617c9b5da50df73a74",
+      "size": 14605,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-franz-vranitzky",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-franz-vranitzky-nara.pdf",
+      "pages": 1,
+      "physicalPages": "76",
+      "derivativeToOriginalPhysicalPages": [
+        76
+      ],
+      "sha256": "b6655cf9d09d8a365b86956730437e161dda6ecd8588072b48c7195aa5d84fbc",
+      "size": 13595,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-queen-beatrix",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-queen-beatrix-nara.pdf",
+      "pages": 1,
+      "physicalPages": "78",
+      "derivativeToOriginalPhysicalPages": [
+        78
+      ],
+      "sha256": "735f72fd9e14c668649d4ceb2a6e7631e46ed9a71377c32f4fa8fe3981d20cf3",
+      "size": 14151,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-juan-carlos-i",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-juan-carlos-i-nara.pdf",
+      "pages": 1,
+      "physicalPages": "79",
+      "derivativeToOriginalPhysicalPages": [
+        79
+      ],
+      "sha256": "70b939b67b7931b81b14d62de5f3dfcdc74c9aa0d9bbb154ee75a6569e97060e",
+      "size": 16414,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-pope-john-paul-ii",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-pope-john-paul-ii-nara.pdf",
+      "pages": 1,
+      "physicalPages": "81",
+      "derivativeToOriginalPhysicalPages": [
+        81
+      ],
+      "sha256": "2173becc738f008ccd690d680e099cb3450c61ee24012bd7da5dfe087264b110",
+      "size": 15647,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-fw-de-klerk",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-fw-de-klerk-nara.pdf",
+      "pages": 2,
+      "physicalPages": "82–83",
+      "derivativeToOriginalPhysicalPages": [
+        82,
+        83
+      ],
+      "sha256": "326ae87cf78bfd42f68468ce2e955cfde498e6ac3dc404c848db5ee268d0671d",
+      "size": 28127,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-nelson-mandela",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-nelson-mandela-nara.pdf",
+      "pages": 1,
+      "physicalPages": "84",
+      "derivativeToOriginalPhysicalPages": [
+        84
+      ],
+      "sha256": "b533581872390353cb4e052a243123cca173ec63c1e9aaa26f2d87b704a233e1",
+      "size": 21268,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-boutros-boutros-ghali",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-boutros-boutros-ghali-nara.pdf",
+      "pages": 1,
+      "physicalPages": "88",
+      "derivativeToOriginalPhysicalPages": [
+        88
+      ],
+      "sha256": "fd9d208933f389bb04002ceeb42f8512a112b4a2c05e14920ef178be42a4c79b",
+      "size": 22188,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    }
+  ]
+}
