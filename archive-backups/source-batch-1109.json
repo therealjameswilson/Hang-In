@@ -1,0 +1,202 @@
+{
+  "commit": "f1949b3b339c3a185ec73a980974a19a1e09749c",
+  "tree": "8ccb63faab498961b1ce2b96660fa8699c19a451",
+  "count": 1109,
+  "totalPdfBytes": 72462672,
+  "sha256": "65ee2d7976c0cbf053a4470dfba406adc0fb2d9c18fe20e77c84ad8a89e2672d",
+  "preservedPriorPdfCount": 1099,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/f1949b3b339c3a185ec73a980974a19a1e09749c",
+  "archiveZipBytes": 70190225,
+  "archiveZipObservedSha256": "67147c9d774eed8ca860fcae3c541defa51d909c2e65191046909528e3b4951e",
+  "previousLiveCount": 1099,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 12,
+  "records": [
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-thomas-klestil",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-thomas-klestil-nara.pdf",
+      "pages": 1,
+      "physicalPages": "77",
+      "derivativeToOriginalPhysicalPages": [
+        77
+      ],
+      "sha256": "5cd24ff6eef84a05ee3830400d8d3fba49fd4dd38390ca8761b81942fe2c5265",
+      "size": 14586,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-poul-schluter",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-poul-schluter-nara.pdf",
+      "pages": 1,
+      "physicalPages": "80",
+      "derivativeToOriginalPhysicalPages": [
+        80
+      ],
+      "sha256": "cd111ec9fea945774237a215c331dd3933d6ec0017059193286c4fe55cb28ea0",
+      "size": 14067,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-abdou-diouf",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-abdou-diouf-nara.pdf",
+      "pages": 1,
+      "physicalPages": "85",
+      "derivativeToOriginalPhysicalPages": [
+        85
+      ],
+      "sha256": "7f1c55beafa56335f5a1881ab5d08ccc27d85b77c929933444f5ae33f909554b",
+      "size": 21228,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-robert-mugabe",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-robert-mugabe-nara.pdf",
+      "pages": 2,
+      "physicalPages": "86–87",
+      "derivativeToOriginalPhysicalPages": [
+        86,
+        87
+      ],
+      "sha256": "ec5fadb3973da34c1df9351dc74e84eebbafd0e92ab24c67c8e441f3c218dcde",
+      "size": 32127,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-felix-houphouet-boigny",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-felix-houphouet-boigny-nara.pdf",
+      "pages": 1,
+      "physicalPages": "110",
+      "derivativeToOriginalPhysicalPages": [
+        110
+      ],
+      "sha256": "1e5861ead4eba3f93f2e2d4b889fe12f78e65c5e75aca6f699f88aa705a62e10",
+      "size": 18827,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-suleyman-demirel",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-suleyman-demirel-nara.pdf",
+      "pages": 1,
+      "physicalPages": "117",
+      "derivativeToOriginalPhysicalPages": [
+        117
+      ],
+      "sha256": "8f7b9c69a050984ef282352d1500c8244e4fa1d52b7555cbac402c2d747e9be2",
+      "size": 27645,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image.",
+      "officialCrossReference": "https://bush41library.tamu.edu/files/memcons-telcons/1992-06-23--Demirel.pdf#page=1",
+      "officialCrossReferenceScope": "The June 23, 1992 call scan is a distinct, earlier primary source. This January letter is not the transcript or proof of a separate call."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-manfred-woerner",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-manfred-woerner-nara.pdf",
+      "pages": 1,
+      "physicalPages": "119",
+      "derivativeToOriginalPhysicalPages": [
+        119
+      ],
+      "sha256": "3ed19a91ddc45d0cbfa37e214baee79d673b7fbddb9677e64ab1fc893a3ec6a3",
+      "size": 27697,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image.",
+      "officialCrossReference": "https://www.govinfo.gov/app/details/PPP-1991-book1/PPP-1991-book1-doc-pg722",
+      "officialCrossReferenceScope": "The June 1991 Fitzwater readout uses the printed name form and is independent evidence of discussions about the London-to-Rome NATO transition. It is not the January 13, 1993 farewell letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-roh-tae-woo",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-roh-tae-woo-nara.pdf",
+      "pages": 2,
+      "physicalPages": "124–125",
+      "derivativeToOriginalPhysicalPages": [
+        124,
+        125
+      ],
+      "sha256": "227cb4eb2db24e690ccc6f52604e2b1a6792d3052fbb37bff51920d149751978",
+      "size": 32353,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/travels/president/korea-south",
+      "officialCrossReferenceScope": "The State travel history confirms the January 5–7, 1992 Seoul visit recalled by Bush, not receipt of the later farewell letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-soeharto",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-soeharto-nara.pdf",
+      "pages": 1,
+      "physicalPages": "132",
+      "derivativeToOriginalPhysicalPages": [
+        132
+      ],
+      "sha256": "5b84abb610094a8c9c71dc220388a259d3270e9ee178acdc8f0c95106a372620",
+      "size": 14748,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-paul-keating",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-paul-keating-nara.pdf",
+      "pages": 1,
+      "physicalPages": "133",
+      "derivativeToOriginalPhysicalPages": [
+        133
+      ],
+      "sha256": "39ac2903b7d84b3e25a7803125fa338a77ebe294a1fd78693460fa66860e5eab",
+      "size": 14716,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "f388e06bf5ccd0cd59751880080548cc12b925994832df83f28f4cef472d6503",
+    "assets/documents/1993-01-13-george-bush-farewell-thomas-klestil-nara.pdf": "5cd24ff6eef84a05ee3830400d8d3fba49fd4dd38390ca8761b81942fe2c5265",
+    "assets/documents/1993-01-13-george-bush-farewell-poul-schluter-nara.pdf": "cd111ec9fea945774237a215c331dd3933d6ec0017059193286c4fe55cb28ea0",
+    "assets/documents/1993-01-13-george-bush-farewell-abdou-diouf-nara.pdf": "7f1c55beafa56335f5a1881ab5d08ccc27d85b77c929933444f5ae33f909554b",
+    "assets/documents/1993-01-13-george-bush-farewell-robert-mugabe-nara.pdf": "ec5fadb3973da34c1df9351dc74e84eebbafd0e92ab24c67c8e441f3c218dcde",
+    "assets/documents/1993-01-13-george-bush-farewell-felix-houphouet-boigny-nara.pdf": "1e5861ead4eba3f93f2e2d4b889fe12f78e65c5e75aca6f699f88aa705a62e10",
+    "assets/documents/1993-01-13-george-bush-farewell-suleyman-demirel-nara.pdf": "8f7b9c69a050984ef282352d1500c8244e4fa1d52b7555cbac402c2d747e9be2",
+    "assets/documents/1993-01-13-george-bush-farewell-manfred-woerner-nara.pdf": "3ed19a91ddc45d0cbfa37e214baee79d673b7fbddb9677e64ab1fc893a3ec6a3",
+    "assets/documents/1993-01-13-george-bush-farewell-roh-tae-woo-nara.pdf": "227cb4eb2db24e690ccc6f52604e2b1a6792d3052fbb37bff51920d149751978",
+    "assets/documents/1993-01-13-george-bush-farewell-soeharto-nara.pdf": "5b84abb610094a8c9c71dc220388a259d3270e9ee178acdc8f0c95106a372620",
+    "assets/documents/1993-01-13-george-bush-farewell-paul-keating-nara.pdf": "39ac2903b7d84b3e25a7803125fa338a77ebe294a1fd78693460fa66860e5eab",
+    "assets/documents/1993-01-13-presidential-farewell-letters-diplomatic-series-7-checksums.tsv": "ed1de003356ba9231be59d63399efb9e4ecf66fa94141b6a9e6622428ff8d4c3"
+  },
+  "change": "Ten individually reviewed complete official White House farewell letters dated January 13, 1993, from twelve exact original physical folios. The Jan. 11 folder label records archival placement, not the letter date. Mugabe and Roh each include their complete numbered signed continuations; their neighboring letters remain separate. All prior files, citations and original links retained."
+}
