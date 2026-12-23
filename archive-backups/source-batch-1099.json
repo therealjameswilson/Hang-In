@@ -1,0 +1,201 @@
+{
+  "commit": "0851de2a9b9ed273da5484adeb0375ef3c1bb11f",
+  "tree": "ed8a16bc99e44f7f742f41ac36718da30e180601",
+  "count": 1099,
+  "totalPdfBytes": 72244678,
+  "sha256": "45f60db4a9efdb741413359a69f0315b54893b05c218559fc83235163aeeed60",
+  "preservedPriorPdfCount": 1089,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/0851de2a9b9ed273da5484adeb0375ef3c1bb11f",
+  "archiveZipBytes": 69975560,
+  "archiveZipObservedSha256": "ef20aa219cc71404ab8abedff667963f8fa8656d339cb7bc6c52fc1fc0dae2b6",
+  "previousLiveCount": 1089,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 11,
+  "records": [
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-luis-alberto-lacalle",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-luis-alberto-lacalle-nara.pdf",
+      "pages": 1,
+      "physicalPages": "149",
+      "derivativeToOriginalPhysicalPages": [
+        149
+      ],
+      "sha256": "78580c21353713cd0723a9167869d4b5d7b779eaf26ef722f6311a1f55c3e16b",
+      "size": 18171,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-jaime-paz-zamora",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-jaime-paz-zamora-nara.pdf",
+      "pages": 1,
+      "physicalPages": "150",
+      "derivativeToOriginalPhysicalPages": [
+        150
+      ],
+      "sha256": "d8c5ff5fbee3171f66f5d7ab6e14e64ec6644d7d624c511ba946d15bce3e8203",
+      "size": 16396,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-sixto-duran-ballen",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-sixto-duran-ballen-nara.pdf",
+      "pages": 1,
+      "physicalPages": "151",
+      "derivativeToOriginalPhysicalPages": [
+        151
+      ],
+      "sha256": "fe1f87c037bc609ee72d33796dfb9320fdab24912c442d0555157299139a4197",
+      "size": 15077,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-cesar-gaviria",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-cesar-gaviria-nara.pdf",
+      "pages": 1,
+      "physicalPages": "152",
+      "derivativeToOriginalPhysicalPages": [
+        152
+      ],
+      "sha256": "b8099e5db2ca02600e05a4ff5b7402c5a05d7c8f8dbffd74faba868012d40f79",
+      "size": 23301,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-carlos-andres-perez",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-carlos-andres-perez-nara.pdf",
+      "pages": 1,
+      "physicalPages": "153",
+      "derivativeToOriginalPhysicalPages": [
+        153
+      ],
+      "sha256": "d32af06098ba5386fb2563f14c6bd2e6a4ae1ffd198e01fcb7f7f44b6eb02666",
+      "size": 21889,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-kiichi-miyazawa",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-kiichi-miyazawa-nara.pdf",
+      "pages": 2,
+      "physicalPages": "158–159",
+      "derivativeToOriginalPhysicalPages": [
+        158,
+        159
+      ],
+      "sha256": "9cd96c7255e30ef4bf2ac9b163cd53b7422c1e7de24b517de87954a529d4b556",
+      "size": 33235,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image.",
+      "officialCrossReference": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg630.htm",
+      "officialCrossReferenceScope": "April 23, 1992 Public Papers address confirms the separately documented Tokyo Declaration and plan; not evidence of this January letter’s receipt."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-turgut-ozal",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-turgut-ozal-nara.pdf",
+      "pages": 1,
+      "physicalPages": "160",
+      "derivativeToOriginalPhysicalPages": [
+        160
+      ],
+      "sha256": "0df81b34b376c4271fc08e0db56a2007c89fe547ace5591e056ee5d32264a247",
+      "size": 15323,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-constantine-mitsotakis",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-constantine-mitsotakis-nara.pdf",
+      "pages": 1,
+      "physicalPages": "161",
+      "derivativeToOriginalPhysicalPages": [
+        161
+      ],
+      "sha256": "6ce65967d5310549e018ef9976abe4ae4a048f1ca9bf4a5e4e25904efca46387",
+      "size": 18457,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image.",
+      "officialCrossReference": "https://www.govinfo.gov/content/pkg/PPP-1991-book2/pdf/PPP-1991-book2.pdf#page=137",
+      "officialCrossReferenceScope": "July 18, 1991 news conference confirms the given-name variant Constantinos and earlier high-level Greek-U.S. diplomacy; not a witness to this letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-giuliano-amato",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-giuliano-amato-nara.pdf",
+      "pages": 1,
+      "physicalPages": "162",
+      "derivativeToOriginalPhysicalPages": [
+        162
+      ],
+      "sha256": "1e9fd0a24a0cca40bc803e318bbf2f60bc2b3dfcca92948ca49cdcc3ca5b60fe",
+      "size": 28203,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-carlos-menem",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-carlos-menem-nara.pdf",
+      "pages": 1,
+      "physicalPages": "163",
+      "derivativeToOriginalPhysicalPages": [
+        163
+      ],
+      "sha256": "a15e10d625438c2abb17005afbd0fd12b3f0548d3179a1c42b6c3e0837c55880",
+      "size": 24263,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The January 13 date and complete physical extent derive from the letter image.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/travels/president/argentina",
+      "officialCrossReferenceScope": "The U.S. State Department travel register confirms Bush’s diplomatic relationship with Menem in Buenos Aires; not proof of the letter’s delivery."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "89d771a9ad0820dba78f50972fd6413feea02203717d5594d9bf6c0a7342a180",
+    "assets/documents/1993-01-13-george-bush-farewell-luis-alberto-lacalle-nara.pdf": "78580c21353713cd0723a9167869d4b5d7b779eaf26ef722f6311a1f55c3e16b",
+    "assets/documents/1993-01-13-george-bush-farewell-jaime-paz-zamora-nara.pdf": "d8c5ff5fbee3171f66f5d7ab6e14e64ec6644d7d624c511ba946d15bce3e8203",
+    "assets/documents/1993-01-13-george-bush-farewell-sixto-duran-ballen-nara.pdf": "fe1f87c037bc609ee72d33796dfb9320fdab24912c442d0555157299139a4197",
+    "assets/documents/1993-01-13-george-bush-farewell-cesar-gaviria-nara.pdf": "b8099e5db2ca02600e05a4ff5b7402c5a05d7c8f8dbffd74faba868012d40f79",
+    "assets/documents/1993-01-13-george-bush-farewell-carlos-andres-perez-nara.pdf": "d32af06098ba5386fb2563f14c6bd2e6a4ae1ffd198e01fcb7f7f44b6eb02666",
+    "assets/documents/1993-01-13-george-bush-farewell-kiichi-miyazawa-nara.pdf": "9cd96c7255e30ef4bf2ac9b163cd53b7422c1e7de24b517de87954a529d4b556",
+    "assets/documents/1993-01-13-george-bush-farewell-turgut-ozal-nara.pdf": "0df81b34b376c4271fc08e0db56a2007c89fe547ace5591e056ee5d32264a247",
+    "assets/documents/1993-01-13-george-bush-farewell-constantine-mitsotakis-nara.pdf": "6ce65967d5310549e018ef9976abe4ae4a048f1ca9bf4a5e4e25904efca46387",
+    "assets/documents/1993-01-13-george-bush-farewell-giuliano-amato-nara.pdf": "1e9fd0a24a0cca40bc803e318bbf2f60bc2b3dfcca92948ca49cdcc3ca5b60fe",
+    "assets/documents/1993-01-13-george-bush-farewell-carlos-menem-nara.pdf": "a15e10d625438c2abb17005afbd0fd12b3f0548d3179a1c42b6c3e0837c55880",
+    "assets/documents/1993-01-13-presidential-farewell-letters-diplomatic-series-6-checksums.tsv": "20a43ddd2af40233ab59cc1efd17ba5aac433f8e9014b1c30d1cfb2b57a6fb13"
+  },
+  "change": "Ten individually reviewed complete official White House farewell letters dated January 13, 1993, from eleven exact original physical folios. The Jan. 11 folder label records archival placement, not the letter date. Miyazawa’s numbered signed continuation is included; Menem’s letter is the folder’s actual last page. All prior files, citations and original links retained."
+}
