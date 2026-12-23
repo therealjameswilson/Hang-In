@@ -1,0 +1,203 @@
+{
+  "commit": "c743f5d0f1e79d4567b7c04d7568f6845eec3e9c",
+  "tree": "bb931b6b3f2e10be34aea51b714b08967bda9131",
+  "count": 1059,
+  "totalPdfBytes": 71427008,
+  "bytes": 193441,
+  "gitBlob": "72fcbd6a56219a83610e0ac54bd635faf0d805b9",
+  "sha256": "e6a505b26bc4532fd2edf4de4fbabf9c4662fcfa71fa53e55714f922cafcca7e",
+  "pinnedExactPaths": 12,
+  "originalFolderCount": 1028,
+  "preservedPriorPdfCount": 1049,
+  "archiveZipBytes": 69166744,
+  "archiveZipObservedSha256": "d16fcdfccb4c82d579aa02622b6ba87f10518db5c9b1d13dfd47f535a0775da5",
+  "previousLiveCount": 1049,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 13,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/c743f5d0f1e79d4567b7c04d7568f6845eec3e9c",
+  "change": "Ten archival presidential farewell letters dated January 13, 1993, independently isolated from a larger folder filed under January 11. Letters to Egypt’s Hosni Mubarak, Israel’s Yitzhak Rabin and Britain’s John Major each retain their two physically consecutive pages. Other complete individual letters use one leaf each; adjacent correspondence is not duplicated or copied. All previous links, citations and bytes were preserved.",
+  "liveVerified": {
+    "assets/app.js": "b13440b0f6f314f6b108c4d993f407f659e4151554ca665ff5b4cd49d9d7ea91",
+    "assets/documents/1993-01-13-george-bush-farewell-elias-hraoui-nara.pdf": "3fdc80e5b945a0bcf97eb04d9d00b8e0874a96a130afdeb75963499e30a2eeb7",
+    "assets/documents/1993-01-13-george-bush-farewell-pv-narasimha-rao-nara.pdf": "dd1fea765b47cc48c6e95de66733b6574b9fde0eb58f598d81aeac783a9829eb",
+    "assets/documents/1993-01-13-george-bush-farewell-nawaz-sharif-nara.pdf": "8cb1f539662b8fd23e624c88e129d3a6a87bad697aeac6a59d0b149784c58ef6",
+    "assets/documents/1993-01-13-george-bush-farewell-king-hussein-nara.pdf": "8d71ef23f2d2c45eb9ee6cf92887cb031cdf3d42643a7f02070f7e50e52de1a1",
+    "assets/documents/1993-01-13-george-bush-farewell-hosni-mubarak-nara.pdf": "dacb9b5d3b6b6e9103e7a18e913c874765de334ad913026bca2090a70b4a20a9",
+    "assets/documents/1993-01-13-george-bush-farewell-hassan-ii-nara.pdf": "379919dac91edffe25bfa706cff21dd0bbaf5ddfabcf20c595ae8603a2b62e68",
+    "assets/documents/1993-01-13-george-bush-farewell-yitzhak-rabin-nara.pdf": "3fa630f741d46e79a88fd4eb08fd504295d2cacfe0289a13e79d36ea515628b5",
+    "assets/documents/1993-01-13-george-bush-farewell-john-major-nara.pdf": "5e9ad8d2982a44f3ee438be92ddc26c15bf69c802b7e279f56c93d2e2446e9fa",
+    "assets/documents/1993-01-13-george-bush-farewell-gro-harlem-brundtland-nara.pdf": "82a970d0e055cebf8e9906cbe978b856685613d611e561783a96c86717c5f7b0",
+    "assets/documents/1993-01-13-george-bush-farewell-mauno-koivisto-nara.pdf": "31a45f8da21bf7c29cdd9d2fec759f1b815c2e6a2aee0b211ac24c13f20d3419",
+    "assets/documents/1993-01-13-presidential-farewell-letters-diplomatic-series-2-checksums.tsv": "f72135a7f9156170c361ddad3507780b297d9be0499dca312d23ed7b30272292"
+  },
+  "records": [
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-elias-hraoui",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-elias-hraoui-nara.pdf",
+      "pages": 1,
+      "physicalPages": "89",
+      "derivativeToOriginalPhysicalPages": [
+        89
+      ],
+      "sha256": "3fdc80e5b945a0bcf97eb04d9d00b8e0874a96a130afdeb75963499e30a2eeb7",
+      "size": 20326,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-pv-narasimha-rao",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-pv-narasimha-rao-nara.pdf",
+      "pages": 1,
+      "physicalPages": "90",
+      "derivativeToOriginalPhysicalPages": [
+        90
+      ],
+      "sha256": "dd1fea765b47cc48c6e95de66733b6574b9fde0eb58f598d81aeac783a9829eb",
+      "size": 21692,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/visits/india",
+      "officialCrossReferenceScope": "State Department renders the name Narasimha Rao; the original address block spells it Narashimha Rao. The January 31, 1992 visit is not this January 13, 1993 letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-nawaz-sharif",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-nawaz-sharif-nara.pdf",
+      "pages": 1,
+      "physicalPages": "91",
+      "derivativeToOriginalPhysicalPages": [
+        91
+      ],
+      "sha256": "8cb1f539662b8fd23e624c88e129d3a6a87bad697aeac6a59d0b149784c58ef6",
+      "size": 22657,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-king-hussein",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-king-hussein-nara.pdf",
+      "pages": 1,
+      "physicalPages": "94",
+      "derivativeToOriginalPhysicalPages": [
+        94
+      ],
+      "sha256": "8d71ef23f2d2c45eb9ee6cf92887cb031cdf3d42643a7f02070f7e50e52de1a1",
+      "size": 21972,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2196.htm",
+      "officialCrossReferenceScope": "Contemporaneous Fitzwater readout independently corroborates the December 16, 1992 meeting and peace and sanctions themes, not the text or delivery of the January letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-hosni-mubarak",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-hosni-mubarak-nara.pdf",
+      "pages": 2,
+      "physicalPages": "95–96",
+      "derivativeToOriginalPhysicalPages": [
+        95,
+        96
+      ],
+      "sha256": "dacb9b5d3b6b6e9103e7a18e913c874765de334ad913026bca2090a70b4a20a9",
+      "size": 26910,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-hassan-ii",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-hassan-ii-nara.pdf",
+      "pages": 1,
+      "physicalPages": "97",
+      "derivativeToOriginalPhysicalPages": [
+        97
+      ],
+      "sha256": "379919dac91edffe25bfa706cff21dd0bbaf5ddfabcf20c595ae8603a2b62e68",
+      "size": 22497,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-yitzhak-rabin",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-yitzhak-rabin-nara.pdf",
+      "pages": 2,
+      "physicalPages": "100–101",
+      "derivativeToOriginalPhysicalPages": [
+        100,
+        101
+      ],
+      "sha256": "3fa630f741d46e79a88fd4eb08fd504295d2cacfe0289a13e79d36ea515628b5",
+      "size": 34048,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-john-major",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-john-major-nara.pdf",
+      "pages": 2,
+      "physicalPages": "103–104",
+      "derivativeToOriginalPhysicalPages": [
+        103,
+        104
+      ],
+      "sha256": "5e9ad8d2982a44f3ee438be92ddc26c15bf69c802b7e279f56c93d2e2446e9fa",
+      "size": 31957,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-gro-harlem-brundtland",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-gro-harlem-brundtland-nara.pdf",
+      "pages": 1,
+      "physicalPages": "105",
+      "derivativeToOriginalPhysicalPages": [
+        105
+      ],
+      "sha256": "82a970d0e055cebf8e9906cbe978b856685613d611e561783a96c86717c5f7b0",
+      "size": 21925,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-mauno-koivisto",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-mauno-koivisto-nara.pdf",
+      "pages": 1,
+      "physicalPages": "106",
+      "derivativeToOriginalPhysicalPages": [
+        106
+      ],
+      "sha256": "31a45f8da21bf7c29cdd9d2fec759f1b815c2e6a2aee0b211ac24c13f20d3419",
+      "size": 19434,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    }
+  ]
+}
