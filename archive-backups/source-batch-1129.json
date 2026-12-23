@@ -1,0 +1,210 @@
+{
+  "commit": "6d3c49bc3865df0b15a6db00d3cba66088d5ca9a",
+  "tree": "cd595e325105a4cb09321cb747125bdc0b405d0a",
+  "count": 1129,
+  "totalPdfBytes": 73736126,
+  "sha256": "ba3760c0e0eec36ce136602d4a7cda6efffd76621adce7f39c8f56224c18b6be",
+  "preservedPriorPdfCount": 1119,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/6d3c49bc3865df0b15a6db00d3cba66088d5ca9a",
+  "archiveZipBytes": 71393109,
+  "archiveZipObservedSha256": "fba42fabf2d4cdfe0212520191625bd5a3036cfd32a72bdec4817f9f0f0a69e2",
+  "previousLiveCount": 1119,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 14,
+  "records": [
+    {
+      "id": "nara-470418221-direct-leaf-environment-conservation-awards-press-facsimile",
+      "path": "assets/documents/1992-12-02-environment-conservation-awards-press-facsimile-nara.pdf",
+      "pages": 3,
+      "physicalPages": "13–15",
+      "derivativeToOriginalPhysicalPages": [
+        13,
+        14,
+        15
+      ],
+      "sha256": "c0289486a709b2017ce65eb7312454860b3f8bb6cd8138cd3b2697c1af6293bf",
+      "size": 174736,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90739-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418221",
+      "originalScanSha256": "1642b471dabd790b9815c9e72f1c1520a96ea5972a81f06f51f7ede937ac51e9",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C41%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "White House press release of presidential remarks",
+      "officialCrossReference": "https://www.govinfo.gov/app/details/PPP-1992-book2/PPP-1992-book2-doc-pg2171-2",
+      "officialCrossReferenceScope": "Public Papers dated December 2, pp. 2171–2174, confirms event and published remarks. This three-page original press release is an alternate documentary witness."
+    },
+    {
+      "id": "nara-470418221-direct-leaf-edgehill-nashville-daily-point-of-light",
+      "path": "assets/documents/1992-12-02-edgehill-nashville-daily-point-of-light-nara.pdf",
+      "pages": 1,
+      "physicalPages": "16",
+      "derivativeToOriginalPhysicalPages": [
+        16
+      ],
+      "sha256": "b25437f154ee6e59cfa5f99aef16f9e1b8a2dd2d40bbd21eab7369ce5c063fdf",
+      "size": 34198,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90739-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418221",
+      "originalScanSha256": "1642b471dabd790b9815c9e72f1c1520a96ea5972a81f06f51f7ede937ac51e9",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C41%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "White House press release"
+    },
+    {
+      "id": "nara-470418221-direct-leaf-environment-conservation-award-recipient-announcement",
+      "path": "assets/documents/1992-12-02-environment-conservation-award-recipient-announcement-nara.pdf",
+      "pages": 2,
+      "physicalPages": "17–18",
+      "derivativeToOriginalPhysicalPages": [
+        17,
+        18
+      ],
+      "sha256": "0a439ff320c14913effd0bff8c6c07e9a78de346d4576268700c69d8e3e9185d",
+      "size": 42470,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90739-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418221",
+      "originalScanSha256": "1642b471dabd790b9815c9e72f1c1520a96ea5972a81f06f51f7ede937ac51e9",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C41%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "White House press release"
+    },
+    {
+      "id": "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+      "path": "assets/documents/1992-12-09-boskin-november-ppi-unemployment-president-nara.pdf",
+      "pages": 1,
+      "physicalPages": "103",
+      "derivativeToOriginalPhysicalPages": [
+        103
+      ],
+      "sha256": "217ebb24a1ff44dae8cd4d8bae031577a79f344b68f799bff06d01d393a983f7",
+      "size": 482550,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90741-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418239",
+      "originalScanSha256": "36600964b35e71a2ff13d3819e2780863e4329a6dbb5216ad034ef2259bc37cf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C42%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "Council of Economic Advisers memorandum to President"
+    },
+    {
+      "id": "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+      "path": "assets/documents/1992-12-10-boskin-ppi-november-senior-staff-nara.pdf",
+      "pages": 1,
+      "physicalPages": "104",
+      "derivativeToOriginalPhysicalPages": [
+        104
+      ],
+      "sha256": "3cec4b2d5ccc51e906be997e8d4721404770778bd3824ae3e98f05408de6b428",
+      "size": 27673,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90741-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418239",
+      "originalScanSha256": "36600964b35e71a2ff13d3819e2780863e4329a6dbb5216ad034ef2259bc37cf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C42%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "Council of Economic Advisers staff memorandum"
+    },
+    {
+      "id": "nara-470418271-direct-leaf-zoellick-hickel-wetlands-cover-memo",
+      "path": "assets/documents/1992-12-28-zoellick-hickel-wetlands-cover-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "41",
+      "derivativeToOriginalPhysicalPages": [
+        41
+      ],
+      "sha256": "801bc4c6eb3d3d664b2bed3bf57739d4d3bd2a8180b594a7c0f88680bc082575",
+      "size": 10669,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90745-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418271",
+      "originalScanSha256": "f58e232612d9e79b60afef9b389094ccb29aa62ff8a77f1660bdd8ef62230c9f",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C42%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "White House cover memorandum"
+    },
+    {
+      "id": "nara-470418271-direct-leaf-draft-bush-hickel-wetlands-letter",
+      "path": "assets/documents/1992-12-28-draft-bush-hickel-wetlands-letter-nara.pdf",
+      "pages": 1,
+      "physicalPages": "42",
+      "derivativeToOriginalPhysicalPages": [
+        42
+      ],
+      "sha256": "28615e8c42939e950a203b1122b719b56ad432e07228bda4045b452b366dd429",
+      "size": 35976,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90745-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418271",
+      "originalScanSha256": "f58e232612d9e79b60afef9b389094ccb29aa62ff8a77f1660bdd8ef62230c9f",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C42%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "Draft presidential letter"
+    },
+    {
+      "id": "nara-470418305-direct-leaf-calio-zamaria-smoking-federal-buildings",
+      "path": "assets/documents/1993-01-19-calio-zamaria-smoking-federal-buildings-nara.pdf",
+      "pages": 1,
+      "physicalPages": "78",
+      "derivativeToOriginalPhysicalPages": [
+        78
+      ],
+      "sha256": "8f7a9a003c5d04aa7a8d1d857de7effb163015cd5c5377b24a8e23c83162348b",
+      "size": 113286,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418305",
+      "originalScanSha256": "066b18133361eb41576d77949cf620d2d6629e2f10b9e27320ed2b6ad2083cec",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "White House legislative affairs note"
+    },
+    {
+      "id": "nara-470418305-direct-leaf-bush-white-house-volunteers-thank-you",
+      "path": "assets/documents/1993-01-08-bush-white-house-volunteers-thank-you-nara.pdf",
+      "pages": 1,
+      "physicalPages": "84",
+      "derivativeToOriginalPhysicalPages": [
+        84
+      ],
+      "sha256": "49df4fcf8673a2ea0732fd68be1bf0c027a8a5f64156ddea5821af21f72256e9",
+      "size": 21975,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418305",
+      "originalScanSha256": "066b18133361eb41576d77949cf620d2d6629e2f10b9e27320ed2b6ad2083cec",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "Presidential institutional letter"
+    },
+    {
+      "id": "nara-470418308-direct-leaf-unsigned-bush-archivist-iran-contra-records-agreement",
+      "path": "assets/documents/1993-01-20-unsigned-bush-archivist-iran-contra-records-agreement-nara.pdf",
+      "pages": 2,
+      "physicalPages": "34–35",
+      "derivativeToOriginalPhysicalPages": [
+        34,
+        35
+      ],
+      "sha256": "e7aa7401eb0c5a33ae3e4f405a08d9a9953abd9ddcc46fe062af180d1e513026",
+      "size": 77571,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418308",
+      "originalScanSha256": "39c216f3c8e265691819b94935ff1d910bac9ce00f86f5ee58fb64340d52c14b",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies the folder label, local ID, and NAID. The internal document date and exact physical extent derive from the scanned leaves. The unsigned Bush–Archivist file copy is dated for sorting by the folder range only, not as an executed instrument.",
+      "scope": "Archival administration agreement (unsigned file copy)"
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "0487b93bae4f026336d055f6732eef800bccb4029e882526abcc5c38566a0b4d",
+    "assets/documents/1992-12-02-environment-conservation-awards-press-facsimile-nara.pdf": "c0289486a709b2017ce65eb7312454860b3f8bb6cd8138cd3b2697c1af6293bf",
+    "assets/documents/1992-12-02-edgehill-nashville-daily-point-of-light-nara.pdf": "b25437f154ee6e59cfa5f99aef16f9e1b8a2dd2d40bbd21eab7369ce5c063fdf",
+    "assets/documents/1992-12-02-environment-conservation-award-recipient-announcement-nara.pdf": "0a439ff320c14913effd0bff8c6c07e9a78de346d4576268700c69d8e3e9185d",
+    "assets/documents/1992-12-09-boskin-november-ppi-unemployment-president-nara.pdf": "217ebb24a1ff44dae8cd4d8bae031577a79f344b68f799bff06d01d393a983f7",
+    "assets/documents/1992-12-10-boskin-ppi-november-senior-staff-nara.pdf": "3cec4b2d5ccc51e906be997e8d4721404770778bd3824ae3e98f05408de6b428",
+    "assets/documents/1992-12-28-zoellick-hickel-wetlands-cover-memo-nara.pdf": "801bc4c6eb3d3d664b2bed3bf57739d4d3bd2a8180b594a7c0f88680bc082575",
+    "assets/documents/1992-12-28-draft-bush-hickel-wetlands-letter-nara.pdf": "28615e8c42939e950a203b1122b719b56ad432e07228bda4045b452b366dd429",
+    "assets/documents/1993-01-19-calio-zamaria-smoking-federal-buildings-nara.pdf": "8f7a9a003c5d04aa7a8d1d857de7effb163015cd5c5377b24a8e23c83162348b",
+    "assets/documents/1993-01-08-bush-white-house-volunteers-thank-you-nara.pdf": "49df4fcf8673a2ea0732fd68be1bf0c027a8a5f64156ddea5821af21f72256e9",
+    "assets/documents/1993-01-20-unsigned-bush-archivist-iran-contra-records-agreement-nara.pdf": "e7aa7401eb0c5a33ae3e4f405a08d9a9953abd9ddcc46fe062af180d1e513026",
+    "assets/documents/1992-12-02-to-1993-01-20-domestic-records-checksums.tsv": "e35ff0e9393c7c3ebe32e121fad77053fa052f694d1ce6323902299a6370ea68"
+  },
+  "change": "Ten independent archival documentary witnesses (including one explicitly labeled press facsimile of already-indexed delivered remarks) from five public Presidential Daily File folders, fourteen exact physical folios. Distinct original Boskin memoranda, a proposed wetlands-rule cover letter and unsigned reply, volunteer thank-you, Calio legislative affairs note and unsigned archival-custody file copy. No claim that draft instruments were executed, approved, or sent. All old files, original folder URLs, and source citations retained."
+}
