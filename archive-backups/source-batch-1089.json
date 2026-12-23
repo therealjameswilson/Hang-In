@@ -1,0 +1,206 @@
+{
+  "commit": "d1d39f959ea0733437d50ee02012cff7b316d181",
+  "tree": "c12393cda41bcaacd08b4d027b1b695247b3e306",
+  "count": 1089,
+  "totalPdfBytes": 72030363,
+  "bytes": 199036,
+  "gitBlob": "21ef52d5602355203160c3ce14af12c88b719afb",
+  "sha256": "5d6894fabe536a41eaa4d0287c84393df994866f213b1d79d2868b3cfa28af4d",
+  "pinnedExactPaths": 12,
+  "originalFolderCount": 1028,
+  "preservedPriorPdfCount": 1079,
+  "archiveZipBytes": 69762808,
+  "archiveZipObservedSha256": "8fbdfc924e67a8a0b83f8529e3c5ccd67682f010dd781d425f14affeac27c672",
+  "previousLiveCount": 1079,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/d1d39f959ea0733437d50ee02012cff7b316d181",
+  "change": "Ten archival presidential farewell letters dated January 13, 1993, independently isolated from a larger folder filed under January 11. The letters to Nursultan Nazarbayev and Leonid Kravchuk each preserve their signed second leaf; references to treaty ratification or action are requests or recollections, not a certification of implementation. Other complete individual letters use one leaf each; adjacent correspondence is not duplicated or copied. All previous links, citations and bytes were preserved.",
+  "liveVerified": {
+    "assets/app.js": "eebd6c7940174c2a4f2a24528152dd2b2f8f22f81dd446d4b00806cce1112140",
+    "assets/documents/1993-01-13-george-bush-farewell-nursultan-nazarbayev-nara.pdf": "32252078b2773f258f24a63b2fee6420c323760674eb2cc2af1e6c45dd92e1c3",
+    "assets/documents/1993-01-13-george-bush-farewell-guillermo-endara-nara.pdf": "497704927e1fa8cf06b6e50e8b1942b280c233dc90dbf48662acb983fa3ea0aa",
+    "assets/documents/1993-01-13-george-bush-farewell-eugenia-charles-nara.pdf": "7acdda522b18aecd419cf75d3279b0f476dc0f691b22dbd7d44050f618f58034",
+    "assets/documents/1993-01-13-george-bush-farewell-rafael-angel-calderon-nara.pdf": "7c8cfa409071373b8ebce6087342a558816dd6bb221ee0c4039cf7563a26e8fb",
+    "assets/documents/1993-01-13-george-bush-farewell-george-price-nara.pdf": "f50c2271b59dc39435555dde74da0948e9c539a53186eff571381bc99bde387a",
+    "assets/documents/1993-01-13-george-bush-farewell-rafael-callejas-nara.pdf": "49c04877ea2562c15de053e078dcd9a2b93411179eeb2006cfcbb50381cd84d7",
+    "assets/documents/1993-01-13-george-bush-farewell-violeta-barrios-de-chamorro-nara.pdf": "f9d4beb4601c5eaf7ec8d70f5029ae573e44c6295307729c8883ce04b02ea074",
+    "assets/documents/1993-01-13-george-bush-farewell-alfredo-cristiani-nara.pdf": "8ebf16dd957902b1f037aa3ef78a0fc3a95ac43e4a844b845da2fef56c54baf5",
+    "assets/documents/1993-01-13-george-bush-farewell-carlos-salinas-de-gortari-nara.pdf": "80686551ca0592a9a09b69692773530246ebb157f09af483c506e326d8b6efab",
+    "assets/documents/1993-01-13-george-bush-farewell-leonid-kravchuk-nara.pdf": "a1fc6f0801d7898c091148ae0a47bf033eb6bed739b96df11295e63ceec95946",
+    "assets/documents/1993-01-13-presidential-farewell-letters-diplomatic-series-5-checksums.tsv": "fb5d9d7f3bca44c18d59420888a0897f9ddb5cf422f88a98f1dc51877f13e015"
+  },
+  "records": [
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-nursultan-nazarbayev",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-nursultan-nazarbayev-nara.pdf",
+      "pages": 2,
+      "physicalPages": "139–140",
+      "derivativeToOriginalPhysicalPages": [
+        139,
+        140
+      ],
+      "sha256": "32252078b2773f258f24a63b2fee6420c323760674eb2cc2af1e6c45dd92e1c3",
+      "size": 28049,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/visits/kazakhstan",
+      "officialCrossReferenceScope": "The State Department independently dates the referenced working visit to May 18–20, 1992. Its calendar is not proof of the January letter’s receipt or of treaty action."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-guillermo-endara",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-guillermo-endara-nara.pdf",
+      "pages": 1,
+      "physicalPages": "142",
+      "derivativeToOriginalPhysicalPages": [
+        142
+      ],
+      "sha256": "497704927e1fa8cf06b6e50e8b1942b280c233dc90dbf48662acb983fa3ea0aa",
+      "size": 16527,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-eugenia-charles",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-eugenia-charles-nara.pdf",
+      "pages": 1,
+      "physicalPages": "143",
+      "derivativeToOriginalPhysicalPages": [
+        143
+      ],
+      "sha256": "7acdda522b18aecd419cf75d3279b0f476dc0f691b22dbd7d44050f618f58034",
+      "size": 14179,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-rafael-angel-calderon",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-rafael-angel-calderon-nara.pdf",
+      "pages": 1,
+      "physicalPages": "144",
+      "derivativeToOriginalPhysicalPages": [
+        144
+      ],
+      "sha256": "7c8cfa409071373b8ebce6087342a558816dd6bb221ee0c4039cf7563a26e8fb",
+      "size": 18055,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-george-price",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-george-price-nara.pdf",
+      "pages": 1,
+      "physicalPages": "145",
+      "derivativeToOriginalPhysicalPages": [
+        145
+      ],
+      "sha256": "f50c2271b59dc39435555dde74da0948e9c539a53186eff571381bc99bde387a",
+      "size": 19595,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-rafael-callejas",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-rafael-callejas-nara.pdf",
+      "pages": 1,
+      "physicalPages": "146",
+      "derivativeToOriginalPhysicalPages": [
+        146
+      ],
+      "sha256": "49c04877ea2562c15de053e078dcd9a2b93411179eeb2006cfcbb50381cd84d7",
+      "size": 20142,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-violeta-barrios-de-chamorro",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-violeta-barrios-de-chamorro-nara.pdf",
+      "pages": 1,
+      "physicalPages": "147",
+      "derivativeToOriginalPhysicalPages": [
+        147
+      ],
+      "sha256": "f9d4beb4601c5eaf7ec8d70f5029ae573e44c6295307729c8883ce04b02ea074",
+      "size": 16089,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-alfredo-cristiani",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-alfredo-cristiani-nara.pdf",
+      "pages": 1,
+      "physicalPages": "148",
+      "derivativeToOriginalPhysicalPages": [
+        148
+      ],
+      "sha256": "8ebf16dd957902b1f037aa3ef78a0fc3a95ac43e4a844b845da2fef56c54baf5",
+      "size": 19168,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg303-2.htm",
+      "officialCrossReferenceScope": "The earlier official Fitzwater readout documents Bush and Cristiani’s work on implementation of the peace accords, not this January farewell letter."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-carlos-salinas-de-gortari",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-carlos-salinas-de-gortari-nara.pdf",
+      "pages": 1,
+      "physicalPages": "154",
+      "derivativeToOriginalPhysicalPages": [
+        154
+      ],
+      "sha256": "80686551ca0592a9a09b69692773530246ebb157f09af483c506e326d8b6efab",
+      "size": 18385,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2200.htm",
+      "officialCrossReferenceScope": "The December 17, 1992 U.S. signing remarks are a separate contemporaneous record, not evidence of the January letter’s receipt or that the other leaders signed that date."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-leonid-kravchuk",
+      "path": "assets/documents/1993-01-13-george-bush-farewell-leonid-kravchuk-nara.pdf",
+      "pages": 2,
+      "physicalPages": "156–157",
+      "derivativeToOriginalPhysicalPages": [
+        156,
+        157
+      ],
+      "sha256": "a1fc6f0801d7898c091148ae0a47bf033eb6bed739b96df11295e63ceec95946",
+      "size": 34930,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Presidential Library finding aid corroborates the folder label, local ID and NAID; the January 13 date and document extent derive from each scanned letter.",
+      "officialCrossReference": "https://history.state.gov/departmenthistory/visits/ukraine",
+      "officialCrossReferenceScope": "The official visit register confirms the referenced May 5–7, 1992 Washington visit. This is separate from the January letter and does not establish treaty ratification or accession."
+    }
+  ]
+}
