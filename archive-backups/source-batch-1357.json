@@ -1,0 +1,267 @@
+{
+  "commit": "62f7f516fa6e8448ebcfb478664b272d36673058",
+  "tree": "53192103a116eec7b776e06a33b7369125d8a8a9",
+  "count": 1357,
+  "totalPdfBytes": 89986306,
+  "sha256": "3b934dae86e30d1764acff9037db6b15ad2c3615855b05499f1981ed4de97704",
+  "preservedPriorPdfCount": 1347,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/62f7f516fa6e8448ebcfb478664b272d36673058",
+  "archiveZipBytes": 86248929,
+  "archiveZipObservedSha256": "a075234a02665b6e40e18b49691ed6db60a1c0edcb2a7405ba12f278af903055",
+  "previousLiveCount": 1347,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 16,
+  "records": [
+    {
+      "id": "nara-470418006-direct-supplement-jab-note-bob-zoellick-ethanol-questions",
+      "path": "assets/documents/1992-08-25-jab-note-bob-zoellick-ethanol-questions-nara.pdf",
+      "pages": 1,
+      "physicalPages": "43",
+      "derivativeToOriginalPhysicalPages": [
+        43
+      ],
+      "sha256": "51f32a9a30dae272cc7c53e9ed11afb1e7dacb1df1c97f7ed63ab051140dbcb8",
+      "size": 154572,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90710-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418006",
+      "originalScanSha256": "37c1661288ad2e6a25e9790c0e091b1bb4427f30958512c1064cf5f02ce44735",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-25",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential staff policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Baker reports that he gave the sealed envelope containing ethanol questions to Zoellick and asked him to handle the matter. It is the next-day response to Bush's separately indexed August 24 memorandum, not evidence of final policy resolution."
+    },
+    {
+      "id": "nara-470417985-direct-leaf-bush-madigan-agricultural-figures-card-instruction",
+      "path": "assets/documents/1992-08-15-bush-madigan-agricultural-figures-card-instruction-nara.pdf",
+      "pages": 1,
+      "physicalPages": "19",
+      "derivativeToOriginalPhysicalPages": [
+        19
+      ],
+      "sha256": "c0a4447e96d2eff3e086e4f71e750f2bf24568c9de5c7ee86f3276829a0843b0",
+      "size": 8639,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90707-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417985",
+      "originalScanSha256": "90d2d37c932b23af8971834e50528a4addcc14bfe1625c801eb98baca6197186",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-17",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential administrative instruction",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The President asks for the agricultural points to be put on a small card and the memorandum returned to Secretary Madigan with presidential notes. It shows a specific instruction for the separately indexed August 10 cabinet correspondence."
+    },
+    {
+      "id": "nara-470418129-direct-leaf-bush-teeter-dinkins-unemployment-response-instruction",
+      "path": "assets/documents/1992-10-14-bush-teeter-dinkins-unemployment-response-instruction-nara.pdf",
+      "pages": 1,
+      "physicalPages": "14",
+      "derivativeToOriginalPhysicalPages": [
+        14
+      ],
+      "sha256": "1e189c624558e27dfdb811daaf90315a43bd5b022419e75468503d36e3260a22",
+      "size": 303518,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90727-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418129",
+      "originalScanSha256": "939afc32bac4f231d6323f489caa37e42da1d9d8ed1b3a23cea6a0e30728e6da",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential administrative correspondence note",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush directs that a response be prepared to Mayor David Dinkins's letter about urban unemployment, expressing skepticism about its political context. This note is an instruction, not the response itself or a decision about economic assistance."
+    },
+    {
+      "id": "nara-470418202-direct-leaf-bush-zoellick-mississippi-disaster-civil-works-note",
+      "path": "assets/documents/1992-11-24-bush-zoellick-mississippi-disaster-civil-works-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "5",
+      "derivativeToOriginalPhysicalPages": [
+        5
+      ],
+      "sha256": "7ac3a76b3f47727707e95c1784618234b5eb365e6e3e74a0336cc44eb522441d",
+      "size": 10716,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90737-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418202",
+      "originalScanSha256": "80e7a727f661b5b58d79b3b94419a36c5ac98e0ac75a86b4da3f2fa67eab4039",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-11-24",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential domestic disaster and civil works policy note",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush reports Mississippi Governor Kirk Fordice's request for prompt disaster assistance and concern over local jobs connected with a possible Corps of Engineers office closure. These are the Governor's reported concerns and requests, not an approved disaster award or a closure decision."
+    },
+    {
+      "id": "nara-470418302-direct-leaf-office-presidential-correspondence-1992-annual-report-statistics",
+      "path": "assets/documents/1993-01-14-office-presidential-correspondence-1992-annual-report-statistics-nara.pdf",
+      "pages": 2,
+      "physicalPages": "52-53",
+      "derivativeToOriginalPhysicalPages": [
+        52,
+        53
+      ],
+      "sha256": "0e6915e5e16863f539f7313c2d607f4cdd8232d4102b70cc6007fffe5796e0b1",
+      "size": 47155,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418302",
+      "originalScanSha256": "3328d11d5e357f1debb177ea138ffb1e0501fc9770a8437d599d42faf543aacf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1993-01-16",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential office annual administrative statistics report (transmitted January 14, 1993)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The report records 3,413,727 incoming pieces of mail and 3,079,205 pieces of correspondence processed in 1992, with separate totals for presidential, first lady and staff correspondence and volunteer work. These are the office's contemporaneous administrative counts, not individually identified correspondence."
+    },
+    {
+      "id": "nara-470417565-direct-attachment-fy1993-budget-talking-points",
+      "path": "assets/documents/1992-01-30-fy1993-budget-talking-points-nara.pdf",
+      "pages": 1,
+      "physicalPages": "79",
+      "derivativeToOriginalPhysicalPages": [
+        79
+      ],
+      "sha256": "d0787ca037a53d2dbad50255dfcf206413dcea0353445d6741b0dbe6b5775653",
+      "size": 44811,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House budget-policy talking points (undated; filed January 30, 1992)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The document summarizes proposed tax changes, domestic spending constraints, funding priorities and proposed mandatory-program reforms. It presents the administration's budget case, not enacted appropriations or independently verified fiscal effects."
+    },
+    {
+      "id": "nara-470417565-direct-attachment-growth-agenda-effects-talking-points",
+      "path": "assets/documents/1992-01-30-growth-agenda-effects-talking-points-nara.pdf",
+      "pages": 1,
+      "physicalPages": "80",
+      "derivativeToOriginalPhysicalPages": [
+        80
+      ],
+      "sha256": "b9019b8c0cf993d60bb6ced4c5285d1d6ea5f7d58ed63c29efc8f50178cc4a43",
+      "size": 20428,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House economic policy projection talking points (undated; filed January 30, 1992)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The single-page talking points give administration projections for output, jobs, first-time home purchases and asset values, including a footnote defining the baseline. The figures are forecasts conditional on the proposed plan, not measured outcomes."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-capital-gains-tax-rate-proposal",
+      "path": "assets/documents/1992-01-28-treasury-capital-gains-tax-rate-proposal-nara.pdf",
+      "pages": 6,
+      "physicalPages": "82-87",
+      "derivativeToOriginalPhysicalPages": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "sha256": "8495ad25a1bdb2cfd3b3ffbc4f1e6a674d44218eb2f5062f1442d713e98d1415",
+      "size": 185008,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official Treasury economic-policy explanatory section (complete substantive text only)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The Treasury's six-page policy explanation describes the proposed holding-period exclusions and asserted effects on investment, competitiveness and households, with historical examples. Its arguments and estimates are contemporary administration claims, not current tax rules or independently verified outcomes."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-executive-order-volunteer-service-medal-press-release",
+      "path": "assets/documents/1993-01-09-executive-order-volunteer-service-medal-press-release-nara.pdf",
+      "pages": 1,
+      "physicalPages": "60",
+      "derivativeToOriginalPhysicalPages": [
+        60
+      ],
+      "sha256": "c2c3739323be0ccfdcab787ebc1b1c1fbda915b09d51806401baba37d5c36a1c",
+      "size": 36265,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1993-01-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official executive order, civilian volunteer service recognition",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The executive order establishes an award for sustained volunteer service to civilian communities and provides administrative rules for award eligibility and precedence. It records the civilian volunteer-recognition measure, not military operations or technical systems."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-bush-farewell-vigdis-finnbogadottir",
+      "path": "assets/documents/1993-01-13-bush-farewell-vigdis-finnbogadottir-nara.pdf",
+      "pages": 1,
+      "physicalPages": "72",
+      "derivativeToOriginalPhysicalPages": [
+        72
+      ],
+      "sha256": "1c8a9d0e3055a102c041bf144cbd291999dba4494578232750dc2f23b08293f2",
+      "size": 15018,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1993-01-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential diplomatic farewell correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush recalls the Vinland commemorations in Washington, thanks the Icelandic President for the bilateral partnership, and expresses hope for continued friendship and broad alliance cooperation under his successor. The letter contains diplomatic appreciation and no operational or technical detail."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "2b857effe7efdcdb7955576c3ff9c0c1af0d9e5ca8f116bb25dcac5e33aced7a",
+    "assets/documents/1992-08-25-jab-note-bob-zoellick-ethanol-questions-nara.pdf": "51f32a9a30dae272cc7c53e9ed11afb1e7dacb1df1c97f7ed63ab051140dbcb8",
+    "assets/documents/1992-08-15-bush-madigan-agricultural-figures-card-instruction-nara.pdf": "c0a4447e96d2eff3e086e4f71e750f2bf24568c9de5c7ee86f3276829a0843b0",
+    "assets/documents/1992-10-14-bush-teeter-dinkins-unemployment-response-instruction-nara.pdf": "1e189c624558e27dfdb811daaf90315a43bd5b022419e75468503d36e3260a22",
+    "assets/documents/1992-11-24-bush-zoellick-mississippi-disaster-civil-works-note-nara.pdf": "7ac3a76b3f47727707e95c1784618234b5eb365e6e3e74a0336cc44eb522441d",
+    "assets/documents/1993-01-14-office-presidential-correspondence-1992-annual-report-statistics-nara.pdf": "0e6915e5e16863f539f7313c2d607f4cdd8232d4102b70cc6007fffe5796e0b1",
+    "assets/documents/1992-01-30-fy1993-budget-talking-points-nara.pdf": "d0787ca037a53d2dbad50255dfcf206413dcea0353445d6741b0dbe6b5775653",
+    "assets/documents/1992-01-30-growth-agenda-effects-talking-points-nara.pdf": "b9019b8c0cf993d60bb6ced4c5285d1d6ea5f7d58ed63c29efc8f50178cc4a43",
+    "assets/documents/1992-01-28-treasury-capital-gains-tax-rate-proposal-nara.pdf": "8495ad25a1bdb2cfd3b3ffbc4f1e6a674d44218eb2f5062f1442d713e98d1415",
+    "assets/documents/1993-01-09-executive-order-volunteer-service-medal-press-release-nara.pdf": "c2c3739323be0ccfdcab787ebc1b1c1fbda915b09d51806401baba37d5c36a1c",
+    "assets/documents/1993-01-13-bush-farewell-vigdis-finnbogadottir-nara.pdf": "1c8a9d0e3055a102c041bf144cbd291999dba4494578232750dc2f23b08293f2",
+    "assets/documents/1992-01-28-economic-policy-and-administration-checksums.tsv": "bf10392114a1682928639048358fc2c8725e9eaa0cc5f0852c7795db22f8202e"
+  },
+  "change": "Ten distinct complete public official NARA administrative and domestic policy records, 16 source folios; prior bytes and original folder routes preserved.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 485,
+    "priorUniqueExactLocators": 483,
+    "currentPathsWithParseableExactLocators": 495,
+    "currentUniqueExactLocators": 493,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
