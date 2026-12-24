@@ -1,0 +1,262 @@
+{
+  "commit": "5bbabe0c478eb849925b216d2db82888d4263aff",
+  "tree": "efd6bc52d9c477be0920a4d91e4638b3cece21c4",
+  "count": 1297,
+  "totalPdfBytes": 83948989,
+  "sha256": "66a3faae9954db9ebcb6be94523827cf1133db9e7ef657d9095932de5c59dbf5",
+  "preservedPriorPdfCount": 1287,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/5bbabe0c478eb849925b216d2db82888d4263aff",
+  "archiveZipBytes": 81070928,
+  "archiveZipObservedSha256": "027544ec01c2176295af95cf005a336af09b56aef1795f70e6a92e0f495ba54c",
+  "previousLiveCount": 1287,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 10,
+  "records": [
+    {
+      "id": "nara-470417389-direct-supplement-cabinet-report-highlights-october-13-19",
+      "path": "assets/documents/1991-10-11-cabinet-report-highlights-october-13-19-nara.pdf",
+      "pages": 1,
+      "physicalPages": "10",
+      "derivativeToOriginalPhysicalPages": [
+        10
+      ],
+      "sha256": "b779e2e932d6ed5bdb2b11daf7f2518ca026d229958a99c9899e8e23b6bab34e",
+      "size": 15357,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90625-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417389",
+      "originalScanSha256": "bfce29ac597e8a8627696b0bd385c841269d7be91baa912a9705331ca89f739d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-10-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official administrative calendar briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Holiday previews the coming week's Cabinet agenda, including Secretary Baker’s diplomatic travel, HHS Secretary Sullivan’s Japan visit, economic releases, wetlands testimony, and education funding. The listed projects are plans, not evidence of completion."
+    },
+    {
+      "id": "nara-470417649-direct-leaf-hinchliffe-bush-steeltech-remarks-cover",
+      "path": "assets/documents/1992-03-13-hinchliffe-bush-steeltech-remarks-cover-nara.pdf",
+      "pages": 1,
+      "physicalPages": "4",
+      "derivativeToOriginalPhysicalPages": [
+        4
+      ],
+      "sha256": "a23a87389ca1cff14ef0cb2efa0d089cab6f0ce6e933708a9520ad80afdb32d7",
+      "size": 13075,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90661-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417649",
+      "originalScanSha256": "bc6b2ea67111ae460ee9781d28291b864d51a976555b13d9011119d8014fff9d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-16",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg450.htm",
+      "scope": "official speech preparation memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Hinchliffe outlines proposed March 16 remarks to an audience at Steeltech in Milwaukee on economic policy, regulation and the company’s contribution to its neighborhood. The speech as delivered is independently recorded."
+    },
+    {
+      "id": "nara-470417674-direct-supplement-demarest-congress-hall-speech-memo",
+      "path": "assets/documents/1992-03-28-demarest-congress-hall-speech-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "30",
+      "derivativeToOriginalPhysicalPages": [
+        30
+      ],
+      "sha256": "be30f4f1f57932983f3291a07187321442d00cb2ae3e3a176f9ccdcb12a1259e",
+      "size": 197633,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90665-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417674",
+      "originalScanSha256": "a00f4c332dc2241298bfaadf1fa727b6400edd392926a42cb49c2279b8e6486d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg532.htm",
+      "scope": "official speech preparation memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Demarest forwards a staffed draft government reform speech intended for April 1 and summarizes proposed actions on congressional and executive reform. The actual public address was April 3, not April 1."
+    },
+    {
+      "id": "nara-470417735-direct-supplement-president-to-heinz-prechter-vietnam-trade-embargo",
+      "path": "assets/documents/1992-04-27-president-to-heinz-prechter-vietnam-trade-embargo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "28",
+      "derivativeToOriginalPhysicalPages": [
+        28
+      ],
+      "sha256": "43bf94df6bf348d1d7bed9e01b0f589f95fc9606bbaa43f20cec8907ba734ab5",
+      "size": 234090,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90673-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417735",
+      "originalScanSha256": "488fff931df73b78cc8a48eaeac2b28b329392a54ed958ca8b9cdeac90ecb0b5",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-27",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential policy correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush responds to the chairman of the President's Export Council on trade restrictions toward Vietnam and the administration's diplomatic emphasis on POW/MIA progress. He notes the April 13 easing of telecommunications restrictions, not repeal of the embargo."
+    },
+    {
+      "id": "nara-470417810-direct-supplement-california-welfare-reform-memo",
+      "path": "assets/documents/1992-05-27-california-welfare-reform-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "142",
+      "derivativeToOriginalPhysicalPages": [
+        142
+      ],
+      "sha256": "d19163aa04782a53f6b9689289e3b1fd7806d0b1278bd5ad68d4694efe369da6",
+      "size": 32535,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official domestic policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Yeutter describes Governor Wilson’s proposed welfare reform and a pending federal waiver request, with discussion among HHS, OMB and White House staff. It does not record federal waiver approval or California enactment."
+    },
+    {
+      "id": "nara-470417810-direct-supplement-ryan-white-care-act-resources-memo",
+      "path": "assets/documents/1992-05-28-ryan-white-care-act-resources-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "140",
+      "derivativeToOriginalPhysicalPages": [
+        140
+      ],
+      "sha256": "776a6be9453bfe8c43efa614dbbda7b182af7d8c7599d521931c8ffb7cc6901b",
+      "size": 31848,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official domestic health budget memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Porter distinguishes funding authorized by the 1990 Ryan White CARE Act from amounts appropriated in FY1991 and FY1992 and the FY1993 administration request. This is an information memorandum, not a new appropriation or evidence of individual awards."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-mcgroarty-bush-goddard-environment-remarks-cover",
+      "path": "assets/documents/1992-05-30-mcgroarty-bush-goddard-environment-remarks-cover-nara.pdf",
+      "pages": 1,
+      "physicalPages": "94",
+      "derivativeToOriginalPhysicalPages": [
+        94
+      ],
+      "sha256": "09c99132de91b96fd2bc5b76fd41acc455cfd40f7421c61797effeb2f84a8407",
+      "size": 11065,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg873.htm",
+      "scope": "official speech preparation memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "McGroarty outlines the intended June 1 environmental remarks, including the planned four-part proposal for the Rio summit. The official delivered address is separate."
+    },
+    {
+      "id": "nara-470418030-direct-leaf-boskin-unemployment-claims-productivity-poverty-briefing",
+      "path": "assets/documents/1992-09-02-boskin-unemployment-claims-productivity-poverty-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "40",
+      "derivativeToOriginalPhysicalPages": [
+        40
+      ],
+      "sha256": "ef47bc7f51b12860f767020c7d975c0f0f916e1557e12b3ab76b9f2b6238e817",
+      "size": 280966,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90714-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418030",
+      "originalScanSha256": "8747cfb150858b3e9d74e3ed41b898acb64fdbdc16d78b68d8e2c5fb6526331e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-03",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official aggregate economic memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Boskin previews official aggregate productivity and poverty statistics, reports initial unemployment claims, and anticipates hurricane-related layoffs. The memorandum is a pre-release assessment, not the subsequent statistical publication; the separately authored productivity memorandum already has its own PDF."
+    },
+    {
+      "id": "nara-470418060-direct-leaf-deland-bush-endangered-species-trip-memorandum",
+      "path": "assets/documents/1992-09-10-deland-bush-endangered-species-trip-memorandum-nara.pdf",
+      "pages": 1,
+      "physicalPages": "43",
+      "derivativeToOriginalPhysicalPages": [
+        43
+      ],
+      "sha256": "a6f7fd4c40d2a2dd03d9f20dfa693c948211d3a648171efbb9337b2d5383a9a7",
+      "size": 34454,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90718-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418060",
+      "originalScanSha256": "af55279bbef1e082afbedafa491ba6923d7a54ab07965e321b3aebfc131a98bf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-15",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1551.htm",
+      "scope": "official environmental policy memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The Council on Environmental Quality chairman recommends a consistent policy message about habitat protection and economic development for the President’s scheduled September 14 trip, referencing California collaborative conservation. This records advice, not implementation or award of the anticipated citation."
+    },
+    {
+      "id": "nara-470418294-direct-leaf-presidents-council-physical-fitness-sports-talking-points",
+      "path": "assets/documents/1993-01-11-presidents-council-physical-fitness-sports-talking-points-nara.pdf",
+      "pages": 1,
+      "physicalPages": "31",
+      "derivativeToOriginalPhysicalPages": [
+        31
+      ],
+      "sha256": "4bd684f3ccca76b019be2f58e9c56839ff1060f1d6ea2d522c44d51c5d041375",
+      "size": 14329,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1993-01-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official proposed speaking cards",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Two speaking cards thank council members and recognize their nationwide physical education and fitness initiatives. These are dated prepared talking points, not evidence of actual delivery."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "8840cd6bf292144ca5bfe8db4e21691a5c1e037f1ac6f0864845c1ee054fc625",
+    "assets/documents/1991-10-11-cabinet-report-highlights-october-13-19-nara.pdf": "b779e2e932d6ed5bdb2b11daf7f2518ca026d229958a99c9899e8e23b6bab34e",
+    "assets/documents/1992-03-13-hinchliffe-bush-steeltech-remarks-cover-nara.pdf": "a23a87389ca1cff14ef0cb2efa0d089cab6f0ce6e933708a9520ad80afdb32d7",
+    "assets/documents/1992-03-28-demarest-congress-hall-speech-memo-nara.pdf": "be30f4f1f57932983f3291a07187321442d00cb2ae3e3a176f9ccdcb12a1259e",
+    "assets/documents/1992-04-27-president-to-heinz-prechter-vietnam-trade-embargo-nara.pdf": "43bf94df6bf348d1d7bed9e01b0f589f95fc9606bbaa43f20cec8907ba734ab5",
+    "assets/documents/1992-05-27-california-welfare-reform-memo-nara.pdf": "d19163aa04782a53f6b9689289e3b1fd7806d0b1278bd5ad68d4694efe369da6",
+    "assets/documents/1992-05-28-ryan-white-care-act-resources-memo-nara.pdf": "776a6be9453bfe8c43efa614dbbda7b182af7d8c7599d521931c8ffb7cc6901b",
+    "assets/documents/1992-05-30-mcgroarty-bush-goddard-environment-remarks-cover-nara.pdf": "09c99132de91b96fd2bc5b76fd41acc455cfd40f7421c61797effeb2f84a8407",
+    "assets/documents/1992-09-02-boskin-unemployment-claims-productivity-poverty-briefing-nara.pdf": "ef47bc7f51b12860f767020c7d975c0f0f916e1557e12b3ab76b9f2b6238e817",
+    "assets/documents/1992-09-10-deland-bush-endangered-species-trip-memorandum-nara.pdf": "a6f7fd4c40d2a2dd03d9f20dfa693c948211d3a648171efbb9337b2d5383a9a7",
+    "assets/documents/1993-01-11-presidents-council-physical-fitness-sports-talking-points-nara.pdf": "4bd684f3ccca76b019be2f58e9c56839ff1060f1d6ea2d522c44d51c5d041375",
+    "assets/documents/1991-10-1993-01-policy-administrative-memos-checksums.tsv": "ef2a17aa1a1df2f4f2f7b02293dd15772823dc4aa99f40cfb8f4e55f267d96e8"
+  },
+  "change": "Ten distinct complete official historical records; 10 original physical leaves. Cabinet highlights, Steeltech and Congress Hall cover memoranda, Vietnam trade embargo correspondence, welfare waiver and Ryan White CARE Act budget memoranda, Goddard environmental address cover, economic briefing, endangered species memorandum, and proposed fitness council speaking cards. All prior PDF paths and original source routes preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 425,
+    "priorUniqueExactLocators": 423,
+    "currentPathsWithParseableExactLocators": 435,
+    "currentUniqueExactLocators": 433,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
