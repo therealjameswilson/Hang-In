@@ -1,0 +1,265 @@
+{
+  "commit": "b3fce7e2504260af707a51a0764b763f5959c245",
+  "tree": "f4eebcd193989d325d7ff4e1845c0eb3a33f85f2",
+  "count": 1317,
+  "totalPdfBytes": 86296567,
+  "sha256": "690c8e164163e8011e62c1f03f9a4d712aafe315eb83a5edbf1a06813398f01f",
+  "preservedPriorPdfCount": 1307,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/b3fce7e2504260af707a51a0764b763f5959c245",
+  "archiveZipBytes": 83019484,
+  "archiveZipObservedSha256": "7cb981d8a4c0d2425c00d82cddf6044e088e10f1e134052dc789c2f92ba2d091",
+  "previousLiveCount": 1307,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 13,
+  "records": [
+    {
+      "id": "nara-470417565-direct-attachment-casse-memo-state-of-union-budget-background-material",
+      "path": "assets/documents/1992-01-30-casse-memo-state-of-union-budget-background-material-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "67bf772ad0bee3e364faf572df246f7fa5a9b4ef1b0694c6e076d057b61ecdc7",
+      "size": 187744,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official Cabinet Affairs budget briefing transmittal",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Casse transmits and enumerates the State of the Union fact sheet, growth agenda, growth-package chart, FY 1993 budget fact sheets, and three sets of talking points, distinguishing those distributed to Cabinet and administration spokespeople. The cover is not an assertion that the proposals were enacted."
+    },
+    {
+      "id": "nara-470417649-direct-supplement-boyden-gray-congressional-inaction-memo",
+      "path": "assets/documents/1992-03-12-boyden-gray-congressional-inaction-memo-nara.pdf",
+      "pages": 2,
+      "physicalPages": "62-63",
+      "derivativeToOriginalPhysicalPages": [
+        62,
+        63
+      ],
+      "sha256": "5138bc3936d39f759db6d4ddfedd423779ae62ece0aac532267ba96e8cb8b192",
+      "size": 55573,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90661-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417649",
+      "originalScanSha256": "bc6b2ea67111ae460ee9781d28291b864d51a976555b13d9011119d8014fff9d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-16",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official executive-legislative policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Gray identifies three proposed executive or legislative responses: proposed rescissions under the Impoundment Control Act, logging congressional contacts, and executive action concerning the Supreme Court's Beck decision. The two-page memo provides proposals for decision, not evidence of approval or subsequent execution."
+    },
+    {
+      "id": "nara-470417674-direct-supplement-entitlement-caps-darman-note",
+      "path": "assets/documents/1992-03-30-entitlement-caps-darman-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "29",
+      "derivativeToOriginalPhysicalPages": [
+        29
+      ],
+      "sha256": "cc44e257e715837706024566b2a6c606a9fe740791be6a819643e5b296332539",
+      "size": 145798,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90665-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417674",
+      "originalScanSha256": "a00f4c332dc2241298bfaadf1fa727b6400edd392926a42cb49c2279b8e6486d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential budget policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush asks Darman to clarify whether the administration actually proposed capping entitlement growth after reading a Washington Post editorial. The presidential note requests clarification rather than establishing the editorial's assertion or policy enactment."
+    },
+    {
+      "id": "nara-470417718-direct-supplement-ameriflora-white-house-staffing-memo",
+      "path": "assets/documents/1992-04-16-ameriflora-white-house-staffing-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "9",
+      "derivativeToOriginalPhysicalPages": [
+        9
+      ],
+      "sha256": "e4aa0c800f0738514503131497d5b2fc55cc02661eeeb72b5da06fa8daafe66a",
+      "size": 22665,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-20",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staffing memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The Staff Secretary records forwarding April 16 draft three of the planned April 20 AmeriFlora remarks to the President, with indicated informational distribution. It does not prove individual recipients read them or that the remarks were delivered as drafted."
+    },
+    {
+      "id": "nara-470417739-direct-supplement-president-to-cousens-white-maine-lobster-concerns",
+      "path": "assets/documents/1992-04-28-president-to-cousens-white-maine-lobster-concerns-nara.pdf",
+      "pages": 1,
+      "physicalPages": "135",
+      "derivativeToOriginalPhysicalPages": [
+        135
+      ],
+      "sha256": "39c1744bfd3ee82007786b91f2e3652b856fd88ebf4fd8fd705929011967e1db",
+      "size": 197381,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417739",
+      "originalScanSha256": "4d35fc5ad14bad1c446c2385c9c721c8fad583a33a8adbae01b3eecf4ac7fbc7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential domestic policy correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush responds to the president and executive director of the Maine Lobstermen's Association, referring the association's concerns to staff experts while recognizing conservation concerns and the employment of Maine lobster workers. It does not record an outcome of the staff referral."
+    },
+    {
+      "id": "nara-470417739-direct-supplement-president-to-archbishop-iakovos-easter-message",
+      "path": "assets/documents/1992-04-28-president-to-archbishop-iakovos-easter-message-nara.pdf",
+      "pages": 2,
+      "physicalPages": "141-142",
+      "derivativeToOriginalPhysicalPages": [
+        141,
+        142
+      ],
+      "sha256": "f49e7d41a73ea2be56db5310f39643871367cad4f0b30d907295d0dfd98a728c",
+      "size": 156398,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417739",
+      "originalScanSha256": "4d35fc5ad14bad1c446c2385c9c721c8fad583a33a8adbae01b3eecf4ac7fbc7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential public leadership correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Responding to the Greek Orthodox primate, Bush discusses the challenging domestic economy, his State of the Union message, national optimism, and the example the United States should offer newly democratic nations. The letter records his stated outlook, not independent evidence of economic conditions."
+    },
+    {
+      "id": "nara-470417739-direct-supplement-president-to-william-byron-retirement-catholic-university",
+      "path": "assets/documents/1992-04-28-president-to-william-byron-retirement-catholic-university-nara.pdf",
+      "pages": 1,
+      "physicalPages": "143",
+      "derivativeToOriginalPhysicalPages": [
+        143
+      ],
+      "sha256": "eb34e06a9fbb02d6ac73afd10a969f885e34645710dfa3226514f0540b0ddbc7",
+      "size": 205511,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417739",
+      "originalScanSha256": "4d35fc5ad14bad1c446c2385c9c721c8fad583a33a8adbae01b3eecf4ac7fbc7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential education correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush congratulates Byron on his retirement as the twelfth President of Catholic University of America and remarks on his contributions to higher education, ethical scholarship, and university expansion. This is an official institutional acknowledgment."
+    },
+    {
+      "id": "nara-470417741-direct-supplement-regulation-reform-ceremony-staffing-memo",
+      "path": "assets/documents/1992-04-28-regulation-reform-ceremony-staffing-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "79c08678ec6fa194b01266ad36f0322d0e87518562bb9680cd38b75f5420b2f0",
+      "size": 196580,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417741",
+      "originalScanSha256": "5ea2c986b8ac74a336f52956fb94ca5943969453b9db1b3ed62da347adbea9cd",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-29",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staffing memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The Staff Secretary records forwarding presidential remarks for the regulatory reform ceremony, with designated office-level informational circulation. The routing form is distinct from drafted remarks and the substantive briefing."
+    },
+    {
+      "id": "nara-470417877-direct-supplement-urban-policy-briefing-paper-june-30-1992",
+      "path": "assets/documents/1992-06-30-urban-policy-briefing-paper-june-30-1992-nara.pdf",
+      "pages": 2,
+      "physicalPages": "33-34",
+      "derivativeToOriginalPhysicalPages": [
+        33,
+        34
+      ],
+      "sha256": "49aebe4290fd78aadbe01e15e9f66d4f5e05497aa83ca47b412de5b8628b1dde",
+      "size": 30849,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90693-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417877",
+      "originalScanSha256": "a36b6daea0c3ed6431a65a0c8b9202a6574c9a4339a70bfd4c43064086bfae7e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official domestic policy briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The dated briefing summarizes the administration's urban-policy proposals, projected 1989–1993 safety-net spending comparisons, public safety and job objectives, and six policy programs. Figures extending to 1993 are contemporary projections or claims and should not be mistaken for audited final expenditures."
+    },
+    {
+      "id": "nara-470417998-direct-supplement-rose-caron-jackson-baker-request-routing",
+      "path": "assets/documents/1992-08-24-rose-caron-jackson-baker-request-routing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "32",
+      "derivativeToOriginalPhysicalPages": [
+        32
+      ],
+      "sha256": "78ebfb093ac8e0fa604f7fc41be08088b13262b201b902701e6df4d452c46a5f",
+      "size": 8956,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90709-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417998",
+      "originalScanSha256": "903906d5bc197a53504ed0fb70f3efffc15940e1b0881a729307783df6294d47",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House administrative routing memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Zamaria records the President's question about routing requests directly through James Baker or through Phillip Brady, with a handwritten response from the office. The memo documents administrative workflow, not the content of the underlying request."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "bbc64092083dbda2b8cb84d795a12929b946000baf569483a1756074ce086054",
+    "assets/documents/1992-01-30-casse-memo-state-of-union-budget-background-material-nara.pdf": "67bf772ad0bee3e364faf572df246f7fa5a9b4ef1b0694c6e076d057b61ecdc7",
+    "assets/documents/1992-03-12-boyden-gray-congressional-inaction-memo-nara.pdf": "5138bc3936d39f759db6d4ddfedd423779ae62ece0aac532267ba96e8cb8b192",
+    "assets/documents/1992-03-30-entitlement-caps-darman-note-nara.pdf": "cc44e257e715837706024566b2a6c606a9fe740791be6a819643e5b296332539",
+    "assets/documents/1992-04-16-ameriflora-white-house-staffing-memo-nara.pdf": "e4aa0c800f0738514503131497d5b2fc55cc02661eeeb72b5da06fa8daafe66a",
+    "assets/documents/1992-04-28-president-to-cousens-white-maine-lobster-concerns-nara.pdf": "39c1744bfd3ee82007786b91f2e3652b856fd88ebf4fd8fd705929011967e1db",
+    "assets/documents/1992-04-28-president-to-archbishop-iakovos-easter-message-nara.pdf": "f49e7d41a73ea2be56db5310f39643871367cad4f0b30d907295d0dfd98a728c",
+    "assets/documents/1992-04-28-president-to-william-byron-retirement-catholic-university-nara.pdf": "eb34e06a9fbb02d6ac73afd10a969f885e34645710dfa3226514f0540b0ddbc7",
+    "assets/documents/1992-04-28-regulation-reform-ceremony-staffing-memo-nara.pdf": "79c08678ec6fa194b01266ad36f0322d0e87518562bb9680cd38b75f5420b2f0",
+    "assets/documents/1992-06-30-urban-policy-briefing-paper-june-30-1992-nara.pdf": "49aebe4290fd78aadbe01e15e9f66d4f5e05497aa83ca47b412de5b8628b1dde",
+    "assets/documents/1992-08-24-rose-caron-jackson-baker-request-routing-nara.pdf": "78ebfb093ac8e0fa604f7fc41be08088b13262b201b902701e6df4d452c46a5f",
+    "assets/documents/1992-01-08-budget-and-administrative-records-checksums.tsv": "10121746d2d0f0aafd4a85777035ac771fc0d0a7dfffa815177db4fe8460021c"
+  },
+  "change": "Ten distinct complete official NARA records, 13 source folios. Casse State of the Union/budget transmittal, Gray congressional inaction memorandum, Bush entitlement-caps clarification, AmeriFlora staffing memorandum, lobster industry letter, Iakovos leadership letter, Byron education acknowledgment, regulatory reform staffing memorandum, urban-policy briefing and Baker administrative routing memo; all prior PDF bytes and original folder links preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 445,
+    "priorUniqueExactLocators": 443,
+    "currentPathsWithParseableExactLocators": 455,
+    "currentUniqueExactLocators": 453,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
