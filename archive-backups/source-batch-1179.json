@@ -1,0 +1,228 @@
+{
+  "commit": "5f7ff21cadf1cd8594b4500d0972fba382c7d3a7",
+  "tree": "0948cec29e4effad0a0ce0e896063b433a9d969a",
+  "count": 1179,
+  "totalPdfBytes": 76782391,
+  "sha256": "ee708b0978293d000f4e10f00c8c376114eeb2960c6a5cf144e70c852f1ad231",
+  "preservedPriorPdfCount": 1169,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/5f7ff21cadf1cd8594b4500d0972fba382c7d3a7",
+  "archiveZipBytes": 74335396,
+  "archiveZipObservedSha256": "3fdb602178fb0a0fc0d4fa98bbfd08b0507809bec709e285fcf15b62c2a6e3bb",
+  "previousCanonicalVerifiedCount": 1169,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 15,
+  "records": [
+    {
+      "id": "nara-470417389-direct-supplement-point-of-light-youth-development-incorporated",
+      "path": "assets/documents/1991-10-11-point-of-light-youth-development-incorporated-nara.pdf",
+      "pages": 1,
+      "physicalPages": "29",
+      "derivativeToOriginalPhysicalPages": [
+        29
+      ],
+      "sha256": "f0695d86f90ce19742a0a94c0b204a0fcb932319235efd8e2c2015e79b4b7ddd",
+      "size": 33053,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90625-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417389",
+      "originalScanSha256": "bfce29ac597e8a8627696b0bd385c841269d7be91baa912a9705331ca89f739d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-10-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Recognizes volunteers in Albuquerque’s Youth Development, Incorporated, for children's programs, including tutoring, counselling, work experience and scholarship support. The participation and program counts are assertions in the White House release."
+    },
+    {
+      "id": "nara-470418057-direct-leaf-wings-892nd-daily-point-of-light",
+      "path": "assets/documents/1992-09-14-wings-892nd-daily-point-of-light-nara.pdf",
+      "pages": 1,
+      "physicalPages": "121",
+      "derivativeToOriginalPhysicalPages": [
+        121
+      ],
+      "sha256": "b6bcb448dea546c76255415390f68eae3e8239d52fdbc8b421167b4b147784c1",
+      "size": 37690,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90717-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418057",
+      "originalScanSha256": "e463257ad454b1cfd20ed7d9771d4edb70e7f76b58c1084891ac9184b0cf1347",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C38%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Recognizes WINGS, a Rock Hill, South Carolina student mentoring and tutoring program. The announcement describes its current activities and planned expansion without establishing subsequent implementation."
+    },
+    {
+      "id": "nara-470418057-direct-leaf-spotted-owl-timber-supply-crisis-chronology",
+      "path": "assets/documents/1992-09-14-spotted-owl-timber-supply-crisis-chronology-nara.pdf",
+      "pages": 5,
+      "physicalPages": "122-126",
+      "derivativeToOriginalPhysicalPages": [
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "sha256": "63bccb55b1cbb0c8d0b726d9ccaacb073827eafda71cee8381ee5a40850d4e62",
+      "size": 165085,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90717-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418057",
+      "originalScanSha256": "e463257ad454b1cfd20ed7d9771d4edb70e7f76b58c1084891ac9184b0cf1347",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C38%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "White House fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The administration's public account of litigation, regulations and policy proposals from 1987 to September 1992, including projected employment effects. Its preferred preservation plan and employment forecasts are claims, not proven outcomes."
+    },
+    {
+      "id": "nara-470418060-direct-supplement-national-commission-employment-policy-appointment-release",
+      "path": "assets/documents/1992-09-15-national-commission-employment-policy-appointment-release-nara.pdf",
+      "pages": 1,
+      "physicalPages": "73",
+      "derivativeToOriginalPhysicalPages": [
+        73
+      ],
+      "sha256": "74fe8a77c3feb992c00cf7e44d7c413310caa1aa39bedf58f297bd4cd2d5dfc9",
+      "size": 29047,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90718-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418060",
+      "originalScanSha256": "af55279bbef1e082afbedafa491ba6923d7a54ab07965e321b3aebfc131a98bf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-15",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Announces appointments of John Charles Gartland, Eduardo Aguirre Jr., Mark D. Cowan, Melanie Mitchell Lackland and Margot E. Machol, including reappointments and Gartland's intended chair designation."
+    },
+    {
+      "id": "nara-470418060-direct-supplement-intent-to-nominate-release-september-15-1992",
+      "path": "assets/documents/1992-09-15-intent-to-nominate-release-september-15-1992-nara.pdf",
+      "pages": 2,
+      "physicalPages": "74-75",
+      "derivativeToOriginalPhysicalPages": [
+        74,
+        75
+      ],
+      "sha256": "2341d037004754e7bc3a2e3f752ff0a2bb7da614b18d1eaa75a06e1271dd4be7",
+      "size": 43344,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90718-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418060",
+      "originalScanSha256": "af55279bbef1e082afbedafa491ba6923d7a54ab07965e321b3aebfc131a98bf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-15",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Announces intended nominations of four representatives (Edward Joseph Perkins, Alexander Fletcher Watson, Larry Pressler and Gloria Estefan) and five alternates (Irvin Hicks, Shirin R. Tahir-Kheli, Parker G. Montgomery, Prezell Russell Robinson and Margaretta F. Rockefeller). Not confirmation or actual attendance."
+    },
+    {
+      "id": "nara-470418060-direct-supplement-daily-point-of-light-groveport-madison-link",
+      "path": "assets/documents/1992-09-15-daily-point-of-light-groveport-madison-link-nara.pdf",
+      "pages": 1,
+      "physicalPages": "76",
+      "derivativeToOriginalPhysicalPages": [
+        76
+      ],
+      "sha256": "e777fcc8069e1fca49d6621dcdcbc65ec875f76844f1a4134aead3f0625378eb",
+      "size": 37867,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90718-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418060",
+      "originalScanSha256": "af55279bbef1e082afbedafa491ba6923d7a54ab07965e321b3aebfc131a98bf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-15",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Recognizes Groveport Madison LINK, an Ohio school district community-service movement. The release reports participation and volunteer hours, not an independently audited impact evaluation."
+    },
+    {
+      "id": "nara-470418078-direct-supplement-daily-point-of-light-suellen-fried",
+      "path": "assets/documents/1992-09-22-daily-point-of-light-suellen-fried-nara.pdf",
+      "pages": 1,
+      "physicalPages": "45",
+      "derivativeToOriginalPhysicalPages": [
+        45
+      ],
+      "sha256": "7a87019c1a5fc34f9e7536fb9472e47b264af51833c66a07f70247386e49d6f2",
+      "size": 36090,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418078",
+      "originalScanSha256": "be106779deed421aae2954805e0c2b7482347669bf0f5d60a88436becc367850",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Recognizes SuEllen Fried as the 900th Daily Point of Light for her public work on violence prevention and prison rehabilitation, including the Kansas Child Abuse Prevention Council."
+    },
+    {
+      "id": "nara-470418078-direct-supplement-bradley-holmes-itu-delegation-release",
+      "path": "assets/documents/1992-09-22-bradley-holmes-itu-delegation-release-nara.pdf",
+      "pages": 1,
+      "physicalPages": "46",
+      "derivativeToOriginalPhysicalPages": [
+        46
+      ],
+      "sha256": "0d3d7eff9f84658f3ec0efd8bf58f73bdf7d1b446ddcd27b4ed47744eb0f088c",
+      "size": 10240,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418078",
+      "originalScanSha256": "be106779deed421aae2954805e0c2b7482347669bf0f5d60a88436becc367850",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Announces Holmes’s selection to lead the American delegation to the December 7–22 International Telecommunications Union Conference. Does not document the conference’s proceedings or outcomes."
+    },
+    {
+      "id": "nara-470418078-direct-supplement-peace-corps-national-advisory-council-nominations-release",
+      "path": "assets/documents/1992-09-22-peace-corps-national-advisory-council-nominations-release-nara.pdf",
+      "pages": 1,
+      "physicalPages": "47",
+      "derivativeToOriginalPhysicalPages": [
+        47
+      ],
+      "sha256": "faf9d2555a4f5548eb8e17ac4f3ee6f31347fe56db16ed95b183ee60b3b363e1",
+      "size": 13197,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418078",
+      "originalScanSha256": "be106779deed421aae2954805e0c2b7482347669bf0f5d60a88436becc367850",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Announces nominations of Frank B. Hower Jr. for a new term and reappointment, and Craig R. Stapleton for reappointment. Nomination, not proof of confirmation."
+    },
+    {
+      "id": "nara-470418078-direct-supplement-holly-coors-american-woman-congress-special-representative-release",
+      "path": "assets/documents/1992-09-22-holly-coors-american-woman-congress-special-representative-release-nara.pdf",
+      "pages": 1,
+      "physicalPages": "48",
+      "derivativeToOriginalPhysicalPages": [
+        48
+      ],
+      "sha256": "89fb5444732f0a514f4a1c1a25dabaeceac7b5438baae1255f2584610c845a08",
+      "size": 13147,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418078",
+      "originalScanSha256": "be106779deed421aae2954805e0c2b7482347669bf0f5d60a88436becc367850",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "White House press release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Announces intention to nominate Coors as the special representative to the October 10–11 Congress of the American Woman in the Dominican Republic; not proof of appointment or attendance."
+    }
+  ],
+  "canonicalPagesVerification": "Pending exact byte readback: all ten attempts to anonymously fetch app.js timed out at connection; deployment completed successfully, confirmed GitHub Actions run 51469532372; no repeat push.",
+  "pagesWorkflowRun": "https://github.com/therealjameswilson/Hang-In/actions/runs/51469532372",
+  "liveVerified": null,
+  "change": "Ten complete official immediate-release White House documents, nine announcements and one environmental fact sheet. Eight existing records gain exact scans and two components are separately itemized. No prior paths, PDF bytes, or original source routes altered. Anonymous immutable main ZIP and each file within it verified exact."
+}
