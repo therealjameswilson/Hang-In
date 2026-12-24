@@ -1,0 +1,280 @@
+{
+  "commit": "2fda99c91d4cf4ec6ef4aecfec9b9ab16fc9b454",
+  "tree": "acf9396c09c41f2fa715d2bada3245ea9c621f7e",
+  "count": 1327,
+  "totalPdfBytes": 87344352,
+  "sha256": "c10cc58cc457def006b28579f6ced1f71bb3b123157e9df87b14988137357971",
+  "preservedPriorPdfCount": 1317,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/2fda99c91d4cf4ec6ef4aecfec9b9ab16fc9b454",
+  "archiveZipBytes": 83961203,
+  "archiveZipObservedSha256": "2ca0d92b275ac8a9d58fa2b4af2da837e0190beafb70bbe6f08edf5ab5a156f1",
+  "previousLiveCount": 1317,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 28,
+  "records": [
+    {
+      "id": "nara-470417446-direct-supplement-dorrance-smith-post-mortem-coverage-cbs-oo-interviews",
+      "path": "assets/documents/1991-11-08-dorrance-smith-post-mortem-coverage-cbs-oo-interviews-nara.pdf",
+      "pages": 1,
+      "physicalPages": "67",
+      "derivativeToOriginalPhysicalPages": [
+        67
+      ],
+      "sha256": "84b0f814a66d5e5914d9e820c867b18555032855a2d0871ea31b8bcee14b1e7b",
+      "size": 178173,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House communications memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Smith reports how regional CBS-owned television stations broadcast President Bush's October 17 interviews. The dated memo reports media use, not the full interview content or actual audience counts."
+    },
+    {
+      "id": "nara-470417446-direct-leaf-bush-to-tommy-thompson-economic-policy-letter",
+      "path": "assets/documents/1991-11-13-bush-to-tommy-thompson-economic-policy-letter-nara.pdf",
+      "pages": 1,
+      "physicalPages": "61",
+      "derivativeToOriginalPhysicalPages": [
+        61
+      ],
+      "sha256": "a82bdbafa659deaa3f314a055ea239c58a35cdf29328740061b62c842975b0b6",
+      "size": 18148,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential economic policy correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "In a handwritten reply to Wisconsin's governor, Bush expresses concern about the economy and plans to share Thompson's ideas with the Economic Policy Council while preparing a comprehensive State of the Union program. He emphasizes avoiding budget-busting measures."
+    },
+    {
+      "id": "nara-470417446-direct-leaf-bush-holiday-share-thompson-economic-letter",
+      "path": "assets/documents/1991-11-13-bush-holiday-share-thompson-economic-letter-nara.pdf",
+      "pages": 1,
+      "physicalPages": "64",
+      "derivativeToOriginalPhysicalPages": [
+        64
+      ],
+      "sha256": "aeab6b238e9ed280493df6bc0e7de7cbf1dbf84eb23730f5cd0f342a8262c859",
+      "size": 19437,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential economic policy action note",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The typed presidential note requests circulation of Governor Tommy Thompson's letter to Economic Policy Council members, copying Secretary Brady and Governor Sununu. It records the circulation instruction, not proof that all members read it."
+    },
+    {
+      "id": "nara-470417566-direct-leaf-bush-to-john-ashcroft-urban-families-commission",
+      "path": "assets/documents/1992-01-30-bush-to-john-ashcroft-urban-families-commission-nara.pdf",
+      "pages": 1,
+      "physicalPages": "9",
+      "derivativeToOriginalPhysicalPages": [
+        9
+      ],
+      "sha256": "24e92c530452c8b6040c957b62c33e0e1d5021b69e6637e28250750e2a907995",
+      "size": 17078,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417566",
+      "originalScanSha256": "992c3bfd721ab6c4114bb2467101311e806050a07141a76691e299ee334da660",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential domestic policy correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush thanks Missouri Governor Ashcroft for agreeing to chair the Commission on America's Urban Families and offers to share a list of mayors who suggested it. This contemporaneous official letter records the proposed working relationship, not the Commission's later results."
+    },
+    {
+      "id": "nara-470417674-direct-supplement-congress-hall-government-reform-speech-draft",
+      "path": "assets/documents/1992-03-27-congress-hall-government-reform-speech-draft-nara.pdf",
+      "pages": 12,
+      "physicalPages": "31-42",
+      "derivativeToOriginalPhysicalPages": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "sha256": "770ac618c85c4ece8e7b6396a4113608496fe66d3afb153f1deb01c8e21b546d",
+      "size": 308946,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90665-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417674",
+      "originalScanSha256": "a00f4c332dc2241298bfaadf1fa727b6400edd392926a42cb49c2279b8e6486d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg532.htm",
+      "scope": "official annotated presidential speech draft",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The twelve-page Demarest/Aarhus draft argues for reform of Congress and the executive branch, including legislative accountability, campaign finance, expenditure and regulatory reform. President Bush's manuscript edits preserve an earlier working version distinct from the delivered April 3 address."
+    },
+    {
+      "id": "nara-470417718-direct-leaf-dorrance-smith-welfare-radio-media-report",
+      "path": "assets/documents/1992-04-13-dorrance-smith-welfare-radio-media-report-nara.pdf",
+      "pages": 5,
+      "physicalPages": "14-18",
+      "derivativeToOriginalPhysicalPages": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "sha256": "51d1fef11be025e5e5d49978b3d80b137c19dd6c95659b546f9ef51ba220bcd8",
+      "size": 111567,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-20",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House domestic policy communications report",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The five-page report records the White House's contemporary estimate of media distribution and coverage of the administration's welfare reform press conference and radio address, including excerpts of the President's own official remarks. Potential audience figures are estimates, not verified numbers of listeners."
+    },
+    {
+      "id": "nara-470417718-direct-supplement-ameriflora-remarks-draft-three-first-copy",
+      "path": "assets/documents/1992-04-16-ameriflora-remarks-draft-three-first-copy-nara.pdf",
+      "pages": 3,
+      "physicalPages": "5-7",
+      "derivativeToOriginalPhysicalPages": [
+        5,
+        6,
+        7
+      ],
+      "sha256": "bede7966a09b9aabda7d5a3026f3d5b30193d27f4cacae9e4e9f5dbd4815a3f8",
+      "size": 80375,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-20",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official annotated presidential speech draft",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Smith and Grossman's April 16 draft of President Bush's planned April 20 AmeriFlora remarks traces the themes of discovery, open markets, education and American leadership. Bush's handwritten revisions to the opening and introduction of the First Lady make this working text a distinct artifact, not a transcript of delivered remarks."
+    },
+    {
+      "id": "nara-470417739-direct-leaf-calio-other-congressional-activity-attachment-a",
+      "path": "assets/documents/1992-05-01-calio-other-congressional-activity-attachment-a-nara.pdf",
+      "pages": 2,
+      "physicalPages": "65-66",
+      "derivativeToOriginalPhysicalPages": [
+        65,
+        66
+      ],
+      "sha256": "335b24f2ea8f1a12e437ec2089fe9e1ff28561b03220ad798d9283d8e25d37f2",
+      "size": 53036,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417739",
+      "originalScanSha256": "4d35fc5ad14bad1c446c2385c9c721c8fad583a33a8adbae01b3eecf4ac7fbc7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official legislative-affairs administrative attachment",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The separately titled attachment lists congressional actions in the week of April 27 and expected hearings in the week of May 4, including economic issues, generic-drug enforcement, health-care reform and climate change. It documents contemporary legislative reporting and planned hearings, not final legislative outcomes."
+    },
+    {
+      "id": "nara-470418243-direct-leaf-brady-medal-of-freedom-remarks-staffing-memo",
+      "path": "assets/documents/1992-12-09-brady-medal-of-freedom-remarks-staffing-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "b529e37f23591c3eb233fe59266a15716619ab41ddcf30d9fc2abe9df7540188",
+      "size": 214850,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90742-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418243",
+      "originalScanSha256": "db07a5d018889fb6bfd637c49b5886120a4db8cbf013638a7c8e1e559fa668be",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staffing memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The Staff Secretary records forwarding the proposed December 11 Medal of Freedom ceremony remarks to the President, with designated informational circulation among White House officials. The routing document is distinct from the draft remarks and does not prove their delivery."
+    },
+    {
+      "id": "nara-470418248-direct-leaf-bush-cristiani-reconciliation-ceremony-letter-filed-dec14",
+      "path": "assets/documents/1992-12-14-bush-cristiani-reconciliation-ceremony-letter-filed-dec14-nara.pdf",
+      "pages": 1,
+      "physicalPages": "3",
+      "derivativeToOriginalPhysicalPages": [
+        3
+      ],
+      "sha256": "0ded71d853528f8d54f7ff5ab1e7a4f37946141afc2236cfb4bc04cdafd2b992",
+      "size": 46175,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90742-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418248",
+      "originalScanSha256": "2e08e51599e90c61e226d5046708f47d46cf5628052f3c04fddddd41752d39c1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential diplomatic correspondence (undated; filed December 14, 1992)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The signed letter thanks Cristiani for the invitation to the December 15 reconciliation ceremony in San Salvador, designates Vice President Quayle to represent Bush, and expresses continued U.S. support for reconstruction under the peace accords. The scan does not itself prove dispatch or attendance."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "c6c65bb688c6b1a8b2bee51d3fc29601acd921c324d477737792474c5ebe859c",
+    "assets/documents/1991-11-08-dorrance-smith-post-mortem-coverage-cbs-oo-interviews-nara.pdf": "84b0f814a66d5e5914d9e820c867b18555032855a2d0871ea31b8bcee14b1e7b",
+    "assets/documents/1991-11-13-bush-to-tommy-thompson-economic-policy-letter-nara.pdf": "a82bdbafa659deaa3f314a055ea239c58a35cdf29328740061b62c842975b0b6",
+    "assets/documents/1991-11-13-bush-holiday-share-thompson-economic-letter-nara.pdf": "aeab6b238e9ed280493df6bc0e7de7cbf1dbf84eb23730f5cd0f342a8262c859",
+    "assets/documents/1992-01-30-bush-to-john-ashcroft-urban-families-commission-nara.pdf": "24e92c530452c8b6040c957b62c33e0e1d5021b69e6637e28250750e2a907995",
+    "assets/documents/1992-03-27-congress-hall-government-reform-speech-draft-nara.pdf": "770ac618c85c4ece8e7b6396a4113608496fe66d3afb153f1deb01c8e21b546d",
+    "assets/documents/1992-04-13-dorrance-smith-welfare-radio-media-report-nara.pdf": "51d1fef11be025e5e5d49978b3d80b137c19dd6c95659b546f9ef51ba220bcd8",
+    "assets/documents/1992-04-16-ameriflora-remarks-draft-three-first-copy-nara.pdf": "bede7966a09b9aabda7d5a3026f3d5b30193d27f4cacae9e4e9f5dbd4815a3f8",
+    "assets/documents/1992-05-01-calio-other-congressional-activity-attachment-a-nara.pdf": "335b24f2ea8f1a12e437ec2089fe9e1ff28561b03220ad798d9283d8e25d37f2",
+    "assets/documents/1992-12-09-brady-medal-of-freedom-remarks-staffing-memo-nara.pdf": "b529e37f23591c3eb233fe59266a15716619ab41ddcf30d9fc2abe9df7540188",
+    "assets/documents/1992-12-14-bush-cristiani-reconciliation-ceremony-letter-filed-dec14-nara.pdf": "0ded71d853528f8d54f7ff5ab1e7a4f37946141afc2236cfb4bc04cdafd2b992",
+    "assets/documents/1991-11-1992-12-speech-drafts-and-administrative-records-checksums.tsv": "e0ca1eabf5dea521d73405ca4095266dcdfbcce10f88fd6ed67008d1f4d3cc2f"
+  },
+  "change": "Ten distinct complete official NARA records, 28 source folios: CBS interview coverage memorandum, Bush economic letter to Governor Thompson and separate EPC routing instruction, Bush letter to Governor Ashcroft, annotated Congress Hall and AmeriFlora speech drafts, welfare policy media report, Calio legislative activity Attachment A, Medal of Freedom staffing memorandum, and signed undated Bush-Cristiani reconciliation letter filed in the December 14 packet. All prior PDF bytes and original source routes preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 455,
+    "priorUniqueExactLocators": 453,
+    "currentPathsWithParseableExactLocators": 465,
+    "currentUniqueExactLocators": 463,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
