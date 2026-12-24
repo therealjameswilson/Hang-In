@@ -1,0 +1,215 @@
+{
+  "commit": "0aefd4c4a90903ada198e49648a8847cd086aee2",
+  "tree": "bccf0e25fd85270632213381035a200993d796e5",
+  "count": 1384,
+  "totalPdfBytes": 91582320,
+  "sha256": "2206f2be658df243ce239612aabfb104f29ba9a851865a8fe2627844b1737faa",
+  "preservedPriorPdfCount": 1377,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 9,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/0aefd4c4a90903ada198e49648a8847cd086aee2",
+  "archiveZipBytes": 87702402,
+  "archiveZipObservedSha256": "7dd1b0fbc83406ca7608b92c0d82fb7774b8ddcfcbd8916701e7471cecd1ce3a",
+  "previousLiveCount": 1377,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 7,
+  "extractedPhysicalFolios": 22,
+  "records": [
+    {
+      "id": "nara-470417305-direct-supplement-jack-guy-georgia-veterans-day-letter",
+      "path": "assets/documents/1991-08-21-jack-guy-georgia-veterans-day-letter-nara.pdf",
+      "pages": 1,
+      "physicalPages": "9",
+      "derivativeToOriginalPhysicalPages": [
+        9
+      ],
+      "sha256": "4fd37371287b9b31c436c1dd1ad05cdee8c771fec763ba4ce9edae2e69a3b617",
+      "size": 163356,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90614-010.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417305",
+      "originalScanSha256": "1b23abbcc51682a3b29cab202fbdfddfc741622958b0aaed84eb1ce88f485f08",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-08-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential correspondence about a public event",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush acknowledges an invitation accompanied by a resolution from the Georgia legislature and says that the scheduling staff will consider it. His note also reflects his outlook during the eventful August 1991 vacation; it does not confirm attendance."
+    },
+    {
+      "id": "nara-470417446-direct-supplement-president-to-heinz-prechter-commercial-issues",
+      "path": "assets/documents/1991-11-13-president-to-heinz-prechter-commercial-issues-nara.pdf",
+      "pages": 1,
+      "physicalPages": "81",
+      "derivativeToOriginalPhysicalPages": [
+        81
+      ],
+      "sha256": "a9c5078fe633d3ea6e89dd0dbd4d0c38b086d88152a01b189bbcc9a398b9aa28",
+      "size": 204456,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official foreign economic policy correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush emphasizes overseas export opportunities and appreciates the efforts of the Vice President and Secretary Mosbacher to include private-sector representatives in official foreign travel. He thanks the chair of the President's Export Council for his suggestions."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-goddard-environment-address-revised-speech-cards",
+      "path": "assets/documents/1992-06-01-goddard-environment-address-revised-speech-cards-nara.pdf",
+      "pages": 16,
+      "physicalPages": "116-131",
+      "derivativeToOriginalPhysicalPages": [
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "sha256": "83751ec8cf92f741d1f0d7d1155c5c194669c277bbd9179f284dc1a9cfa19dec",
+      "size": 249076,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C33%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official revised prepared environmental policy speech, not a verified delivery transcript",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The prepared remarks outline four proposals for the Rio summit: forest protection, climate action, cooperation on cleaner technology, and research. Compared with the May 30 Grady draft, these cards add explicit adjustment of the action plan in response to new climate science and revise the CFC phase-out claim. These are the revised prepared cards, not a verified delivery transcript."
+    },
+    {
+      "id": "nara-470418129-direct-supplement-daily-point-of-light-vanderbilt-nrotc",
+      "path": "assets/documents/1992-10-14-daily-point-of-light-vanderbilt-nrotc-nara.pdf",
+      "pages": 1,
+      "physicalPages": "73",
+      "derivativeToOriginalPhysicalPages": [
+        73
+      ],
+      "sha256": "2bf736eda0095e5e9d46204174c41423364f7c319e7f5d37310a87599ebc6d76",
+      "size": 31194,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90727-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418129",
+      "originalScanSha256": "939afc32bac4f231d6323f489caa37e42da1d9d8ed1b3a23cea6a0e30728e6da",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official community-service award announcement",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The White House recognizes a Vanderbilt University student volunteer group for civic and community service, including educational assistance, meal service and helping elderly neighbors. The October 14 press release was embargoed until October 15."
+    },
+    {
+      "id": "nara-470418305-direct-leaf-brady-presidential-citizens-medal-ceremony-briefing",
+      "path": "assets/documents/1993-01-15-brady-presidential-citizens-medal-ceremony-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "117",
+      "derivativeToOriginalPhysicalPages": [
+        117
+      ],
+      "sha256": "1b0175323a22e2c2e2cc53af63c134825c2b67c5e89a230af5b34cadcca6d350",
+      "size": 15409,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418305",
+      "originalScanSha256": "066b18133361eb41576d77949cf620d2d6629e2f10b9e27320ed2b6ad2083cec",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official public-service award briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Describes the purpose of the Citizens Medal and a planned recognition of Boyden Gray and Marlin Fitzwater at the close of the administration. This is a briefing for January 19, not a record proving the medals were presented."
+    },
+    {
+      "id": "nara-470418305-direct-leaf-dailey-goldin-farewell-photo-briefing",
+      "path": "assets/documents/1993-01-15-dailey-goldin-farewell-photo-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "119",
+      "derivativeToOriginalPhysicalPages": [
+        119
+      ],
+      "sha256": "e59862687947b0740bb1cffb11dbd0e13fd76cdded7994d61c834274581b8e12",
+      "size": 14818,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418305",
+      "originalScanSha256": "066b18133361eb41576d77949cf620d2d6629e2f10b9e27320ed2b6ad2083cec",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official administrative event briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "A National Space Council memorandum identifies a planned photograph with NASA Administrator Daniel Goldin, Vice President Quayle and Brian Dailey. No substantive space-policy discussion or technology details are recorded."
+    },
+    {
+      "id": "nara-470418305-direct-leaf-fitzwater-national-geographic-interview-briefing",
+      "path": "assets/documents/1993-01-15-fitzwater-national-geographic-interview-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "121",
+      "derivativeToOriginalPhysicalPages": [
+        121
+      ],
+      "sha256": "13954462386dab3d0ed5ac208f508cc7644d76a5177109cb19f8d5b69db95094",
+      "size": 19947,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418305",
+      "originalScanSha256": "066b18133361eb41576d77949cf620d2d6629e2f10b9e27320ed2b6ad2083cec",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official historical media interview briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Describes plans for an interview with the President and Mrs. Bush on living in the White House for an educational National Geographic article and television documentary. Planned publication timing is not proof that the interview or resulting publication occurred."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "717dab44fdac40fdd36ba179154785abd3b77c0a7fca9923eca8634fe6be103b",
+    "assets/documents/1991-08-21-jack-guy-georgia-veterans-day-letter-nara.pdf": "4fd37371287b9b31c436c1dd1ad05cdee8c771fec763ba4ce9edae2e69a3b617",
+    "assets/documents/1991-11-13-president-to-heinz-prechter-commercial-issues-nara.pdf": "a9c5078fe633d3ea6e89dd0dbd4d0c38b086d88152a01b189bbcc9a398b9aa28",
+    "assets/documents/1992-06-01-goddard-environment-address-revised-speech-cards-nara.pdf": "83751ec8cf92f741d1f0d7d1155c5c194669c277bbd9179f284dc1a9cfa19dec",
+    "assets/documents/1992-10-14-daily-point-of-light-vanderbilt-nrotc-nara.pdf": "2bf736eda0095e5e9d46204174c41423364f7c319e7f5d37310a87599ebc6d76",
+    "assets/documents/1993-01-15-brady-presidential-citizens-medal-ceremony-briefing-nara.pdf": "1b0175323a22e2c2e2cc53af63c134825c2b67c5e89a230af5b34cadcca6d350",
+    "assets/documents/1993-01-15-dailey-goldin-farewell-photo-briefing-nara.pdf": "e59862687947b0740bb1cffb11dbd0e13fd76cdded7994d61c834274581b8e12",
+    "assets/documents/1993-01-15-fitzwater-national-geographic-interview-briefing-nara.pdf": "13954462386dab3d0ed5ac208f508cc7644d76a5177109cb19f8d5b69db95094",
+    "assets/documents/1993-01-19-transition-and-domestic-policy-checksums.tsv": "9d39c17bb6d60e11bbfde97190e55b57bd5841b7eebaa2f974a3eccf5dde6752"
+  },
+  "change": "Seven distinct complete public official NARA diplomatic, environmental, administrative and civic policy records, 22 source folios; prior bytes and original folder routes preserved.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 515,
+    "priorUniqueExactLocators": 513,
+    "currentPathsWithParseableExactLocators": 522,
+    "currentUniqueExactLocators": 520,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Seven new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  },
+  "pagesWorkflowRun": 51666658707,
+  "pagesWorkflowConclusion": "success"
+}
