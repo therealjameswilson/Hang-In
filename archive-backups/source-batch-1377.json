@@ -1,0 +1,263 @@
+{
+  "commit": "64c1bc62a3a43cc5955810e6ab08c08bb62bce93",
+  "tree": "6accc790e12d90856465ed96933e1b0079347de5",
+  "count": 1377,
+  "totalPdfBytes": 90884064,
+  "sha256": "e6e5aebc127dfe0d0c0d8542c6748623ba39b915e74b327af414ecb85e88b20b",
+  "preservedPriorPdfCount": 1367,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/64c1bc62a3a43cc5955810e6ab08c08bb62bce93",
+  "archiveZipBytes": 87119871,
+  "archiveZipObservedSha256": "d57176621bc44e05e23ba8975f60b6ee69b4d79970feb8118d6f09ecc76f5ed0",
+  "previousLiveCount": 1367,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 12,
+  "records": [
+    {
+      "id": "nara-470417446-direct-leaf-ted-sanders-resignation-deputy-education-secretary",
+      "path": "assets/documents/1991-08-08-ted-sanders-resignation-deputy-education-secretary-nara.pdf",
+      "pages": 1,
+      "physicalPages": "57",
+      "derivativeToOriginalPhysicalPages": [
+        57
+      ],
+      "sha256": "b0171b61b6e6ddc9ea822e2e5825506abf5a87b45b63bb7f14da6b8f4329ed06",
+      "size": 27045,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90633-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417446",
+      "originalScanSha256": "a897fdd3351f8c606763db60cbca037078e0aa9eb0475f44cabeaabeb1246bc2",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-11-13",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official senior departmental resignation correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Sanders submits his resignation effective September 30, 1991, and identifies his intended future role in educational reform in Ohio. The letter reflects his assessment of the administration's education agenda."
+    },
+    {
+      "id": "nara-470418299-direct-leaf-bush-to-attorney-general-barr-farewell-service",
+      "path": "assets/documents/1993-01-14-bush-to-attorney-general-barr-farewell-service-nara.pdf",
+      "pages": 1,
+      "physicalPages": "4",
+      "derivativeToOriginalPhysicalPages": [
+        4
+      ],
+      "sha256": "84bebbb03a1471845b989aadf24cbcbdb6913d331aed9ecdd2d95c742fae09a9",
+      "size": 57271,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential correspondence on public service",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush thanks Barr for a memento recognizing law-enforcement service, saying that it will have a special place in his presidential library. The note responds to the separately dated official Barr letter."
+    },
+    {
+      "id": "nara-470418299-direct-leaf-attorney-general-barr-to-bush-farewell",
+      "path": "assets/documents/1993-01-13-attorney-general-barr-to-bush-farewell-nara.pdf",
+      "pages": 1,
+      "physicalPages": "5",
+      "derivativeToOriginalPhysicalPages": [
+        5
+      ],
+      "sha256": "577102fcb431e11747afacdf267808b7864456f52f8a7b582430ef562c862a8a",
+      "size": 27637,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official cabinet farewell correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Barr expresses the Department of Justice's appreciation for Bush's support and describes a commemorative presentation intended to mark the end of the administration. No operational details are included."
+    },
+    {
+      "id": "nara-470418299-direct-leaf-bromley-science-technology-exit-interview-briefing",
+      "path": "assets/documents/1993-01-14-bromley-science-technology-exit-interview-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "24",
+      "derivativeToOriginalPhysicalPages": [
+        24
+      ],
+      "sha256": "8292308e94b9a3be4eb6737065a1f6d5f115bec6d5c56875e3c46a8871b4b1a1",
+      "size": 15593,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official science and technology policy transition meeting briefing (scheduled January 14)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Identifies the proposed transition discussion on outstanding science and technology policy issues and the status of OSTP. It is a meeting briefing, not the discussion record or technical background material."
+    },
+    {
+      "id": "nara-470418299-direct-leaf-porter-national-commission-urban-families-final-report-briefing",
+      "path": "assets/documents/1993-01-13-porter-national-commission-urban-families-final-report-briefing-nara.pdf",
+      "pages": 2,
+      "physicalPages": "25-26",
+      "derivativeToOriginalPhysicalPages": [
+        25,
+        26
+      ],
+      "sha256": "5ddb5898daa642af5a215702fade0d1ae98542aae577c6ff71608bab40240512",
+      "size": 35137,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official domestic policy meeting briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Reviews the Commission's origins and its consultations and explains the planned presentation of the final report. This is the briefing, not the commission's findings or a record proving the actual sequence occurred."
+    },
+    {
+      "id": "nara-470418299-direct-leaf-kal007-families-prepared-presidential-points",
+      "path": "assets/documents/1993-01-14-kal007-families-prepared-presidential-points-nara.pdf",
+      "pages": 1,
+      "physicalPages": "33",
+      "derivativeToOriginalPhysicalPages": [
+        33
+      ],
+      "sha256": "71fc5eb60af65369ba3c03516c421c30687d6ff76f864fafbb8d2aa0c9aa991a",
+      "size": 18642,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418299",
+      "originalScanSha256": "44bfd6f2f6afdccba12e2ec6f617a577279d9122f3bffec0bd0614a0782f9674",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official diplomatic prepared talking points (scheduled January 14)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Expresses condolences and discusses diplomatic cooperation with Russia and the independent ICAO investigation, including the hope that the next administration would support the families. The prepared points establish intended remarks, not a delivered transcript."
+    },
+    {
+      "id": "nara-470418301-direct-leaf-scowcroft-gantt-exceptional-service-award-briefing",
+      "path": "assets/documents/1993-01-13-scowcroft-gantt-exceptional-service-award-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "64",
+      "derivativeToOriginalPhysicalPages": [
+        64
+      ],
+      "sha256": "520644439d1adcd48e3488b305edb5839c246a128424ff7490cbe2ac182174fd",
+      "size": 18397,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418301",
+      "originalScanSha256": "2a010910905785046a486247075102ae286c2ec0558da5388b30ea9eec0e1676",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official public-service recognition briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Records Gantt's longstanding public service on the NSC staff and planned recognition. The briefing concerns an administrative award, not national security operations."
+    },
+    {
+      "id": "nara-470418301-direct-leaf-florence-gantt-exceptional-service-award-citation",
+      "path": "assets/documents/1993-01-15-florence-gantt-exceptional-service-award-citation-nara.pdf",
+      "pages": 1,
+      "physicalPages": "66",
+      "derivativeToOriginalPhysicalPages": [
+        66
+      ],
+      "sha256": "7f70843d3adc48fd42a6c935f93a89caa04ab364e4040e4a7cca50f889c6f059",
+      "size": 18108,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418301",
+      "originalScanSha256": "2a010910905785046a486247075102ae286c2ec0558da5388b30ea9eec0e1676",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official public-service award citation (scheduled January 15)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Recognizes Gantt's service on the NSC staff from 1963 to 1993 and her support for ten National Security Advisors, without operational or private details."
+    },
+    {
+      "id": "nara-470418301-direct-leaf-gray-forests-for-future-announcement-briefing",
+      "path": "assets/documents/1993-01-14-gray-forests-for-future-announcement-briefing-nara.pdf",
+      "pages": 2,
+      "physicalPages": "67-68",
+      "derivativeToOriginalPhysicalPages": [
+        67,
+        68
+      ],
+      "sha256": "1fb22c6cddd3d68aa073d7131ce84ea4bf0eef2ba6135afe48f69bb91f135f1a",
+      "size": 42206,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418301",
+      "originalScanSha256": "2a010910905785046a486247075102ae286c2ec0558da5388b30ea9eec0e1676",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official international environmental policy briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Reviews the initiative's environmental-policy origins and describes the proposed announcement of initial projects in eight countries. The separate prepared remarks are already indexed; the briefing does not prove implemented projects or funding."
+    },
+    {
+      "id": "nara-470418305-direct-leaf-bush-brady-final-minute-executive-order-decision-note",
+      "path": "assets/documents/1993-01-19-bush-brady-final-minute-executive-order-decision-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "80",
+      "derivativeToOriginalPhysicalPages": [
+        80
+      ],
+      "sha256": "4071434051440391f289989f442b86ba4e9f4d112c1bdf8a86bc5b67e4e83ed1",
+      "size": 28079,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90749-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418305",
+      "originalScanSha256": "066b18133361eb41576d77949cf620d2d6629e2f10b9e27320ed2b6ad2083cec",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C43%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential administrative decision note, contextual subject identification",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush cites the lack of consensus and says he cannot sign at the last minute. The surrounding January 19 folios concern a proposed federal workplace smoking order, but the note does not independently name the subject."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "2ddd2da08e54bc7f9bb061438df0f6204a75a1d3c8688ad2baff39b68b0f31b4",
+    "assets/documents/1991-08-08-ted-sanders-resignation-deputy-education-secretary-nara.pdf": "b0171b61b6e6ddc9ea822e2e5825506abf5a87b45b63bb7f14da6b8f4329ed06",
+    "assets/documents/1993-01-14-bush-to-attorney-general-barr-farewell-service-nara.pdf": "84bebbb03a1471845b989aadf24cbcbdb6913d331aed9ecdd2d95c742fae09a9",
+    "assets/documents/1993-01-13-attorney-general-barr-to-bush-farewell-nara.pdf": "577102fcb431e11747afacdf267808b7864456f52f8a7b582430ef562c862a8a",
+    "assets/documents/1993-01-14-bromley-science-technology-exit-interview-briefing-nara.pdf": "8292308e94b9a3be4eb6737065a1f6d5f115bec6d5c56875e3c46a8871b4b1a1",
+    "assets/documents/1993-01-13-porter-national-commission-urban-families-final-report-briefing-nara.pdf": "5ddb5898daa642af5a215702fade0d1ae98542aae577c6ff71608bab40240512",
+    "assets/documents/1993-01-14-kal007-families-prepared-presidential-points-nara.pdf": "71fc5eb60af65369ba3c03516c421c30687d6ff76f864fafbb8d2aa0c9aa991a",
+    "assets/documents/1993-01-13-scowcroft-gantt-exceptional-service-award-briefing-nara.pdf": "520644439d1adcd48e3488b305edb5839c246a128424ff7490cbe2ac182174fd",
+    "assets/documents/1993-01-15-florence-gantt-exceptional-service-award-citation-nara.pdf": "7f70843d3adc48fd42a6c935f93a89caa04ab364e4040e4a7cca50f889c6f059",
+    "assets/documents/1993-01-14-gray-forests-for-future-announcement-briefing-nara.pdf": "1fb22c6cddd3d68aa073d7131ce84ea4bf0eef2ba6135afe48f69bb91f135f1a",
+    "assets/documents/1993-01-19-bush-brady-final-minute-executive-order-decision-note-nara.pdf": "4071434051440391f289989f442b86ba4e9f4d112c1bdf8a86bc5b67e4e83ed1",
+    "assets/documents/1993-01-19-transition-domestic-environmental-policy-checksums.tsv": "8b2343c35e23a6649e14f08a95d5daa917548fc659ce61cf0ddba6accce9095e"
+  },
+  "change": "Ten distinct exact public official historical records, 12 original folios. Prior bytes and folder routes preserved. No new source endpoint probes. The January 19 decision note does not name its contextual topic; no conjecture stated as fact.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 505,
+    "priorUniqueExactLocators": 503,
+    "currentPathsWithParseableExactLocators": 515,
+    "currentUniqueExactLocators": 513,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
