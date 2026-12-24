@@ -1,0 +1,263 @@
+{
+  "commit": "736f2812b8a81a896b9faaf45a3649b2eafdce32",
+  "tree": "95dfc910e8dbf400dcaf3ade5aaf5fd7b78a0f8e",
+  "count": 1307,
+  "totalPdfBytes": 85089112,
+  "sha256": "142e31b635cff45eeac894603c7dc0c6fc1be180df29c350061dcef1f59352a7",
+  "preservedPriorPdfCount": 1297,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/736f2812b8a81a896b9faaf45a3649b2eafdce32",
+  "archiveZipBytes": 82054722,
+  "archiveZipObservedSha256": "ac4d887f6fec5127f31c4dd8d13cd5887f32f4f182a5eb4b752b35680e9de148",
+  "previousLiveCount": 1297,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 11,
+  "records": [
+    {
+      "id": "nara-470417674-direct-supplement-us-israel-relations-klein-olmert-note",
+      "path": "assets/documents/1992-03-30-us-israel-relations-klein-olmert-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "18",
+      "derivativeToOriginalPhysicalPages": [
+        18
+      ],
+      "sha256": "824e70aafdcd74a6efa83ea065573a90e63f0c8eaf2f62e6c511651149c3b124",
+      "size": 240930,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90665-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417674",
+      "originalScanSha256": "a00f4c332dc2241298bfaadf1fa727b6400edd392926a42cb49c2279b8e6486d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush asks Scowcroft and the chief of staff to consider a presidential statement, op-ed or speech clarifying U.S. policy toward Israel, referring to the Klein letter and Olmert's public statements. This is a request for discussion, not confirmation that a statement was issued."
+    },
+    {
+      "id": "nara-470417674-direct-supplement-jim-miller-spending-growth-facts-note",
+      "path": "assets/documents/1992-03-30-jim-miller-spending-growth-facts-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "19",
+      "derivativeToOriginalPhysicalPages": [
+        19
+      ],
+      "sha256": "1e3d8065c4128096dcbfd6748419811997b6d8972b37cbf950fe17632cdaa9bc",
+      "size": 219836,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90665-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417674",
+      "originalScanSha256": "a00f4c332dc2241298bfaadf1fa727b6400edd392926a42cb49c2279b8e6486d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential economic policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush requests evidence evaluating a New York Times article's comparison of Jim Miller's record on spending growth with Darman's. The note is a request for facts and not evidence of the comparison's accuracy."
+    },
+    {
+      "id": "nara-470417674-direct-supplement-philip-brady-naag-possible-questions-memo",
+      "path": "assets/documents/1992-03-30-philip-brady-naag-possible-questions-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "43",
+      "derivativeToOriginalPhysicalPages": [
+        43
+      ],
+      "sha256": "889e7e5fc492ef9129c599bee618f2b79a4c10a1752705494f4b732c82b9293f",
+      "size": 4866,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90665-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417674",
+      "originalScanSha256": "a00f4c332dc2241298bfaadf1fa727b6400edd392926a42cb49c2279b8e6486d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official speech preparation memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Brady transmits suggested answers to possible questions for the National Association of Attorneys General event. The separate talking-points enclosure is not included."
+    },
+    {
+      "id": "nara-470417718-direct-supplement-curt-smith-ameriflora-remarks-memo",
+      "path": "assets/documents/1992-04-15-curt-smith-ameriflora-remarks-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "4",
+      "derivativeToOriginalPhysicalPages": [
+        4
+      ],
+      "sha256": "adc2c273a1227ff7f45e5bf292ef8fb714a20683fa4b16150a3e74a8627a4e46",
+      "size": 173722,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-20",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official speech preparation memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Smith previews the planned April 20 international flower show speech, emphasizing discovery, changing global economic conditions and American leadership. It records planned remarks, not delivery."
+    },
+    {
+      "id": "nara-470417739-direct-supplement-president-to-nj-nicholas-trade-environment-resignations",
+      "path": "assets/documents/1992-04-28-president-to-nj-nicholas-trade-environment-resignations-nara.pdf",
+      "pages": 1,
+      "physicalPages": "140",
+      "derivativeToOriginalPhysicalPages": [
+        140
+      ],
+      "sha256": "e61841dd0e7f98dc2d5d45a635881aa9166a664da13f994eedf11753c516046e",
+      "size": 190768,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417739",
+      "originalScanSha256": "4d35fc5ad14bad1c446c2385c9c721c8fad583a33a8adbae01b3eecf4ac7fbc7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential administrative correspondence",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush accepts Nicholas's resignations from the Advisory Committee on Trade Policy and Negotiations and the President's Commission on Environmental Quality, thanking him for his official advisory work."
+    },
+    {
+      "id": "nara-470417741-direct-supplement-von-weizsaecker-arrival-dinner-toast-staffing-memo",
+      "path": "assets/documents/1992-04-28-von-weizsaecker-arrival-dinner-toast-staffing-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "10",
+      "derivativeToOriginalPhysicalPages": [
+        10
+      ],
+      "sha256": "1eb7a1c6a87f728835fde544aa587d9afcdeac45951f2f514be40fc7faec4ef2",
+      "size": 197732,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417741",
+      "originalScanSha256": "5ea2c986b8ac74a336f52956fb94ca5943969453b9db1b3ed62da347adbea9cd",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-29",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staffing memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The Staff Secretary's memorandum records forwarding the proposed arrival-ceremony and state-dinner-toast remarks for the German President's visit to President Bush, with office-level informational routing. It does not establish that any recipient read them."
+    },
+    {
+      "id": "nara-470417741-direct-supplement-regulatory-reform-moratorium-speech-briefing",
+      "path": "assets/documents/1992-04-28-regulatory-reform-moratorium-speech-briefing-nara.pdf",
+      "pages": 2,
+      "physicalPages": "80-81",
+      "derivativeToOriginalPhysicalPages": [
+        80,
+        81
+      ],
+      "sha256": "7660eaaf3a46a71caace5abb89d43e89e6c0ab0d6b83879db11509381b16312f",
+      "size": 43334,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417741",
+      "originalScanSha256": "5ea2c986b8ac74a336f52956fb94ca5943969453b9db1b3ed62da347adbea9cd",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-29",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official domestic economic policy briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The briefing outlines the April 29 speech at the end of the 90-day regulatory moratorium and proposed extension, agency timetables and impact analyses. It describes intentions, not proof that follow-up measures were implemented."
+    },
+    {
+      "id": "nara-470417810-direct-supplement-balanced-budget-amendment-darman-briefing-notes",
+      "path": "assets/documents/1992-06-01-balanced-budget-amendment-darman-briefing-notes-nara.pdf",
+      "pages": 1,
+      "physicalPages": "48",
+      "derivativeToOriginalPhysicalPages": [
+        48
+      ],
+      "sha256": "cbe3288176c1ff0e3ed66018ad89712b1bf739b4f65922f492100502d66b3e2a",
+      "size": 20510,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official budget-policy briefing notes",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The notes identify issues for the congressional debate over a balanced-budget amendment, including timing, Social Security treatment and legislative implementation. These are briefing notes, not actual legislative outcomes."
+    },
+    {
+      "id": "nara-470417998-direct-supplement-howard-cannon-goldwater-foundation-reappointment",
+      "path": "assets/documents/1992-08-21-howard-cannon-goldwater-foundation-reappointment-nara.pdf",
+      "pages": 1,
+      "physicalPages": "33",
+      "derivativeToOriginalPhysicalPages": [
+        33
+      ],
+      "sha256": "84d1c3dfe26026c6795059cca4df8bdf86a144b6f4d401b2f606546e62d1aa52",
+      "size": 18180,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90709-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417998",
+      "originalScanSha256": "903906d5bc197a53504ed0fb70f3efffc15940e1b0881a729307783df6294d47",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential personnel administration memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Horner reports the President's approval to move ahead with clearance for nomination for reappointment to the Goldwater Excellence in Education Foundation, following Representative Sonny Montgomery's letter. The memo does not establish that the reappointment was completed."
+    },
+    {
+      "id": "nara-470418248-direct-leaf-scowcroft-bush-cristiani-peace-accords-action-memo",
+      "path": "assets/documents/1992-12-14-scowcroft-bush-cristiani-peace-accords-action-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "ae072430a12a12b3ad23b4076e218da03ddd268d0f80cb668462e9e1bd4065b5",
+      "size": 30245,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90742-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418248",
+      "originalScanSha256": "2e08e51599e90c61e226d5046708f47d46cf5628052f3c04fddddd41752d39c1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official declassified diplomatic policy memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Scowcroft recommends signing a congratulatory letter to President Cristiani in connection with the conclusion of the first phase of the Salvadoran peace accords and Vice President Quayle's representation at the reconciliation ceremony. The memo is a recommendation, not proof of attendance."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "6a55957fc89a11a5832d638163170ee65aa0c412e928c95cdd9a7976afeaab4b",
+    "assets/documents/1992-03-30-us-israel-relations-klein-olmert-note-nara.pdf": "824e70aafdcd74a6efa83ea065573a90e63f0c8eaf2f62e6c511651149c3b124",
+    "assets/documents/1992-03-30-jim-miller-spending-growth-facts-note-nara.pdf": "1e3d8065c4128096dcbfd6748419811997b6d8972b37cbf950fe17632cdaa9bc",
+    "assets/documents/1992-03-30-philip-brady-naag-possible-questions-memo-nara.pdf": "889e7e5fc492ef9129c599bee618f2b79a4c10a1752705494f4b732c82b9293f",
+    "assets/documents/1992-04-15-curt-smith-ameriflora-remarks-memo-nara.pdf": "adc2c273a1227ff7f45e5bf292ef8fb714a20683fa4b16150a3e74a8627a4e46",
+    "assets/documents/1992-04-28-president-to-nj-nicholas-trade-environment-resignations-nara.pdf": "e61841dd0e7f98dc2d5d45a635881aa9166a664da13f994eedf11753c516046e",
+    "assets/documents/1992-04-28-von-weizsaecker-arrival-dinner-toast-staffing-memo-nara.pdf": "1eb7a1c6a87f728835fde544aa587d9afcdeac45951f2f514be40fc7faec4ef2",
+    "assets/documents/1992-04-28-regulatory-reform-moratorium-speech-briefing-nara.pdf": "7660eaaf3a46a71caace5abb89d43e89e6c0ab0d6b83879db11509381b16312f",
+    "assets/documents/1992-06-01-balanced-budget-amendment-darman-briefing-notes-nara.pdf": "cbe3288176c1ff0e3ed66018ad89712b1bf739b4f65922f492100502d66b3e2a",
+    "assets/documents/1992-08-21-howard-cannon-goldwater-foundation-reappointment-nara.pdf": "84d1c3dfe26026c6795059cca4df8bdf86a144b6f4d401b2f606546e62d1aa52",
+    "assets/documents/1992-12-14-scowcroft-bush-cristiani-peace-accords-action-memo-nara.pdf": "ae072430a12a12b3ad23b4076e218da03ddd268d0f80cb668462e9e1bd4065b5",
+    "assets/documents/1992-03-12-spring-fall-diplomatic-administrative-memos-checksums.tsv": "6778f00df0c9add8bd148fa257e1978e47bfb18f4ac7094002dd0e0ad9b33b2e"
+  },
+  "change": "Ten distinct complete official records, 11 physical leaves: Bush instructions on U.S.–Israel public policy and spending evidence, NAAG and AmeriFlora cover memos, Nicholas trade and environmental advisory resignations, von Weizsaecker remarks staffing, regulatory moratorium briefing, balanced-budget briefing notes, Cannon nomination clearance memo, and declassified Scowcroft El Salvador peace-accords action memo. All old PDF paths and original source routes preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 435,
+    "priorUniqueExactLocators": 433,
+    "currentPathsWithParseableExactLocators": 445,
+    "currentUniqueExactLocators": 443,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
