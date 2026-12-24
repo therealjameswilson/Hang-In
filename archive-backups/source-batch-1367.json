@@ -1,0 +1,281 @@
+{
+  "commit": "7e20b933fdf60f10055d00fec2918d65fc5da95e",
+  "tree": "feccd9635374ab4f9f169ea0272b66c1219b34cb",
+  "count": 1367,
+  "totalPdfBytes": 90595949,
+  "sha256": "a98b7669f07582283d14d5317b0aee3ce0bb7802184b23823d502bc7ea7d7e69",
+  "preservedPriorPdfCount": 1357,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/7e20b933fdf60f10055d00fec2918d65fc5da95e",
+  "archiveZipBytes": 86833257,
+  "archiveZipObservedSha256": "69c9ebcabc05db91340aae5082b4b2196d9c775bf0cdc5ea0feb2464020242a5",
+  "previousLiveCount": 1357,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 30,
+  "records": [
+    {
+      "id": "nara-470417389-direct-supplement-mcclure-weekly-legislative-report-october-7-11",
+      "path": "assets/documents/1991-10-11-mcclure-weekly-legislative-report-october-7-11-nara.pdf",
+      "pages": 5,
+      "physicalPages": "2-6",
+      "derivativeToOriginalPhysicalPages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "018da9d9754d67049f152c2124ab85ffed4724f669ee30d9ecd0ae6a6e14b732",
+      "size": 163858,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90625-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417389",
+      "originalScanSha256": "bfce29ac597e8a8627696b0bd385c841269d7be91baa912a9705331ca89f739d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-10-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House legislative report",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Reports congressional action on appropriations, foreign assistance, education, transportation, and other legislation, as well as nominations and the coming week's anticipated business. Distinguishes passed measures from expected votes."
+    },
+    {
+      "id": "nara-470417389-direct-supplement-presidential-log-selected-congressional-mail",
+      "path": "assets/documents/1991-10-10-presidential-log-selected-congressional-mail-nara.pdf",
+      "pages": 2,
+      "physicalPages": "7-8",
+      "derivativeToOriginalPhysicalPages": [
+        7,
+        8
+      ],
+      "sha256": "cf5ddd47f668309c7e4b88d27e9836563e1dc974292b550f576aa9924d672a91",
+      "size": 58062,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90625-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417389",
+      "originalScanSha256": "bfce29ac597e8a8627696b0bd385c841269d7be91baa912a9705331ca89f739d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-10-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official congressional correspondence log (week ending October 10)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Summarizes congressional correspondence concerning recognition of the former Soviet republics, Medicare information, international cooperation, Cyprus, dairy policy, and securities litigation. Records requests, not presidential decisions."
+    },
+    {
+      "id": "nara-470417566-direct-leaf-bush-to-dole-hr4095-unemployment-benefits",
+      "path": "assets/documents/1992-01-30-bush-to-dole-hr4095-unemployment-benefits-nara.pdf",
+      "pages": 1,
+      "physicalPages": "6",
+      "derivativeToOriginalPhysicalPages": [
+        6
+      ],
+      "sha256": "4294f44b0db11d26569db1b12e23588d7441177add802c56b6cf11eb44bb6991",
+      "size": 23106,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417566",
+      "originalScanSha256": "992c3bfd721ab6c4114bb2467101311e806050a07141a76691e299ee334da660",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential legislative correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush urges prompt Senate consideration of H.R. 4095 and explains the OMB budget assessment of the compromise. Separately addressed signed letter with policy text shared by the Packwood and Bentsen letters; not a distinct policy proposal."
+    },
+    {
+      "id": "nara-470417566-direct-leaf-bush-to-packwood-hr4095-unemployment-benefits",
+      "path": "assets/documents/1992-01-30-bush-to-packwood-hr4095-unemployment-benefits-nara.pdf",
+      "pages": 1,
+      "physicalPages": "7",
+      "derivativeToOriginalPhysicalPages": [
+        7
+      ],
+      "sha256": "7057041651312852e21d44f3a2d207d48ac5826bdd36b04fea41e24027f9a1d4",
+      "size": 23439,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417566",
+      "originalScanSha256": "992c3bfd721ab6c4114bb2467101311e806050a07141a76691e299ee334da660",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential legislative correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush urges prompt Senate consideration of H.R. 4095 and explains the OMB budget assessment. Separately addressed signed letter with text shared by the Dole and Bentsen letters; not a distinct policy proposal."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-carper-bush-rodney-king-verdict",
+      "path": "assets/documents/1992-05-01-carper-bush-rodney-king-verdict-nara.pdf",
+      "pages": 1,
+      "physicalPages": "50",
+      "derivativeToOriginalPhysicalPages": [
+        50
+      ],
+      "sha256": "cb9630a86a0603d766639ff26521197bd58dac99f45a8b1374e700b3d14c8be5",
+      "size": 30850,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official congressional correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Carper asks the Department of Justice to pursue its inquiry into whether King's civil rights were violated under federal law, and emphasizes justice and calm. The separately indexed May 11 Calio reply is a distinct record."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-unced-briefing-agenda-tab-b",
+      "path": "assets/documents/1992-06-01-unced-briefing-agenda-tab-b-nara.pdf",
+      "pages": 1,
+      "physicalPages": "55",
+      "derivativeToOriginalPhysicalPages": [
+        55
+      ],
+      "sha256": "cddd7ac6850d1dc24b9fdd3e0e6fae68e6d3cacc3ef0c32ffc45b76f64eae13d",
+      "size": 9251,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official diplomatic policy meeting agenda",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Tab B lays out the Camp David briefing's environmental and financial policy agenda and assigns discussion sections to senior officials. Agenda only; not a meeting record."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-unced-briefing-participant-list-tab-c",
+      "path": "assets/documents/1992-06-01-unced-briefing-participant-list-tab-c-nara.pdf",
+      "pages": 1,
+      "physicalPages": "56",
+      "derivativeToOriginalPhysicalPages": [
+        56
+      ],
+      "sha256": "7bde92d2b543527d85ca6549760d7c8f9a904b926faf8819557dc9b707c33e5e",
+      "size": 12438,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official diplomatic policy meeting participant list (scheduled June 1 meeting)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Tab C lists intended participating senior federal officials by office and the designated notetaker. This is a planning document, not proof of attendance."
+    },
+    {
+      "id": "nara-470417674-direct-supplement-naag-roosevelt-room-remarks",
+      "path": "assets/documents/1992-03-30-naag-roosevelt-room-remarks-nara.pdf",
+      "pages": 6,
+      "physicalPages": "53-58",
+      "derivativeToOriginalPhysicalPages": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "sha256": "83d1ca76c1aae8ef2a02e2cb5dc943229ef397e90ad595e87829b7a01acd9a26",
+      "size": 91978,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90665-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417674",
+      "originalScanSha256": "a00f4c332dc2241298bfaadf1fa727b6400edd392926a42cb49c2279b8e6486d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official prepared domestic policy remarks",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Speech cards on justice policy, public integrity, civil legal reform, education, and health policy. They represent the prepared script, not a transcript of actual delivery."
+    },
+    {
+      "id": "nara-470417741-direct-supplement-regulation-reform-ceremony-final-remarks-cards",
+      "path": "assets/documents/1992-04-29-regulation-reform-ceremony-final-remarks-cards-nara.pdf",
+      "pages": 11,
+      "physicalPages": "19-29",
+      "derivativeToOriginalPhysicalPages": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "sha256": "a29b36242ca98a567b1c17c793ca10bda1a3a7b34f69e8386b05414571fdd126",
+      "size": 181291,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417741",
+      "originalScanSha256": "5ea2c986b8ac74a336f52956fb94ca5943969453b9db1b3ed62da347adbea9cd",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C32%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "official revised prepared economic policy remarks",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Revised prepared speech covers the 120-day regulatory moratorium extension and an asserted $15–20 billion annual consumer saving. Distinct from April 28 Draft Five, which includes bracketed $20 billion and four-month placeholders. Not a delivered transcript or verified economic outcome."
+    },
+    {
+      "id": "nara-470417810-direct-supplement-uruguay-round-agriculture-issues-chart",
+      "path": "assets/documents/1992-05-26-uruguay-round-agriculture-issues-chart-nara.pdf",
+      "pages": 1,
+      "physicalPages": "132",
+      "derivativeToOriginalPhysicalPages": [
+        132
+      ],
+      "sha256": "07193e51166de9fcff8ae8c6f7d19d37b49374b9df1d1b1cb7a3a79a45552792",
+      "size": 15370,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official international trade policy chart",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Compares proposals and outstanding options concerning domestic agricultural support, export subsidies, and market access. Questions denote unsettled issues, not agreed commitments."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "c0e621c9073de4bbd5fd26e2f31ab939763b62735989a7a84714cf8b03bc3ed2",
+    "assets/documents/1991-10-11-mcclure-weekly-legislative-report-october-7-11-nara.pdf": "018da9d9754d67049f152c2124ab85ffed4724f669ee30d9ecd0ae6a6e14b732",
+    "assets/documents/1991-10-10-presidential-log-selected-congressional-mail-nara.pdf": "cf5ddd47f668309c7e4b88d27e9836563e1dc974292b550f576aa9924d672a91",
+    "assets/documents/1992-01-30-bush-to-dole-hr4095-unemployment-benefits-nara.pdf": "4294f44b0db11d26569db1b12e23588d7441177add802c56b6cf11eb44bb6991",
+    "assets/documents/1992-01-30-bush-to-packwood-hr4095-unemployment-benefits-nara.pdf": "7057041651312852e21d44f3a2d207d48ac5826bdd36b04fea41e24027f9a1d4",
+    "assets/documents/1992-05-01-carper-bush-rodney-king-verdict-nara.pdf": "cb9630a86a0603d766639ff26521197bd58dac99f45a8b1374e700b3d14c8be5",
+    "assets/documents/1992-06-01-unced-briefing-agenda-tab-b-nara.pdf": "cddd7ac6850d1dc24b9fdd3e0e6fae68e6d3cacc3ef0c32ffc45b76f64eae13d",
+    "assets/documents/1992-06-01-unced-briefing-participant-list-tab-c-nara.pdf": "7bde92d2b543527d85ca6549760d7c8f9a904b926faf8819557dc9b707c33e5e",
+    "assets/documents/1992-03-30-naag-roosevelt-room-remarks-nara.pdf": "83d1ca76c1aae8ef2a02e2cb5dc943229ef397e90ad595e87829b7a01acd9a26",
+    "assets/documents/1992-04-29-regulation-reform-ceremony-final-remarks-cards-nara.pdf": "a29b36242ca98a567b1c17c793ca10bda1a3a7b34f69e8386b05414571fdd126",
+    "assets/documents/1992-05-26-uruguay-round-agriculture-issues-chart-nara.pdf": "07193e51166de9fcff8ae8c6f7d19d37b49374b9df1d1b1cb7a3a79a45552792",
+    "assets/documents/1992-05-26-legislative-environmental-economic-policy-checksums.tsv": "6e0b057bfa79571a65ae974b6f5fff90a2a4b092865c8feca68398a168e70a9c"
+  },
+  "change": "Ten distinct complete official historical archival records, 30 source folios; Dole and Packwood are separately addressed letters with shared policy text, not distinct policy proposals. Revised cards materially differ from Draft Five. Prior bytes and original folder routes preserved.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 495,
+    "priorUniqueExactLocators": 493,
+    "currentPathsWithParseableExactLocators": 505,
+    "currentUniqueExactLocators": 503,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
