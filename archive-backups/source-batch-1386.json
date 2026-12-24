@@ -1,0 +1,96 @@
+{
+  "commit": "b57775004075c1e4501c4245fd74dc8ad80fc7f9",
+  "tree": "45c4cabfeb6ac1f663d92dd8542c265a370311c9",
+  "count": 1386,
+  "totalPdfBytes": 91622765,
+  "sha256": "3bd706b060951c4630a8a03c58e585765fdfbf01943bc5486a725b70ee84d58a",
+  "preservedPriorPdfCount": 1384,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 4,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/b57775004075c1e4501c4245fd74dc8ad80fc7f9",
+  "archiveZipBytes": 87742945,
+  "archiveZipObservedSha256": "3d612edcae9e5d19f97620b4513f5d2b1ca0afb32a44e739a169240de2b84a45",
+  "previousLiveCount": 1384,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 2,
+  "extractedPhysicalFolios": 3,
+  "records": [
+    {
+      "id": "nara-470417741-direct-supplement-taft-institute-photo-opportunity-briefing",
+      "path": "assets/documents/1992-04-28-taft-institute-photo-opportunity-briefing-nara.pdf",
+      "pages": 2,
+      "physicalPages": "74-75",
+      "derivativeToOriginalPhysicalPages": [
+        74,
+        75
+      ],
+      "sha256": "fba4cdaeef97f62e253aee0198bf6b40a1abc44f831dfab3eae82981eca6344e",
+      "size": 24842,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417741",
+      "originalScanSha256": "5ea2c986b8ac74a336f52956fb94ca5943969453b9db1b3ed62da347adbea9cd",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C32%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Event Briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Kathy Super’s April 28 briefing describes a planned April 29 meeting with the board of the nonpartisan institute that promotes civic education among teachers. The attached institutional board roster names participants; the briefing is a plan, not evidence of actual attendance."
+    },
+    {
+      "id": "nara-470418239-direct-leaf-bush-kime-transportation-service-medal-note",
+      "path": "assets/documents/1992-12-11-bush-kime-transportation-service-medal-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "107",
+      "derivativeToOriginalPhysicalPages": [
+        107
+      ],
+      "sha256": "a2a16b854aecfb681a78ecc243ddebccd0833a7b2bbbfb64e3716f179c059a41",
+      "size": 15603,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90741-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418239",
+      "originalScanSha256": "36600964b35e71a2ff13d3819e2780863e4329a6dbb5216ad034ef2259bc37cf",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C42%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Presidential Congratulatory Note",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush congratulates the Coast Guard commandant on his Transportation Distinguished Service Medal and recognizes his public service. The signed note is dated December 11, although filed in the previous day’s folder."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "0a8d3326f5a36109127035ebfb1154de93d46959b269531cefc5e1159b60d741",
+    "assets/documents/1992-04-28-taft-institute-photo-opportunity-briefing-nara.pdf": "fba4cdaeef97f62e253aee0198bf6b40a1abc44f831dfab3eae82981eca6344e",
+    "assets/documents/1992-12-11-bush-kime-transportation-service-medal-note-nara.pdf": "a2a16b854aecfb681a78ecc243ddebccd0833a7b2bbbfb64e3716f179c059a41",
+    "assets/documents/1992-12-11-civic-education-and-service-recognition-checksums.tsv": "442829301a1ef73d5c65996505e347411c909175b86bfa5377faac90aad4edac"
+  },
+  "change": "Two distinct complete public official NARA civic-education and public-service recognition records, 3 source folios; prior bytes and original folder routes preserved.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 522,
+    "priorUniqueExactLocators": 520,
+    "currentPathsWithParseableExactLocators": 524,
+    "currentUniqueExactLocators": 522,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Two new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  },
+  "pagesWorkflowRun": 51674829845,
+  "pagesWorkflowConclusion": "success"
+}
