@@ -1,0 +1,272 @@
+{
+  "commit": "871d49b508f9ee42364d0074251e427a57f82628",
+  "tree": "8f52ecc02ca96ee52458d81034e618903f5a0d3b",
+  "count": 1337,
+  "totalPdfBytes": 88372731,
+  "sha256": "231e03f297f9590e6b8296dafe72de9e40ba9a7dcc0c9ea57ec462e8d4c55470",
+  "preservedPriorPdfCount": 1327,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/871d49b508f9ee42364d0074251e427a57f82628",
+  "archiveZipBytes": 84875657,
+  "archiveZipObservedSha256": "be5d5bf8ca79b9a8f4db5f722cdf56494fec8be47e192063dff949ad5cfcca16",
+  "previousLiveCount": 1327,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 20,
+  "records": [
+    {
+      "id": "nara-470417810-direct-leaf-calio-carper-rodney-king-inquiry-reply",
+      "path": "assets/documents/1992-05-11-calio-carper-rodney-king-inquiry-reply-nara.pdf",
+      "pages": 1,
+      "physicalPages": "49",
+      "derivativeToOriginalPhysicalPages": [
+        49
+      ],
+      "sha256": "ff32a7f1b7b055483d556b895851cad5931eaa79faf56e931c76e0e50393bf53",
+      "size": 14794,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House legislative-affairs correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Calio acknowledges Carper's letter supporting an inquiry into the verdict and reports sharing it with presidential advisers. The document establishes receipt and referral of Carper's concern, not a disposition of the requested inquiry."
+    },
+    {
+      "id": "nara-470417794-direct-leaf-bush-california-state-firefighters-association-reply",
+      "path": "assets/documents/1992-05-22-bush-california-state-firefighters-association-reply-nara.pdf",
+      "pages": 1,
+      "physicalPages": "69",
+      "derivativeToOriginalPhysicalPages": [
+        69
+      ],
+      "sha256": "07ee04d19cf3c74d1aa57ad9f2d19855a1d226f2166c5451da88cd01c711dc0a",
+      "size": 14249,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90682-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417794",
+      "originalScanSha256": "884f34a9357846d0fdfb15345ea72a97f5752a3032a96eb652a459f18a75a583",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-05-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential civic-administration correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush thanks the Association's officials for their May 13 letter and praises the work of California firefighters during the Los Angeles crisis, describing his recent meeting with firefighters. This official acknowledgment does not establish any specific relief or response measure."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-grady-goddard-environment-address-draft",
+      "path": "assets/documents/1992-05-30-grady-goddard-environment-address-draft-nara.pdf",
+      "pages": 9,
+      "physicalPages": "95-103",
+      "derivativeToOriginalPhysicalPages": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "sha256": "0453b5cb2cc38f57e2a5d2f836a8b4d2fafd53263bf2762c50796cdd2c8c59df",
+      "size": 223877,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential environmental policy speech draft",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The nine-page May 30 working speech outlines the administration's international environmental agenda ahead of the Rio conference, including market-based conservation measures, climate planning, forests, civilian environmental science and technology cooperation. It is a proposal for remarks, not proof of delivery or implementation."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-brady-goddard-environment-remarks-staffing-memo",
+      "path": "assets/documents/1992-06-01-brady-goddard-environment-remarks-staffing-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "93",
+      "derivativeToOriginalPhysicalPages": [
+        93
+      ],
+      "sha256": "029bbaee6696b69f862fc60b0678eb5f496b197853ffcf685721ead113648d5d",
+      "size": 203514,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staffing memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The Staff Secretary records forwarding the proposed remarks for the June 1 Goddard address to President Bush, with designated office-level informational distribution. The form records the routing action, not proof of recipients' consideration or delivery."
+    },
+    {
+      "id": "nara-470417998-direct-supplement-illinois-state-fair-revised-ethanol-remarks",
+      "path": "assets/documents/1992-08-21-illinois-state-fair-revised-ethanol-remarks-nara.pdf",
+      "pages": 2,
+      "physicalPages": "12-13",
+      "derivativeToOriginalPhysicalPages": [
+        12,
+        13
+      ],
+      "sha256": "6db008bd8c9ebb2b23a90214cf325efdace1f72a0a689672ec504c7c82a75c75",
+      "size": 50439,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90709-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417998",
+      "originalScanSha256": "903906d5bc197a53504ed0fb70f3efffc15940e1b0881a729307783df6294d47",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential energy-policy speech draft",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The two-page revised text sets out proposed ethanol-related policy, including clean-fuels programs, tax-credit legislation, monitoring demand and a scientific review. These are draft policy statements and projections rather than proof of actual implementation."
+    },
+    {
+      "id": "nara-470417998-direct-supplement-springfield-farmers-ethanol-talking-points",
+      "path": "assets/documents/1992-08-23-springfield-farmers-ethanol-talking-points-nara.pdf",
+      "pages": 1,
+      "physicalPages": "6",
+      "derivativeToOriginalPhysicalPages": [
+        6
+      ],
+      "sha256": "8dd3265d3deca0e1b04bc04d3c37d98f4b53389aabc42ff8577e184ba5f8c9d7",
+      "size": 8226,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90709-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417998",
+      "originalScanSha256": "903906d5bc197a53504ed0fb70f3efffc15940e1b0881a729307783df6294d47",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential energy policy talking points (undated; filed August 23, 1992)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Four proposed points summarize the administration's ethanol-related tax, research and vehicle policies. A handwritten note marks them not used, so this document should not be treated as a record of what the President said."
+    },
+    {
+      "id": "nara-470418129-direct-leaf-bush-baker-hr429-water-bill-action-note",
+      "path": "assets/documents/1992-10-14-bush-baker-hr429-water-bill-action-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "21",
+      "derivativeToOriginalPhysicalPages": [
+        21
+      ],
+      "sha256": "b96adb9eaeacc11421c86cbdb4d0268d582fd5dfc2f2a5c4c9ba5f5947f1a5c2",
+      "size": 304163,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90727-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418129",
+      "originalScanSha256": "939afc32bac4f231d6323f489caa37e42da1d9d8ed1b3a23cea6a0e30728e6da",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential legislative policy action note",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush advises Baker that the water-bill issue requires a decision but that he intends to wait until after the debates. The note records deliberation timing, not the later legislative decision or its outcome."
+    },
+    {
+      "id": "nara-470418159-direct-leaf-grady-gilman-baker-central-valley-project-transmittal",
+      "path": "assets/documents/1992-10-28-grady-gilman-baker-central-valley-project-transmittal-nara.pdf",
+      "pages": 1,
+      "physicalPages": "4",
+      "derivativeToOriginalPhysicalPages": [
+        4
+      ],
+      "sha256": "0898af1d4880178c6529b381bed04b1543934bc76dac2ea7e00f0507dcba67e9",
+      "size": 8528,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90732-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418159",
+      "originalScanSha256": "1e9a4f46086f904a84615f3b2a89a3b4a30b3d3c35639c888ecc29804b0334e8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official Office of Management and Budget policy transmittal",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The OMB staff memorandum forwards a side-by-side comparison and explanatory note on the California Central Valley Project as requested. It establishes submission of analysis, not adoption of its recommendations."
+    },
+    {
+      "id": "nara-470418159-direct-leaf-central-valley-project-hr429-policy-comparison",
+      "path": "assets/documents/1992-10-28-central-valley-project-hr429-policy-comparison-nara.pdf",
+      "pages": 2,
+      "physicalPages": "5-6",
+      "derivativeToOriginalPhysicalPages": [
+        5,
+        6
+      ],
+      "sha256": "1569d7119cdef128d4527712c9fea1d15cb03c4a7662f8e222b83338b2b4f34a",
+      "size": 80031,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90732-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418159",
+      "originalScanSha256": "1e9a4f46086f904a84615f3b2a89a3b4a30b3d3c35639c888ecc29804b0334e8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official OMB legislative policy attachment (undated; transmitted October 28, 1992)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The two-page comparison contrasts Miller-Bradley proposals and provisions described as the final legislative version, covering conservation water, citizen suits, contracts, transfers, pricing and a possible transfer to the state. It is contemporary staff analysis, not independent confirmation of the final enacted text."
+    },
+    {
+      "id": "nara-470418271-direct-leaf-ordway-scowcroft-simon-estes-somalia-humanitarian-concerts",
+      "path": "assets/documents/1992-12-28-ordway-scowcroft-simon-estes-somalia-humanitarian-concerts-nara.pdf",
+      "pages": 1,
+      "physicalPages": "47",
+      "derivativeToOriginalPhysicalPages": [
+        47
+      ],
+      "sha256": "21a7afcb65b7f0434c3505b47168ad2bd8e8618de54ce2155677f678be8a8f09",
+      "size": 120558,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90745-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418271",
+      "originalScanSha256": "f58e232612d9e79b60afef9b389094ccb29aa62ff8a77f1660bdd8ef62230c9f",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official diplomatic humanitarian correspondence memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Ordway reports a conversation regarding the singer's proposed international humanitarian benefit concerts for Somalia and possible future engagement with President Bush. These are plans under discussion, not confirmed concerts or commitments."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "9789c0d494d13ac22f6cae88c26763eeae6b6e568b526a999d5c4a6ab0779aab",
+    "assets/documents/1992-05-11-calio-carper-rodney-king-inquiry-reply-nara.pdf": "ff32a7f1b7b055483d556b895851cad5931eaa79faf56e931c76e0e50393bf53",
+    "assets/documents/1992-05-22-bush-california-state-firefighters-association-reply-nara.pdf": "07ee04d19cf3c74d1aa57ad9f2d19855a1d226f2166c5451da88cd01c711dc0a",
+    "assets/documents/1992-05-30-grady-goddard-environment-address-draft-nara.pdf": "0453b5cb2cc38f57e2a5d2f836a8b4d2fafd53263bf2762c50796cdd2c8c59df",
+    "assets/documents/1992-06-01-brady-goddard-environment-remarks-staffing-memo-nara.pdf": "029bbaee6696b69f862fc60b0678eb5f496b197853ffcf685721ead113648d5d",
+    "assets/documents/1992-08-21-illinois-state-fair-revised-ethanol-remarks-nara.pdf": "6db008bd8c9ebb2b23a90214cf325efdace1f72a0a689672ec504c7c82a75c75",
+    "assets/documents/1992-08-23-springfield-farmers-ethanol-talking-points-nara.pdf": "8dd3265d3deca0e1b04bc04d3c37d98f4b53389aabc42ff8577e184ba5f8c9d7",
+    "assets/documents/1992-10-14-bush-baker-hr429-water-bill-action-note-nara.pdf": "b96adb9eaeacc11421c86cbdb4d0268d582fd5dfc2f2a5c4c9ba5f5947f1a5c2",
+    "assets/documents/1992-10-28-grady-gilman-baker-central-valley-project-transmittal-nara.pdf": "0898af1d4880178c6529b381bed04b1543934bc76dac2ea7e00f0507dcba67e9",
+    "assets/documents/1992-10-28-central-valley-project-hr429-policy-comparison-nara.pdf": "1569d7119cdef128d4527712c9fea1d15cb03c4a7662f8e222b83338b2b4f34a",
+    "assets/documents/1992-12-28-ordway-scowcroft-simon-estes-somalia-humanitarian-concerts-nara.pdf": "21a7afcb65b7f0434c3505b47168ad2bd8e8618de54ce2155677f678be8a8f09",
+    "assets/documents/1992-05-12-environmental-civic-and-water-policy-records-checksums.tsv": "1f57622bd0283952dde7d09b6bbd71ad7f0d76bac972d445e0d4129fe32f9168"
+  },
+  "change": "Ten distinct complete official NARA records, 20 source folios: Calio response to Carper, Bush California firefighter acknowledgment, Goddard environmental address draft and staffing memo, two proposed Illinois ethanol policy records, presidential water-bill note, OMB Central Valley Project cover and separate comparison, and Ordway humanitarian concert memo. All prior PDF bytes and original source routes preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 465,
+    "priorUniqueExactLocators": 463,
+    "currentPathsWithParseableExactLocators": 475,
+    "currentUniqueExactLocators": 473,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
