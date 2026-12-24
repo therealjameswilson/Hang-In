@@ -1,0 +1,239 @@
+{
+  "commit": "04058aa552ac09b91fc1bb545ec63019ad7edb36",
+  "tree": "3403febd6192a8abee8927943167f881ab0819db",
+  "count": 1209,
+  "totalPdfBytes": 78231492,
+  "sha256": "100d8cd263c5a0d560aef3ac1b937f32a419f1c6ef59d68e1f1809c94fc2b3a8",
+  "preservedPriorPdfCount": 1199,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/04058aa552ac09b91fc1bb545ec63019ad7edb36",
+  "archiveZipBytes": 75761655,
+  "archiveZipObservedSha256": "e4bd524e54ef1417c7d2e51f4432da618d4480d4a137c50cda1ddc84d4c7ad63",
+  "previousCanonicalReconciliation": {
+    "count": 1199,
+    "verified": {
+      "assets/app.js": "9c9a4e0f795cd14024b5a587503840aee1556c864e7ebfd3e17b14d4f564946b",
+      "assets/documents/1992-01-28-treasury-investment-tax-allowance-nara.pdf": "0e8a330c715c36816a7405be9e883878bc93d680162997ce19a1bbb281bcfd5d",
+      "assets/documents/1992-01-28-treasury-amt-depreciation-nara.pdf": "3362b887b1f5cf0ab94523edb392a08fcb4a516bb3ae0a689b64c8c4fbc2ea9d",
+      "assets/documents/1992-01-28-treasury-targeted-jobs-tax-credit-nara.pdf": "1ede7ad0c8f557bd1a762adef4fa8f46f078989a9a8c5e4d7de351fa7ea213dd",
+      "assets/documents/1992-01-28-treasury-enterprise-zones-nara.pdf": "2c19105aae97a253c739ebe865d1a9a46b7a7bc37b1d29ef5cda817c4eb48631",
+      "assets/documents/1992-01-28-treasury-tax-free-mass-transit-benefits-nara.pdf": "4958923b982d16c095b2af60860098af1344cbc2722e86ec48b43ca3ceeb0fee",
+      "assets/documents/1992-01-28-treasury-permanent-research-experimentation-credit-nara.pdf": "ea8e7628ab871b4f039e292b083eda2067e672272b2d7fba8ed2b822d3242aa1",
+      "assets/documents/1992-01-28-treasury-first-time-homebuyers-nara.pdf": "75ccd604134ab3ac72ef06d9c75f539f1bde63821f51cf7ebc296126f5bf6c08",
+      "assets/documents/1992-01-28-treasury-low-income-housing-credit-nara.pdf": "25b6a8f6a15910c377dbbacd6e30bf28748985c40e7c9a5e8c730c0c7b065994",
+      "assets/documents/1992-01-28-treasury-student-loan-interest-nara.pdf": "7d7712f216308c68408328231da903a5e45f3ad04e7348c61586ca337ebb0b7f",
+      "assets/documents/1992-01-28-treasury-unemployment-benefits-nara.pdf": "8b2bb914cc1dd8ef4499899377521c701e5810af49acfa8e576916fc3f48f065",
+      "assets/documents/1992-01-28-treasury-growth-plan-fact-sheets-checksums.tsv": "f671566ea2a9185dafc62fe6ad0c8fc0b92926952668c907f40262e1695bfe19"
+    }
+  },
+  "previousLiveCount": 1199,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 11,
+  "records": [
+    {
+      "id": "nara-470417565-direct-leaf-treasury-boats-airplanes-excise-tax",
+      "path": "assets/documents/1992-01-28-treasury-boats-airplanes-excise-tax-nara.pdf",
+      "pages": 1,
+      "physicalPages": "95",
+      "derivativeToOriginalPhysicalPages": [
+        95
+      ],
+      "sha256": "d4ed59a02082c38c5c605e37d78ffc60b81efd525a916cf5f41d27e051cd05c4",
+      "size": 14080,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury described a proposal to repeal the excise tax on boats and aircraft, offset by extending the diesel-fuel tax on pleasure boats."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-passive-loss-rules-real-estate",
+      "path": "assets/documents/1992-01-28-treasury-passive-loss-rules-real-estate-nara.pdf",
+      "pages": 2,
+      "physicalPages": "98-99",
+      "derivativeToOriginalPhysicalPages": [
+        98,
+        99
+      ],
+      "sha256": "c716c84492e6a055c96b9cb311a6172a1a99fb42a4a7c22ab4850b8dcb64c929",
+      "size": 45238,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "A Treasury fact sheet describes proposed amendments to permit active real-estate developers to net gains and losses for tax purposes, distinguishing the rationale from enacted law and actual asset sales."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-pension-fund-investment-real-estate",
+      "path": "assets/documents/1992-01-28-treasury-pension-fund-investment-real-estate-nara.pdf",
+      "pages": 1,
+      "physicalPages": "100",
+      "derivativeToOriginalPhysicalPages": [
+        100
+      ],
+      "sha256": "f69087eecec9bacb65e65877810d9732fa2a7200369ca27ff5f4d0d4a5f1e756",
+      "size": 32363,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury outlined four proposed adjustments to the tax rules applying to pension fund real-estate investment, aimed at removing impediments and improving liquidity."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-personal-residence-losses",
+      "path": "assets/documents/1992-01-28-treasury-personal-residence-losses-nara.pdf",
+      "pages": 1,
+      "physicalPages": "102",
+      "derivativeToOriginalPhysicalPages": [
+        102
+      ],
+      "sha256": "a91a285bf79cef52b0e6d28e04151b31b2fe5f17c9a78e6e0051dfa1f22a10de",
+      "size": 12240,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury described a proposed partial deduction or rollover of capital losses incurred by homeowners on the sale of a personal residence."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-mortgage-revenue-bonds",
+      "path": "assets/documents/1992-01-28-treasury-mortgage-revenue-bonds-nara.pdf",
+      "pages": 1,
+      "physicalPages": "103",
+      "derivativeToOriginalPhysicalPages": [
+        103
+      ],
+      "sha256": "d59e17074c696a5de2ede9a339f838446f69aaf0d8d4e27228031e2023769a5e",
+      "size": 10223,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury described an 18-month proposed extension through December 31, 1993, of authorization for tax-exempt state and local bonds used to finance affordable mortgages."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-family-tax-allowance",
+      "path": "assets/documents/1992-01-28-treasury-family-tax-allowance-nara.pdf",
+      "pages": 1,
+      "physicalPages": "105",
+      "derivativeToOriginalPhysicalPages": [
+        105
+      ],
+      "sha256": "8ecdb37ef9e3af5cf027fc4b466a43f956a4c95adeba8d828d372b774e459911",
+      "size": 26895,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The president proposed increasing the personal exemption for dependent children by $500, indexed for inflation, with an October 1992 proposed effective date."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-flexible-individual-retirement-accounts",
+      "path": "assets/documents/1992-01-28-treasury-flexible-individual-retirement-accounts-nara.pdf",
+      "pages": 1,
+      "physicalPages": "106",
+      "derivativeToOriginalPhysicalPages": [
+        106
+      ],
+      "sha256": "faf9973a4fa10243668a44b18679b76d754d36d4a34d86fbd78d49df3c7a63fe",
+      "size": 32924,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury explained the proposed flexible IRA savings plan, in which contributions were not deductible and eligible withdrawals after seven years would be untaxed."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-special-needs-adoption-deduction",
+      "path": "assets/documents/1992-01-28-treasury-special-needs-adoption-deduction-nara.pdf",
+      "pages": 1,
+      "physicalPages": "109",
+      "derivativeToOriginalPhysicalPages": [
+        109
+      ],
+      "sha256": "8cae4f903a6c65b9ed1136e34f05b994712b8a820cd8f29df893ba5b26d5194e",
+      "size": 13285,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The president proposed a deduction of up to $3,000 per child for expenses incurred in adopting special-needs children."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-small-issue-bonds-first-time-farmers",
+      "path": "assets/documents/1992-01-28-treasury-small-issue-bonds-first-time-farmers-nara.pdf",
+      "pages": 1,
+      "physicalPages": "110",
+      "derivativeToOriginalPhysicalPages": [
+        110
+      ],
+      "sha256": "67ac6501acc0c872e1a497e02cb7934d0b00ac98bf0f30a42559cd7f831f9989",
+      "size": 20970,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury described a proposal to extend through December 31, 1993, state and local authorization for qualified small-issue bonds financing first-time farmers."
+    },
+    {
+      "id": "nara-470417565-direct-attachment-growth-agenda-chart",
+      "path": "assets/documents/1992-01-28-growth-agenda-chart-nara.pdf",
+      "pages": 1,
+      "physicalPages": "21",
+      "derivativeToOriginalPhysicalPages": [
+        21
+      ],
+      "sha256": "125b5c30b819dbfcedf98dddc06f181acf762c67f1e0f933df699ca0f1f88dbb",
+      "size": 30551,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official economic-policy chart",
+      "registryAction": "upgrade existing index entry",
+      "summary": "White House chart organizes the president's growth agenda into immediate, intermediate and long-term initiatives and unfinished legislative reforms, including trade, education and housing."
+    }
+  ],
+  "canonicalPagesVerification": "Pending exact anonymous canonical index/file readbacks; five bounded connection timeouts. Pages workflow 51497148716 completed successfully. Immutable archive and all exact changed paths independently verified.",
+  "change": "Nine complete individually titled Treasury News constituent historical policy fact sheets within the January 28, 1992 growth-plan release (TOC physical p81), plus the separate complete White House growth agenda chart at physical p21, contextual January 28 date. NARA NAID470417565. All 11 physical source leaves reproduce exact scan boundaries. Treasury printed pages 15,18–20,22–23,25–26,29–30. Complete named sections not the full collection; third-party quotation appendix and capital gains section not mirrored. Proposal/forecast status retained. All prior bytes and routes preserved."
+}
