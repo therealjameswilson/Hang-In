@@ -1,0 +1,273 @@
+{
+  "commit": "f06a714246c4301830b65de2af9eb1aa8020aacc",
+  "tree": "0d20707cf052a1f50119bc1be85d60350be6feee",
+  "count": 1267,
+  "totalPdfBytes": 81879903,
+  "sha256": "64acd799834a5b7e34f7e4a7ee74aa4eb1f4ba3acb887daad076762fe9f88c7c",
+  "preservedPriorPdfCount": 1257,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/f06a714246c4301830b65de2af9eb1aa8020aacc",
+  "archiveZipBytes": 79266240,
+  "archiveZipObservedSha256": "c1a6689caa4407dc3394173baa7d74166f5413222c5cbccc16641032af8180cc",
+  "previousLiveCount": 1257,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 21,
+  "records": [
+    {
+      "id": "nara-470417877-direct-leaf-walker-bush-madagascar-ambassador-resignation",
+      "path": "assets/documents/1992-04-17-walker-bush-madagascar-ambassador-resignation-nara.pdf",
+      "pages": 1,
+      "physicalPages": "11",
+      "derivativeToOriginalPhysicalPages": [
+        11
+      ],
+      "sha256": "02200321c0c63124ecf3d1b348400bd1e8468e8282078fe5050283ad41879cbd",
+      "size": 17747,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90693-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417877",
+      "originalScanSha256": "a36b6daea0c3ed6431a65a0c8b9202a6574c9a4339a70bfd4c43064086bfae7e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://history.state.gov/departmenthistory/people/walker-howard-kent",
+      "scope": "Complete released historical official diplomatic letter",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Walker formally tendered his resignation, effective at the President’s pleasure, and referred to his prospective next Foreign Service assignment at the National Defense University."
+    },
+    {
+      "id": "nara-470417794-direct-leaf-lujan-bush-new-mexico-wilderness-recommendation",
+      "path": "assets/documents/1992-05-22-lujan-bush-new-mexico-wilderness-recommendation-nara.pdf",
+      "pages": 2,
+      "physicalPages": "28-29",
+      "derivativeToOriginalPhysicalPages": [
+        28,
+        29
+      ],
+      "sha256": "ae51a965ea18328dcab1a6a4613b5eadd2a2935a1d383a08c271c63cdb8ffcc6",
+      "size": 403329,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90682-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417794",
+      "originalScanSha256": "884f34a9357846d0fdfb15345ea72a97f5752a3032a96eb652a459f18a75a583",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-05-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg817.htm",
+      "scope": "Complete released historical government policy recommendation letter (letter only)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Lujan recommended designating 487,186 acres within 23 wilderness study areas, with consolidation and complementary multi-use management for other areas."
+    },
+    {
+      "id": "nara-470417794-direct-leaf-bush-quayle-new-mexico-wilderness-signed-facsimile",
+      "path": "assets/documents/1992-05-22-bush-quayle-new-mexico-wilderness-signed-facsimile-nara.pdf",
+      "pages": 2,
+      "physicalPages": "30-31",
+      "derivativeToOriginalPhysicalPages": [
+        30,
+        31
+      ],
+      "sha256": "4a746da9055b9a6b802c24733ccf9c0d5d1b6e87f565f1983cd3df006ddbc117",
+      "size": 68702,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90682-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417794",
+      "originalScanSha256": "884f34a9357846d0fdfb15345ea72a97f5752a3032a96eb652a459f18a75a583",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-05-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg817.htm",
+      "scope": "Complete official historical congressional transmittal letter (Quayle original scan)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush recommended designation of 22 wilderness areas and submitted proposed legislation to Congress."
+    },
+    {
+      "id": "nara-470417877-direct-leaf-horner-bush-walker-resignation-cover",
+      "path": "assets/documents/1992-06-22-horner-bush-walker-resignation-cover-nara.pdf",
+      "pages": 1,
+      "physicalPages": "9",
+      "derivativeToOriginalPhysicalPages": [
+        9
+      ],
+      "sha256": "97c63cc40740f3dc5c254575e098191b0c700de7ae4437d427117d9e63e40cd1",
+      "size": 9319,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90693-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417877",
+      "originalScanSha256": "a36b6daea0c3ed6431a65a0c8b9202a6574c9a4339a70bfd4c43064086bfae7e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://history.state.gov/departmenthistory/people/walker-howard-kent",
+      "scope": "Complete released historical government administrative memorandum (cover only)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Horner forwarded a proposed acceptance of Walker’s resignation as Ambassador to Madagascar; a notation reports NSC concurrence."
+    },
+    {
+      "id": "nara-470417877-direct-leaf-holiday-bush-hills-japan-trade-transmittal",
+      "path": "assets/documents/1992-06-26-holiday-bush-hills-japan-trade-transmittal-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "343636f7e4755206a10e18d8e3de93ba3a81d41d91fe59f513797499e7fbd7b6",
+      "size": 18089,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90693-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417877",
+      "originalScanSha256": "a36b6daea0c3ed6431a65a0c8b9202a6574c9a4339a70bfd4c43064086bfae7e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg1054-2.htm",
+      "scope": "Complete released historical government diplomatic cover memo",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Holiday forwarded trade briefing and suggested talking points for the July 1 Miyazawa visit."
+    },
+    {
+      "id": "nara-470417877-direct-leaf-hills-bush-miyazawa-trade-briefing-and-points",
+      "path": "assets/documents/1992-06-26-hills-bush-miyazawa-trade-briefing-and-points-nara.pdf",
+      "pages": 2,
+      "physicalPages": "3-4",
+      "derivativeToOriginalPhysicalPages": [
+        3,
+        4
+      ],
+      "sha256": "cdfa09339b910f731bfa0e949255d05adde7fdecee815b747dbee5af0ac585c9",
+      "size": 69380,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90693-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417877",
+      "originalScanSha256": "a36b6daea0c3ed6431a65a0c8b9202a6574c9a4339a70bfd4c43064086bfae7e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-doc-pg1054-2.htm",
+      "scope": "Complete declassified historical diplomatic trade-policy memorandum with attachment",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Hills reviewed implementation of the U.S.–Japan Action Plan, including rice, financial services, semiconductor and automotive market access, and the Uruguay Round."
+    },
+    {
+      "id": "nara-470417998-direct-supplement-watkins-reilly-ethanol-use-reformulated-gasoline",
+      "path": "assets/documents/1992-08-21-watkins-reilly-ethanol-use-reformulated-gasoline-nara.pdf",
+      "pages": 2,
+      "physicalPages": "10-11",
+      "derivativeToOriginalPhysicalPages": [
+        10,
+        11
+      ],
+      "sha256": "87ec4ca9c6ddd1296435d274f42a3ff2285d5ecd81ecf965a0803cdf838908af",
+      "size": 48271,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90709-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417998",
+      "originalScanSha256": "903906d5bc197a53504ed0fb70f3efffc15940e1b0881a729307783df6294d47",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/GOVPUB-Y4_C73_8-a2f51f92bfa740f1a516de379989afce/html/GOVPUB-Y4_C73_8-a2f51f92bfa740f1a516de379989afce.htm",
+      "scope": "Complete released historical government energy and environmental policy memorandum (memo only)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The Energy Secretary and EPA Administrator recommended an alternative approach to ethanol policy under the Clean Air Act, including independent scientific review, tax credits and monitoring demand."
+    },
+    {
+      "id": "nara-470418151-direct-supplement-omb-enrolled-bill-hr-776-energy-policy-act-recommendation",
+      "path": "assets/documents/1992-10-21-omb-enrolled-bill-hr-776-energy-policy-act-recommendation-nara.pdf",
+      "pages": 5,
+      "physicalPages": "26-30",
+      "derivativeToOriginalPhysicalPages": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "sha256": "08de012c1e21a59872c0531b366db1c9f5665bda627b1ee86608a660c706b06c",
+      "size": 427880,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418151",
+      "originalScanSha256": "3f68dc2700f834042f113b6164376b64c12d2cc3356be6c4c9d5dbbacdfed8ba",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-24",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1962.htm",
+      "scope": "Complete released historical government legislative recommendation memorandum (memo only)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Director Richard Darman recommended approval of the enrolled energy bill, summarized agencies’ positions, legislative provisions and estimated PAYGO effects."
+    },
+    {
+      "id": "nara-470418150-direct-leaf-brady-bush-competitiveness-october-22",
+      "path": "assets/documents/1992-10-22-brady-bush-competitiveness-october-22-nara.pdf",
+      "pages": 1,
+      "physicalPages": "68",
+      "derivativeToOriginalPhysicalPages": [
+        68
+      ],
+      "sha256": "f7b028f4d2fe22dd268117ab55d188ab6c86ff1c244191718f73db2a6ad430fc",
+      "size": 20730,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90730-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418150",
+      "originalScanSha256": "08fa9b27f9904c7c687dc5a915c5d4c82bbe2522ea7f61b0d7a11573e9ac1e09",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete released historical government economic memorandum (memo only)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Brady discussed international sourcing and the relationship between exports, American employment, and international competitiveness."
+    },
+    {
+      "id": "nara-470418251-direct-supplement-harmonized-tariff-schedule-proclamation-december-16-1992",
+      "path": "assets/documents/1992-12-16-harmonized-tariff-schedule-proclamation-december-16-1992-nara.pdf",
+      "pages": 4,
+      "physicalPages": "72-75",
+      "derivativeToOriginalPhysicalPages": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "sha256": "14e5dd45889a58d18563e46b5f1cdf4d94660bd4493e946d093c11b111ef2e37",
+      "size": 186042,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90743-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418251",
+      "originalScanSha256": "abbe1fbe6fac1e4215c252ed5dc5da0a0f4996d5803a7525e6ae945f3bf37f47",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-16",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/FR-1992-12-17/pdf/FR-1992-12-17.pdf#page=167",
+      "scope": "Complete official historical White House proclamation public release (excludes absent legal annexes)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "White House release of Proclamation 6515 adjusting tariff treatment and extending temporary GATT tropical-products tariff reductions through December 31, 1993."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "d6d33e488a0db131362b6e51bd824bc3095c2636a24e4f63a564d69fed375725",
+    "assets/documents/1992-04-17-walker-bush-madagascar-ambassador-resignation-nara.pdf": "02200321c0c63124ecf3d1b348400bd1e8468e8282078fe5050283ad41879cbd",
+    "assets/documents/1992-05-22-lujan-bush-new-mexico-wilderness-recommendation-nara.pdf": "ae51a965ea18328dcab1a6a4613b5eadd2a2935a1d383a08c271c63cdb8ffcc6",
+    "assets/documents/1992-05-22-bush-quayle-new-mexico-wilderness-signed-facsimile-nara.pdf": "4a746da9055b9a6b802c24733ccf9c0d5d1b6e87f565f1983cd3df006ddbc117",
+    "assets/documents/1992-06-22-horner-bush-walker-resignation-cover-nara.pdf": "97c63cc40740f3dc5c254575e098191b0c700de7ae4437d427117d9e63e40cd1",
+    "assets/documents/1992-06-26-holiday-bush-hills-japan-trade-transmittal-nara.pdf": "343636f7e4755206a10e18d8e3de93ba3a81d41d91fe59f513797499e7fbd7b6",
+    "assets/documents/1992-06-26-hills-bush-miyazawa-trade-briefing-and-points-nara.pdf": "cdfa09339b910f731bfa0e949255d05adde7fdecee815b747dbee5af0ac585c9",
+    "assets/documents/1992-08-21-watkins-reilly-ethanol-use-reformulated-gasoline-nara.pdf": "87ec4ca9c6ddd1296435d274f42a3ff2285d5ecd81ecf965a0803cdf838908af",
+    "assets/documents/1992-10-21-omb-enrolled-bill-hr-776-energy-policy-act-recommendation-nara.pdf": "08de012c1e21a59872c0531b366db1c9f5665bda627b1ee86608a660c706b06c",
+    "assets/documents/1992-10-22-brady-bush-competitiveness-october-22-nara.pdf": "f7b028f4d2fe22dd268117ab55d188ab6c86ff1c244191718f73db2a6ad430fc",
+    "assets/documents/1992-12-16-harmonized-tariff-schedule-proclamation-december-16-1992-nara.pdf": "14e5dd45889a58d18563e46b5f1cdf4d94660bd4493e946d093c11b111ef2e37",
+    "assets/documents/1992-04-12-policy-memoranda-checksums.tsv": "d8ec4e785b2ee0b51120a64dab4fc32a3cf34aeae6fe6bd1bcf30d091444a12a"
+  },
+  "change": "Ten distinct official historical paper records; 21 physical leaves. April Walker ambassador resignation, May Interior recommendation and original Quayle wilderness transmittal, June Horner and Holiday cover memos and Hills trade briefing with attachment, August energy and environmental policy recommendation, October OMB energy-bill recommendation and Treasury competitiveness memorandum, December full White House tariff proclamation press release (not legal annexes). All prior paths and original folder links preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 395,
+    "priorUniqueExactLocators": 393,
+    "currentPathsWithParseableExactLocators": 405,
+    "currentUniqueExactLocators": 403,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four existing PDF paths hash-identical to prior immutable manifest and render identically to respectively p103/p104 of 90741-005 at 72 and 155 dpi. Distinct PDF container bytes, same scanned leaves; aliases preserved without deleting URLs."
+  }
+}
