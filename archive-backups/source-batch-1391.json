@@ -1,0 +1,159 @@
+{
+  "commit": "40a28c7549c13b963fde121217e07dd360123647",
+  "tree": "462b84036bb04b2558f3e6f4421fd27c50a58716",
+  "count": 1391,
+  "totalPdfBytes": 91789214,
+  "sha256": "b0e44071a40b1a17077fff1d9f068dbb6ae5399803cb5e0aa62b32a383d2d102",
+  "preservedPriorPdfCount": 1386,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 7,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/40a28c7549c13b963fde121217e07dd360123647",
+  "archiveZipBytes": 87908837,
+  "archiveZipObservedSha256": "91f8cea769131e8eab7da15e216f10d1b06f9c7b5ff8b4bcc2059349e74dfb58",
+  "previousLiveCount": 1386,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 5,
+  "extractedPhysicalFolios": 6,
+  "records": [
+    {
+      "id": "nara-470417718-direct-leaf-gray-bush-laws-congress-apply-to-itself-memo",
+      "path": "assets/documents/1992-04-13-gray-bush-laws-congress-apply-to-itself-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "22",
+      "derivativeToOriginalPhysicalPages": [
+        22
+      ],
+      "sha256": "75f62565ec4df0253af00343e4ce6a146ba40439813e4fbce94efc1b230ee899",
+      "size": 31739,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Presidential Counsel Memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "White House Counsel summarizes laws which the President proposed applying to Congress, distinguishing application to members and congressional staff and the scope of existing executive-branch laws. This is advice concerning a proposed change, not enactment."
+    },
+    {
+      "id": "nara-470417718-direct-leaf-bush-gray-congress-laws-list-request",
+      "path": "assets/documents/1992-04-10-bush-gray-congress-laws-list-request-nara.pdf",
+      "pages": 1,
+      "physicalPages": "23",
+      "derivativeToOriginalPhysicalPages": [
+        23
+      ],
+      "sha256": "6334a837ef0451af027269798284d688bed3ef2ce5cf61a144d2e05e0d970d2c",
+      "size": 11392,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Presidential Note",
+      "registryAction": "separate from previously grouped record",
+      "summary": "President Bush requests a short list of proposed statutory changes, naming FOI and civil rights as examples. The April 13 response is separate."
+    },
+    {
+      "id": "nara-470417718-direct-leaf-blumenthal-bush-canadian-beer-import-restrictions",
+      "path": "assets/documents/1992-04-09-blumenthal-bush-canadian-beer-import-restrictions-nara.pdf",
+      "pages": 1,
+      "physicalPages": "24",
+      "derivativeToOriginalPhysicalPages": [
+        24
+      ],
+      "sha256": "a526441ca1c329cc930485592c607fc994f38e6f89639684c83d7541eef8ca9b",
+      "size": 31512,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Economic Policy Action Memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Reports the Section 301 dispute and GATT panel finding, recommending a final negotiating opportunity before proposed duties. Approval lines are unmarked; no claim the tariff was imposed."
+    },
+    {
+      "id": "nara-470417718-direct-leaf-katz-bush-canadian-provincial-beer-import-practices",
+      "path": "assets/documents/1992-04-09-katz-bush-canadian-provincial-beer-import-practices-nara.pdf",
+      "pages": 2,
+      "physicalPages": "25-26",
+      "derivativeToOriginalPhysicalPages": [
+        25,
+        26
+      ],
+      "sha256": "058ca5b6c0a6352e572266d23e0c9d8659d78f778f4c739f0b20842becb48958",
+      "size": 78666,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C31%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "USTR Policy Memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Katz describes the GATT dispute, differences between Canada’s implementation schedule and U.S. concerns, and the proposed April negotiation sequence regarding Section 301 duties. These are proposed actions, not proof duties took effect."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-fitzgerald-syrian-ambassador-national-day-letter-forwarding",
+      "path": "assets/documents/1992-05-28-fitzgerald-syrian-ambassador-national-day-letter-forwarding-nara.pdf",
+      "pages": 1,
+      "physicalPages": "25",
+      "derivativeToOriginalPhysicalPages": [
+        25
+      ],
+      "sha256": "2a6707fbbf020b489d5d5e66e006a635f8e568789c4f49c20be5ff1880f3aa00",
+      "size": 13140,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C33%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Diplomatic Acknowledgment",
+      "registryAction": "separate from previously grouped record",
+      "summary": "State Department Deputy Chief of Protocol acknowledges delivery of a letter on May 26 and states that it was forwarded to President Bush. The Syrian-authored enclosure is not mirrored."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "cd30e4eec07bc1d4b65815b78f5955da3211ce311b34f7b71cab130334b70fe9",
+    "assets/documents/1992-04-13-gray-bush-laws-congress-apply-to-itself-memo-nara.pdf": "75f62565ec4df0253af00343e4ce6a146ba40439813e4fbce94efc1b230ee899",
+    "assets/documents/1992-04-10-bush-gray-congress-laws-list-request-nara.pdf": "6334a837ef0451af027269798284d688bed3ef2ce5cf61a144d2e05e0d970d2c",
+    "assets/documents/1992-04-09-blumenthal-bush-canadian-beer-import-restrictions-nara.pdf": "a526441ca1c329cc930485592c607fc994f38e6f89639684c83d7541eef8ca9b",
+    "assets/documents/1992-04-09-katz-bush-canadian-provincial-beer-import-practices-nara.pdf": "058ca5b6c0a6352e572266d23e0c9d8659d78f778f4c739f0b20842becb48958",
+    "assets/documents/1992-05-28-fitzgerald-syrian-ambassador-national-day-letter-forwarding-nara.pdf": "2a6707fbbf020b489d5d5e66e006a635f8e568789c4f49c20be5ff1880f3aa00",
+    "assets/documents/1992-05-28-legislative-trade-and-diplomatic-policy-checksums.tsv": "9eb4196270212e955e8f5c580552492876682c9609a43b9f31dd576450691460"
+  },
+  "change": "Five distinct complete public official NARA legislative, trade and diplomatic records, 6 source folios; prior bytes and original folder routes preserved.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 524,
+    "priorUniqueExactLocators": 522,
+    "currentPathsWithParseableExactLocators": 529,
+    "currentUniqueExactLocators": 527,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Five new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  },
+  "pagesWorkflowRun": 51683010039,
+  "pagesWorkflowConclusion": "success"
+}
