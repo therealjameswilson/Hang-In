@@ -1,0 +1,216 @@
+{
+  "commit": "484dd52d78f998f00b933b36582cd3b429db2401",
+  "tree": "481c7366500b1f909b461200ef112a63f58df248",
+  "count": 1247,
+  "totalPdfBytes": 80065201,
+  "sha256": "6f16fa5d01d9314df12b5e8e2f1f106925dbef98b18e57eff6f0518ca09c9ef5",
+  "preservedPriorPdfCount": 1238,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 11,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/484dd52d78f998f00b933b36582cd3b429db2401",
+  "archiveZipBytes": 77575242,
+  "archiveZipObservedSha256": "f412a171e4166b13da0340993b2812a24ca4b9954627c77c7c3c5431f4b193cd",
+  "previousLiveCount": 1238,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 9,
+  "extractedPhysicalFolios": 12,
+  "records": [
+    {
+      "id": "nara-470417305-direct-leaf-romania-trade-act-waiver-report-to-congress",
+      "path": "assets/documents/1991-08-17-romania-trade-act-waiver-report-to-congress-nara.pdf",
+      "pages": 1,
+      "physicalPages": "39",
+      "derivativeToOriginalPhysicalPages": [
+        39
+      ],
+      "sha256": "00224305c612f9eef2b7b826e8ec47d17f378332d7dae8ab1c5f19106137d7e8",
+      "size": 21736,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90614-010.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417305",
+      "originalScanSha256": "1b23abbcc51682a3b29cab202fbdfddfc741622958b0aaed84eb1ce88f485f08",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-08-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical congressional transmittal",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush reported his determination that a waiver would promote the Trade Act objectives and that he had received the required emigration assurances."
+    },
+    {
+      "id": "nara-470417305-direct-leaf-romania-trade-act-waiver-executive-order",
+      "path": "assets/documents/1991-08-17-romania-trade-act-waiver-executive-order-nara.pdf",
+      "pages": 1,
+      "physicalPages": "40",
+      "derivativeToOriginalPhysicalPages": [
+        40
+      ],
+      "sha256": "6ef07493ed29371c501170a461a9d537fa709362923de03196bc0ff664cb7a11",
+      "size": 15246,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90614-010.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417305",
+      "originalScanSha256": "1b23abbcc51682a3b29cab202fbdfddfc741622958b0aaed84eb1ce88f485f08",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-08-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical diplomatic-economic Executive Order",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush exercised the Trade Act waiver authority with respect to Romania, following the required report to Congress."
+    },
+    {
+      "id": "nara-470417305-direct-leaf-romania-trade-act-waiver-determination-91-48",
+      "path": "assets/documents/1991-08-17-romania-trade-act-waiver-determination-91-48-nara.pdf",
+      "pages": 1,
+      "physicalPages": "41",
+      "derivativeToOriginalPhysicalPages": [
+        41
+      ],
+      "sha256": "cf1281b1fd20ca6aace46b22c01ef56fafb484aabd77d1af664566e61cec0088",
+      "size": 15439,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90614-010.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417305",
+      "originalScanSha256": "1b23abbcc51682a3b29cab202fbdfddfc741622958b0aaed84eb1ce88f485f08",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-08-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical diplomatic-economic determination",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush determined that waiver under section 402 of the Trade Act would promote its objectives and directed the Secretary of State to publish the determination."
+    },
+    {
+      "id": "nara-470417305-direct-leaf-romania-jackson-vanik-waiver-press-secretary-statement",
+      "path": "assets/documents/1991-08-21-romania-jackson-vanik-waiver-press-secretary-statement-nara.pdf",
+      "pages": 1,
+      "physicalPages": "42",
+      "derivativeToOriginalPhysicalPages": [
+        42
+      ],
+      "sha256": "d9e9defe618e19cca85a50082b009be84e438f33994730ab97bc10c15dbdafc3",
+      "size": 27625,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90614-010.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417305",
+      "originalScanSha256": "1b23abbcc51682a3b29cab202fbdfddfc741622958b0aaed84eb1ce88f485f08",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-08-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical diplomatic-economic press statement",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The White House announced the waiver, linking it to emigration assurances and eligibility to apply for agricultural credit guarantees; it explicitly distinguished the renewed eligibility from MFN restoration."
+    },
+    {
+      "id": "nara-470417810-direct-supplement-wetlands-reserve-program-fact-sheet",
+      "path": "assets/documents/1992-05-30-wetlands-reserve-program-fact-sheet-nara.pdf",
+      "pages": 3,
+      "physicalPages": "135-137",
+      "derivativeToOriginalPhysicalPages": [
+        135,
+        136,
+        137
+      ],
+      "sha256": "e779db1154509bc4a4cc18407b36bc3e9b838ac02366c1cbb795f0fe3e460bee",
+      "size": 96199,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical environmental fact sheet",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The White House announced implementation of a pilot Wetlands Reserve Program and described long-term easements, cost sharing and competitive bidding."
+    },
+    {
+      "id": "nara-470418010-direct-leaf-hr4312-voting-rights-language-assistance-signing-release",
+      "path": "assets/documents/1992-08-26-hr4312-voting-rights-language-assistance-signing-release-nara.pdf",
+      "pages": 1,
+      "physicalPages": "18",
+      "derivativeToOriginalPhysicalPages": [
+        18
+      ],
+      "sha256": "515c8ef409191e3a115d878b7d4cf5f7f3021874fd7dbbaa94b9aa55d9ccbdab",
+      "size": 8920,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90711-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418010",
+      "originalScanSha256": "eedb96689afb007e8259cbea479ac862bbde0468de5dd8653d2defefad0e8545",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-26",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical legislative signing release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The White House announced Bush signed H.R. 4312 extending section 203 of the Voting Rights Act of 1965 through August 6, 2007, and expanding when language assistance was required."
+    },
+    {
+      "id": "nara-470418057-direct-supplement-commodore-john-barry-day-proclamation",
+      "path": "assets/documents/1992-09-12-commodore-john-barry-day-proclamation-nara.pdf",
+      "pages": 2,
+      "physicalPages": "119-120",
+      "derivativeToOriginalPhysicalPages": [
+        119,
+        120
+      ],
+      "sha256": "fe9faa291ad081cd47c80ae3b97668c31d96e9784f733f0bd6eabf6fa2c0b26e",
+      "size": 57129,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90717-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418057",
+      "originalScanSha256": "e463257ad454b1cfd20ed7d9771d4edb70e7f76b58c1084891ac9184b0cf1347",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical commemorative proclamation",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush proclaimed September 13, 1992 Commodore John Barry Day, honoring the historical legacy of the early United States Navy."
+    },
+    {
+      "id": "nara-470418144-direct-supplement-huda-bingham-jones-presidential-scholars-appointment",
+      "path": "assets/documents/1992-10-21-huda-bingham-jones-presidential-scholars-appointment-nara.pdf",
+      "pages": 1,
+      "physicalPages": "52",
+      "derivativeToOriginalPhysicalPages": [
+        52
+      ],
+      "sha256": "7b2b58d2b9019647f06548b942d06bdc8120074b6580559fe9beb4789cd2b26c",
+      "size": 12326,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90729-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418144",
+      "originalScanSha256": "fc9ac59113a127e425169aac589e0de83fe9d5a5385cc0b2fc32fb30575e5cdd",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel announcement",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The President announced his intention to appoint Huda Bingham Jones to the Commission on Presidential Scholars."
+    },
+    {
+      "id": "nara-470418144-direct-supplement-john-harriman-national-advisory-council-public-service",
+      "path": "assets/documents/1992-10-21-john-harriman-national-advisory-council-public-service-nara.pdf",
+      "pages": 1,
+      "physicalPages": "53",
+      "derivativeToOriginalPhysicalPages": [
+        53
+      ],
+      "sha256": "130f44065785ffff69652e3f83c35a2a56c34ddfa7c649a0553b857ba0df3310",
+      "size": 15711,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90729-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418144",
+      "originalScanSha256": "fc9ac59113a127e425169aac589e0de83fe9d5a5385cc0b2fc32fb30575e5cdd",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel announcement",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The President announced his intention to appoint John H. Harriman as a public member of the National Advisory Council on the Public Service, a new position."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "25886256d43d40bb46488dd304e58a7d5a8f8c2b887136df30b1c41b5e6b8563",
+    "assets/documents/1991-08-17-romania-trade-act-waiver-report-to-congress-nara.pdf": "00224305c612f9eef2b7b826e8ec47d17f378332d7dae8ab1c5f19106137d7e8",
+    "assets/documents/1991-08-17-romania-trade-act-waiver-executive-order-nara.pdf": "6ef07493ed29371c501170a461a9d537fa709362923de03196bc0ff664cb7a11",
+    "assets/documents/1991-08-17-romania-trade-act-waiver-determination-91-48-nara.pdf": "cf1281b1fd20ca6aace46b22c01ef56fafb484aabd77d1af664566e61cec0088",
+    "assets/documents/1991-08-21-romania-jackson-vanik-waiver-press-secretary-statement-nara.pdf": "d9e9defe618e19cca85a50082b009be84e438f33994730ab97bc10c15dbdafc3",
+    "assets/documents/1992-05-30-wetlands-reserve-program-fact-sheet-nara.pdf": "e779db1154509bc4a4cc18407b36bc3e9b838ac02366c1cbb795f0fe3e460bee",
+    "assets/documents/1992-08-26-hr4312-voting-rights-language-assistance-signing-release-nara.pdf": "515c8ef409191e3a115d878b7d4cf5f7f3021874fd7dbbaa94b9aa55d9ccbdab",
+    "assets/documents/1992-09-12-commodore-john-barry-day-proclamation-nara.pdf": "fe9faa291ad081cd47c80ae3b97668c31d96e9784f733f0bd6eabf6fa2c0b26e",
+    "assets/documents/1992-10-21-huda-bingham-jones-presidential-scholars-appointment-nara.pdf": "7b2b58d2b9019647f06548b942d06bdc8120074b6580559fe9beb4789cd2b26c",
+    "assets/documents/1992-10-21-john-harriman-national-advisory-council-public-service-nara.pdf": "130f44065785ffff69652e3f83c35a2a56c34ddfa7c649a0553b857ba0df3310",
+    "assets/documents/1991-1992-romania-and-public-policy-checksums.tsv": "e57cf812411033c9441a21be1c218c991bbac851f891cd4367e63d4b898fdd24"
+  },
+  "change": "Nine complete exact 1991–1992 official White House releases, twelve original source folios. Romanian Jackson-Vanik report to Congress, executive order, PD91-48, and press statement are separate. Duplicate Romania folios excluded. Wetlands program fact sheet, H.R. 4312 voting language assistance signing notice, John Barry commemorative proclamation, and two public personnel announcements. Filing, document and release dates kept distinct. All prior bytes and routes preserved."
+}
