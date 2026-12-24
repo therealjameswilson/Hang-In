@@ -1,0 +1,269 @@
+{
+  "commit": "7344c39668fd83d37682899463152c085718a08e",
+  "tree": "bd20a17db28538af36db3cb1e49368b3cddd69bf",
+  "count": 1277,
+  "totalPdfBytes": 82307767,
+  "sha256": "01d8ece072dfac1128fce3775e36c4e7c676d95851b1bb2e887902d85a4ff2b4",
+  "preservedPriorPdfCount": 1267,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/7344c39668fd83d37682899463152c085718a08e",
+  "archiveZipBytes": 79638496,
+  "archiveZipObservedSha256": "c2882af252b72979133262efe8a23da25e4cc686c9582edc6e5c40534f0ec4ab",
+  "previousLiveCount": 1267,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 17,
+  "records": [
+    {
+      "id": "nara-470417794-direct-supplement-argentina-america-92-menem-reply-packet",
+      "path": "assets/documents/1992-05-22-argentina-america-92-menem-reply-packet-nara.pdf",
+      "pages": 2,
+      "physicalPages": "76-77",
+      "derivativeToOriginalPhysicalPages": [
+        76,
+        77
+      ],
+      "sha256": "63725d8c29979838f1fa7d20a8f596d69b3983e854c3945c1f589afde32741c3",
+      "size": 47343,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90682-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417794",
+      "originalScanSha256": "884f34a9357846d0fdfb15345ea72a97f5752a3032a96eb652a459f18a75a583",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-05-22",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official action memorandum and attached presidential letter",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Scowcroft’s May 22 action memorandum and attached undated presidential letter bearing Bush’s signature concern possible participation in the America ’92 exposition. They do not establish participation or dispatch."
+    },
+    {
+      "id": "nara-470417953-direct-supplement-state-department-briefing-poland-azerbaijan-zaire",
+      "path": "assets/documents/1992-08-03-state-department-briefing-poland-azerbaijan-zaire-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "cd6727c585c583fb73ec82e75c327f1f53e6a2ae59d6ba9c56ca0691ebe09788",
+      "size": 45857,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417953",
+      "originalScanSha256": "68b87ae448ab3777e93850d7294c70798ff1cf9685756dab18df725498a870b1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-04",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official diplomatic memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Acting Secretary Eagleburger reports the Polish Sejm’s interim constitution vote, political difficulties in Azerbaijan, and Mobutu’s National Conference concessions in Zaire. The Polish law still required further action."
+    },
+    {
+      "id": "nara-470417953-direct-supplement-pre-brief-veteran-service-organizations",
+      "path": "assets/documents/1992-08-04-pre-brief-veteran-service-organizations-nara.pdf",
+      "pages": 2,
+      "physicalPages": "7-8",
+      "derivativeToOriginalPhysicalPages": [
+        7,
+        8
+      ],
+      "sha256": "f08f144be6bfa3ffe26758f6d86c978844765591b0e837983b59ebbb304ac5f9",
+      "size": 27414,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417953",
+      "originalScanSha256": "68b87ae448ab3777e93850d7294c70798ff1cf9685756dab18df725498a870b1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-04",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2277.htm",
+      "scope": "official meeting preparation",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Leigh Ann Metzger’s White House pre-brief for a veterans’ health care discussion, routed through David Demarest; preparation rather than proof the meeting occurred or a group was established."
+    },
+    {
+      "id": "nara-470417953-direct-supplement-meeting-leaders-veterans-service-organizations",
+      "path": "assets/documents/1992-08-03-meeting-leaders-veterans-service-organizations-nara.pdf",
+      "pages": 3,
+      "physicalPages": "9-11",
+      "derivativeToOriginalPhysicalPages": [
+        9,
+        10,
+        11
+      ],
+      "sha256": "c3f9c14832d05360d925b0474866ce2cf7534c9c7c9ca06016e6f0ace2dba7ed",
+      "size": 65894,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417953",
+      "originalScanSha256": "68b87ae448ab3777e93850d7294c70798ff1cf9685756dab18df725498a870b1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-04",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2277.htm",
+      "scope": "official meeting briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Metzger and Bill Caldwell’s briefing for the August 4 meeting, describing the Rural Health Care Initiative and proposing further work on veterans’ health care. Does not show group formation."
+    },
+    {
+      "id": "nara-470417953-direct-leaf-calio-bush-freedom-support-act-meeting-briefing",
+      "path": "assets/documents/1992-08-03-calio-bush-freedom-support-act-meeting-briefing-nara.pdf",
+      "pages": 2,
+      "physicalPages": "25-26",
+      "derivativeToOriginalPhysicalPages": [
+        25,
+        26
+      ],
+      "sha256": "b7badff3c889dd6122a03cecba9ce56494552431b2a775798d85574e1f55cf30",
+      "size": 27674,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417953",
+      "originalScanSha256": "68b87ae448ab3777e93850d7294c70798ff1cf9685756dab18df725498a870b1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-04",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1973.htm",
+      "scope": "official legislative briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Calio outlines August 4 bipartisan House discussion of the Freedom Support Act and legislative prospects following Senate passage July 2. Does not show enacted legislation."
+    },
+    {
+      "id": "nara-470417953-direct-leaf-freedom-support-act-bipartisan-working-group-talking-points",
+      "path": "assets/documents/1992-08-04-freedom-support-act-bipartisan-working-group-talking-points-nara.pdf",
+      "pages": 2,
+      "physicalPages": "29-30",
+      "derivativeToOriginalPhysicalPages": [
+        29,
+        30
+      ],
+      "sha256": "848fb4f6c6328c9700ddf55b6fbe7be27243637aed5084d4c14bca6e087e4851",
+      "size": 30962,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90703-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417953",
+      "originalScanSha256": "68b87ae448ab3777e93850d7294c70798ff1cf9685756dab18df725498a870b1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-04",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1973.htm",
+      "scope": "official proposed talking points",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Proposed arguments for legislation supporting democracy and free markets in the former Soviet states; not a record of actual remarks or enactment."
+    },
+    {
+      "id": "nara-470417985-direct-supplement-baker-cabinet-rank-memo-list",
+      "path": "assets/documents/1992-08-13-baker-cabinet-rank-memo-list-nara.pdf",
+      "pages": 2,
+      "physicalPages": "24-25",
+      "derivativeToOriginalPhysicalPages": [
+        24,
+        25
+      ],
+      "sha256": "259dac429d27cb163e2af77e1ad08a56f1b7b196e7a5e769c6bb6637fd947159",
+      "size": 136225,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90707-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417985",
+      "originalScanSha256": "90d2d37c932b23af8971834e50528a4addcc14bfe1625c801eb98baca6197186",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-17",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1350.htm",
+      "scope": "official administrative memorandum and enclosure",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Brady suggests giving Secretary Baker personal Cabinet rank when he assumes Chief of Staff and Senior Counselor positions. Attachment lists previous rank dates; no approval shown."
+    },
+    {
+      "id": "nara-470417985-direct-supplement-security-arrangements-commitments-letter-release",
+      "path": "assets/documents/1992-08-17-security-arrangements-commitments-letter-release-nara.pdf",
+      "pages": 1,
+      "physicalPages": "138",
+      "derivativeToOriginalPhysicalPages": [
+        138
+      ],
+      "sha256": "a9018add4575e60cda6f3a8a7d54d0bb62af846bcc8b226c9ea74138a69f435c",
+      "size": 19791,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90707-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417985",
+      "originalScanSha256": "90d2d37c932b23af8971834e50528a4addcc14bfe1625c801eb98baca6197186",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-17",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/pdf/PPP-1992-book2.pdf#page=85",
+      "scope": "public administrative transmittal press release only",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Public White House statutory transmittal letter pursuant to section 1457 of P.L. 101-510. No actual arrangements, details or report contents are reproduced."
+    },
+    {
+      "id": "nara-470417998-direct-supplement-ede-holiday-watkins-reilly-ethanol-transmittal",
+      "path": "assets/documents/1992-08-21-ede-holiday-watkins-reilly-ethanol-transmittal-nara.pdf",
+      "pages": 1,
+      "physicalPages": "9",
+      "derivativeToOriginalPhysicalPages": [
+        9
+      ],
+      "sha256": "67aebb418368bfbb4bd0113660810b2f9610777f3df4ca3d7d6c29f5a3e8a9e5",
+      "size": 11636,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90709-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417998",
+      "originalScanSha256": "903906d5bc197a53504ed0fb70f3efffc15940e1b0881a729307783df6294d47",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official transmittal memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Holiday forwards proposals for discussion of the ethanol issue; not a determination that the proposed policy was implemented. The separate Watkins–Reilly memo is not duplicated."
+    },
+    {
+      "id": "nara-470418300-direct-leaf-grossman-bush-points-of-light-celebration-briefing",
+      "path": "assets/documents/1993-01-12-grossman-bush-points-of-light-celebration-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "25",
+      "derivativeToOriginalPhysicalPages": [
+        25
+      ],
+      "sha256": "d43012c36213b1a2f8fd82ad3413fd6fe90586bc9e143409f512f6db886fa1c1",
+      "size": 15068,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418300",
+      "originalScanSha256": "27489155dc78336033ce22956690932dd6e39a4b95f410891fbf966f8d9933ee",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1993-01-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2249.htm",
+      "scope": "official event briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Grossman’s January 12 briefing through Dan McGroarty describes the planned January 14 event and continuing volunteer-service message. The later actual remarks are separate."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "504eaca80389bc2cb312cf6bd4396674dd77a0f1e58381e73c67192e23a5fc5a",
+    "assets/documents/1992-05-22-argentina-america-92-menem-reply-packet-nara.pdf": "63725d8c29979838f1fa7d20a8f596d69b3983e854c3945c1f589afde32741c3",
+    "assets/documents/1992-08-03-state-department-briefing-poland-azerbaijan-zaire-nara.pdf": "cd6727c585c583fb73ec82e75c327f1f53e6a2ae59d6ba9c56ca0691ebe09788",
+    "assets/documents/1992-08-04-pre-brief-veteran-service-organizations-nara.pdf": "f08f144be6bfa3ffe26758f6d86c978844765591b0e837983b59ebbb304ac5f9",
+    "assets/documents/1992-08-03-meeting-leaders-veterans-service-organizations-nara.pdf": "c3f9c14832d05360d925b0474866ce2cf7534c9c7c9ca06016e6f0ace2dba7ed",
+    "assets/documents/1992-08-03-calio-bush-freedom-support-act-meeting-briefing-nara.pdf": "b7badff3c889dd6122a03cecba9ce56494552431b2a775798d85574e1f55cf30",
+    "assets/documents/1992-08-04-freedom-support-act-bipartisan-working-group-talking-points-nara.pdf": "848fb4f6c6328c9700ddf55b6fbe7be27243637aed5084d4c14bca6e087e4851",
+    "assets/documents/1992-08-13-baker-cabinet-rank-memo-list-nara.pdf": "259dac429d27cb163e2af77e1ad08a56f1b7b196e7a5e769c6bb6637fd947159",
+    "assets/documents/1992-08-17-security-arrangements-commitments-letter-release-nara.pdf": "a9018add4575e60cda6f3a8a7d54d0bb62af846bcc8b226c9ea74138a69f435c",
+    "assets/documents/1992-08-21-ede-holiday-watkins-reilly-ethanol-transmittal-nara.pdf": "67aebb418368bfbb4bd0113660810b2f9610777f3df4ca3d7d6c29f5a3e8a9e5",
+    "assets/documents/1993-01-12-grossman-bush-points-of-light-celebration-briefing-nara.pdf": "d43012c36213b1a2f8fd82ad3413fd6fe90586bc9e143409f512f6db886fa1c1",
+    "assets/documents/1992-05-1993-01-policy-briefings-checksums.tsv": "76e00e2fa0477d9c73b30f14cb8482d9a99321e4975494cbb7219b1d763be779"
+  },
+  "change": "Ten complete distinct historical official records; 17 leaves. May Argentina exposition memo and attached presidential letter; August political briefing, veterans care meeting briefings, legislative briefing and talking points for Freedom Support Act, administrative Cabinet rank memo and public statutory cover letter, ethanol transmittal; January volunteer-service celebration briefing. All previously published PDF paths and folder routes preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 405,
+    "priorUniqueExactLocators": 403,
+    "currentPathsWithParseableExactLocators": 415,
+    "currentUniqueExactLocators": 413,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four existing PDF paths hash-identical to prior immutable manifest and render identically to respectively p103/p104 of 90741-005 at 72 and 155 dpi. Distinct PDF container bytes, same scanned leaves; aliases preserved without deleting URLs. Ten new exact locator keys are disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
