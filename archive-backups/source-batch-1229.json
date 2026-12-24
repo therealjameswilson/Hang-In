@@ -1,0 +1,235 @@
+{
+  "commit": "ae32423e444297c5e36e2ab6ea024efde13c3236",
+  "tree": "61e2da7c8a09e7ae32ef2ec933c2b3cd01c77df8",
+  "count": 1229,
+  "totalPdfBytes": 79203876,
+  "sha256": "097ded7a0ce211e92810c960e9e7f7d9e934d91ae37e6d5169454cc7f08e1633",
+  "preservedPriorPdfCount": 1219,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/ae32423e444297c5e36e2ab6ea024efde13c3236",
+  "archiveZipBytes": 76722686,
+  "archiveZipObservedSha256": "0085a6da8e86dfed87fbbaf4f657377fad107091e1e943218bb27fb7f2fe6a5f",
+  "previousLiveCount": 1219,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 11,
+  "records": [
+    {
+      "id": "nara-470418075-direct-supplement-oas-headquarters-agreement-senate-transmittal",
+      "path": "assets/documents/1992-09-21-oas-headquarters-agreement-senate-transmittal-nara.pdf",
+      "pages": 2,
+      "physicalPages": "99-100",
+      "derivativeToOriginalPhysicalPages": [
+        99,
+        100
+      ],
+      "sha256": "4ace873e81b01fbdfa305e80635f113faf591003fa13a0c4acf22784567a5e2d",
+      "size": 51890,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical diplomatic transmittal message",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush transmitted the headquarters agreement signed May 14, 1992 for Senate advice and consent, discussing its legal status, privileges and immunities."
+    },
+    {
+      "id": "nara-470418075-direct-supplement-daily-point-of-light-southern-mutual-help-association",
+      "path": "assets/documents/1992-09-21-daily-point-of-light-southern-mutual-help-association-nara.pdf",
+      "pages": 1,
+      "physicalPages": "101",
+      "derivativeToOriginalPhysicalPages": [
+        101
+      ],
+      "sha256": "fe9744f44f7dc2df2a9efa3dcfa803f57c04984e45c17e19408ee99f4e60c08a",
+      "size": 38498,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical civic recognition release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush recognized the volunteers of Southern Mutual Help Association, New Iberia, Louisiana, as the 899th Daily Point of Light, citing community revitalization and post-Hurricane Andrew relief work."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-charles-hilty-agriculture-cfo-designation",
+      "path": "assets/documents/1992-09-21-charles-hilty-agriculture-cfo-designation-nara.pdf",
+      "pages": 1,
+      "physicalPages": "102",
+      "derivativeToOriginalPhysicalPages": [
+        102
+      ],
+      "sha256": "4f420827bdfbc410b39b5e3d272b188cae300cf449fdde31ee822615cec802b9",
+      "size": 18380,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The President designated Assistant Secretary for Administration Charles R. Hilty as Chief Financial Officer of USDA, a new position to be held concurrently."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-robert-hutchings-east-european-assistance-ambassador-rank",
+      "path": "assets/documents/1992-09-21-robert-hutchings-east-european-assistance-ambassador-rank-nara.pdf",
+      "pages": 1,
+      "physicalPages": "103",
+      "derivativeToOriginalPhysicalPages": [
+        103
+      ],
+      "sha256": "0e6436de5b607f86bc6b46abe86db6c7226418220668bdf14dd627a91d2de954",
+      "size": 21636,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush accorded Robert L. Hutchings the personal rank of Ambassador in his capacity as Special Adviser for East European Assistance; this is not an ambassadorial country posting."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-charles-little-us-marshal-northern-west-virginia-nomination",
+      "path": "assets/documents/1992-09-21-charles-little-us-marshal-northern-west-virginia-nomination-nara.pdf",
+      "pages": 1,
+      "physicalPages": "104",
+      "derivativeToOriginalPhysicalPages": [
+        104
+      ],
+      "sha256": "117ae42a8c394043e77777d609f40b8cf0d16265ca8481ec77f4c445f7a73951",
+      "size": 17166,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush announced an intention to nominate Charles F. Little for a four-year term as U.S. Marshal, succeeding Ronald A. Donell if confirmed."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-mark-johnson-senegal-ambassador-nomination",
+      "path": "assets/documents/1992-09-21-mark-johnson-senegal-ambassador-nomination-nara.pdf",
+      "pages": 1,
+      "physicalPages": "105",
+      "derivativeToOriginalPhysicalPages": [
+        105
+      ],
+      "sha256": "9cf4057632c59cdef8529f4dd031514b69c7dd3d20b8c15275b114366d1cdc84",
+      "size": 23051,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush announced an intention to nominate career diplomat Mark Johnson as Ambassador to Senegal, succeeding Katherine Shirley if confirmed."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-robert-joseph-acda-assistant-director-nomination",
+      "path": "assets/documents/1992-09-21-robert-joseph-acda-assistant-director-nomination-nara.pdf",
+      "pages": 1,
+      "physicalPages": "106",
+      "derivativeToOriginalPhysicalPages": [
+        106
+      ],
+      "sha256": "c47d926f784e7d68c5fa0689c435bbd02b947867bf80b4286169003cfa239ea5",
+      "size": 22429,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush announced an intention to nominate Robert Gregory Joseph as an Assistant Director of ACDA, succeeding Manfred Eimer if confirmed; public personnel announcement, not an operational record."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-blaine-goff-us-marshal-southern-iowa-nomination",
+      "path": "assets/documents/1992-09-21-blaine-goff-us-marshal-southern-iowa-nomination-nara.pdf",
+      "pages": 1,
+      "physicalPages": "107",
+      "derivativeToOriginalPhysicalPages": [
+        107
+      ],
+      "sha256": "3e4d32217a80803a125d09b07cc2dfc1a996d7bcc3465fb132292593f573dba8",
+      "size": 14867,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush announced an intention to nominate Blaine B. Goff for a four-year U.S. Marshal term, succeeding Warren D. Stump if confirmed."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-mark-collins-ibrd-executive-director-nomination",
+      "path": "assets/documents/1992-09-21-mark-collins-ibrd-executive-director-nomination-nara.pdf",
+      "pages": 1,
+      "physicalPages": "108",
+      "derivativeToOriginalPhysicalPages": [
+        108
+      ],
+      "sha256": "e065fba451fc1a8a51e818ed8b9e2419309fd0e15d0905b44f982f494aacad30",
+      "size": 21817,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush announced an intention to nominate Collins as U.S. Executive Director of the International Bank for Reconstruction and Development for a two-year term, succeeding E. Patrick Coady if confirmed."
+    },
+    {
+      "id": "nara-470418075-direct-leaf-marshall-mccallie-namibia-ambassador-nomination",
+      "path": "assets/documents/1992-09-21-marshall-mccallie-namibia-ambassador-nomination-nara.pdf",
+      "pages": 1,
+      "physicalPages": "109",
+      "derivativeToOriginalPhysicalPages": [
+        109
+      ],
+      "sha256": "d600648bed3e9e68db367d906f0b3563dcc6c44c6a3a77a2d1ec5bb689324990",
+      "size": 25040,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90720-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418075",
+      "originalScanSha256": "c3fe629be0c43b11b327f368560564acd66e8bc2436c75896031bfecf2d3fbb8",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-21",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical personnel release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush announced an intention to nominate career diplomat Marshall Fletcher McCallie as Ambassador to Namibia, succeeding Genta Hawkins Holmes if confirmed."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "0551155dc939ed5dd458f7f1224bc45107e1b8adbb92dee18fe9a0f7e2f72ce3",
+    "assets/documents/1992-09-21-oas-headquarters-agreement-senate-transmittal-nara.pdf": "4ace873e81b01fbdfa305e80635f113faf591003fa13a0c4acf22784567a5e2d",
+    "assets/documents/1992-09-21-daily-point-of-light-southern-mutual-help-association-nara.pdf": "fe9744f44f7dc2df2a9efa3dcfa803f57c04984e45c17e19408ee99f4e60c08a",
+    "assets/documents/1992-09-21-charles-hilty-agriculture-cfo-designation-nara.pdf": "4f420827bdfbc410b39b5e3d272b188cae300cf449fdde31ee822615cec802b9",
+    "assets/documents/1992-09-21-robert-hutchings-east-european-assistance-ambassador-rank-nara.pdf": "0e6436de5b607f86bc6b46abe86db6c7226418220668bdf14dd627a91d2de954",
+    "assets/documents/1992-09-21-charles-little-us-marshal-northern-west-virginia-nomination-nara.pdf": "117ae42a8c394043e77777d609f40b8cf0d16265ca8481ec77f4c445f7a73951",
+    "assets/documents/1992-09-21-mark-johnson-senegal-ambassador-nomination-nara.pdf": "9cf4057632c59cdef8529f4dd031514b69c7dd3d20b8c15275b114366d1cdc84",
+    "assets/documents/1992-09-21-robert-joseph-acda-assistant-director-nomination-nara.pdf": "c47d926f784e7d68c5fa0689c435bbd02b947867bf80b4286169003cfa239ea5",
+    "assets/documents/1992-09-21-blaine-goff-us-marshal-southern-iowa-nomination-nara.pdf": "3e4d32217a80803a125d09b07cc2dfc1a996d7bcc3465fb132292593f573dba8",
+    "assets/documents/1992-09-21-mark-collins-ibrd-executive-director-nomination-nara.pdf": "e065fba451fc1a8a51e818ed8b9e2419309fd0e15d0905b44f982f494aacad30",
+    "assets/documents/1992-09-21-marshall-mccallie-namibia-ambassador-nomination-nara.pdf": "d600648bed3e9e68db367d906f0b3563dcc6c44c6a3a77a2d1ec5bb689324990",
+    "assets/documents/1992-09-21-white-house-releases-checksums.tsv": "9705aa8b2e3bd99bf0893a2000a70794f5d56f9dc7cbcba012a52f94b2172a66"
+  },
+  "change": "Ten separate complete official White House public releases from September 21, 1992 (11 exact original physical folios), NARA NAID470418075. OAS headquarters agreement transmittal message only; civic award to Southern Mutual Help Association; eight distinct administrative designation/nomination announcements. The exact duplicate Collins release at physical p110 excluded. No internal scheduling, third-party clippings or mixed whole folder copied. All prior bytes and routes preserved."
+}
