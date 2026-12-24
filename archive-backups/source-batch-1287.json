@@ -1,0 +1,268 @@
+{
+  "commit": "ef2d88ded7060fb6aa0eb6b20cb4f49689705e39",
+  "tree": "d6f65834043b04c731aed8da0fb1cc2f9c8b0636",
+  "count": 1287,
+  "totalPdfBytes": 83083637,
+  "sha256": "41bc1fb653389960b8ff963c6e97cf84106904ca4690377c57465a3b41534d02",
+  "preservedPriorPdfCount": 1277,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/ef2d88ded7060fb6aa0eb6b20cb4f49689705e39",
+  "archiveZipBytes": 80325813,
+  "archiveZipObservedSha256": "edffb65c3e59926799532a06cf59adbdcf2a454773f2e768405a25b22d0d3843",
+  "previousLiveCount": 1277,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 16,
+  "records": [
+    {
+      "id": "nara-470417483-direct-supplement-nam-executive-committee-event-briefing",
+      "path": "assets/documents/1991-12-04-nam-executive-committee-event-briefing-nara.pdf",
+      "pages": 2,
+      "physicalPages": "16-17",
+      "derivativeToOriginalPhysicalPages": [
+        16,
+        17
+      ],
+      "sha256": "b2ddcd394171c48c6e1d1a66a9fea26c9c6abc9ee611476eb5e785d0e589550b",
+      "size": 268690,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90638-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417483",
+      "originalScanSha256": "a5ac114a114f8f11e635021bc01e71944dd4e6c5c4f6290df07348e25aa53482",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-12-05",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official meeting briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Kilberg outlines the planned December 5 meeting with NAM executives to discuss economic growth, exports, and administration initiatives."
+    },
+    {
+      "id": "nara-470417483-direct-leaf-nam-executive-committee-proposed-talking-points",
+      "path": "assets/documents/1991-12-05-nam-executive-committee-proposed-talking-points-nara.pdf",
+      "pages": 3,
+      "physicalPages": "19-21",
+      "derivativeToOriginalPhysicalPages": [
+        19,
+        20,
+        21
+      ],
+      "sha256": "8f31306fc56af2bb24be41a56fbe2ceb1821064b402beac2a9810ca40e87ba5a",
+      "size": 45848,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90638-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417483",
+      "originalScanSha256": "a5ac114a114f8f11e635021bc01e71944dd4e6c5c4f6290df07348e25aa53482",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-12-05",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official proposed speaking cards",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Five numbered speaking-card pages cover weak economic growth, manufacturing competitiveness, exports, and the forthcoming Asia trip. They are prepared remarks, not a verbatim account of the meeting."
+    },
+    {
+      "id": "nara-470417483-direct-supplement-porter-memo-nam-executive-committee",
+      "path": "assets/documents/1991-12-04-porter-memo-nam-executive-committee-nara.pdf",
+      "pages": 1,
+      "physicalPages": "22",
+      "derivativeToOriginalPhysicalPages": [
+        22
+      ],
+      "sha256": "a809e96c1e52d26b3fd36f127287b1401d56ad4d2e43164111c739eb01d3a15d",
+      "size": 242736,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90638-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417483",
+      "originalScanSha256": "a5ac114a114f8f11e635021bc01e71944dd4e6c5c4f6290df07348e25aa53482",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-12-05",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Porter reviews earlier correspondence with NAM, including its proposal for a Team B reassessment of economic policy toward Japan, before the December 5 meeting. No acceptance of that proposal is shown."
+    },
+    {
+      "id": "nara-470417739-direct-leaf-farrar-bush-resignation-ustr-chief-of-staff",
+      "path": "assets/documents/1992-04-09-farrar-bush-resignation-ustr-chief-of-staff-nara.pdf",
+      "pages": 1,
+      "physicalPages": "58",
+      "derivativeToOriginalPhysicalPages": [
+        58
+      ],
+      "sha256": "25ee6a7d08be15ee2f3be12973d8f3d7e0e82b3945acf4d19d99470b4d6729d1",
+      "size": 28676,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417739",
+      "originalScanSha256": "4d35fc5ad14bad1c446c2385c9c721c8fad583a33a8adbae01b3eecf4ac7fbc7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official personnel correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Farrar resigns his White House commission effective April 12, stating his intention to become chief of staff at USTR and pursue the Uruguay Round and NAFTA negotiations."
+    },
+    {
+      "id": "nara-470417739-direct-leaf-bush-farrar-resignation-acceptance",
+      "path": "assets/documents/1992-04-28-bush-farrar-resignation-acceptance-nara.pdf",
+      "pages": 1,
+      "physicalPages": "57",
+      "derivativeToOriginalPhysicalPages": [
+        57
+      ],
+      "sha256": "c809165ecc35494cd39dfba17ac3bdc994d1723c012a495f3b2b9f191be8a18a",
+      "size": 28484,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90674-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417739",
+      "originalScanSha256": "4d35fc5ad14bad1c446c2385c9c721c8fad583a33a8adbae01b3eecf4ac7fbc7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-28",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official personnel correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush accepts Farrar's resignation as special assistant for policy development and acknowledges his new USTR chief-of-staff duties."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-scowcroft-bush-unced-camp-david-briefing",
+      "path": "assets/documents/1992-05-30-scowcroft-bush-unced-camp-david-briefing-nara.pdf",
+      "pages": 3,
+      "physicalPages": "51-53",
+      "derivativeToOriginalPhysicalPages": [
+        51,
+        52,
+        53
+      ],
+      "sha256": "f498e00b6e289813ec1d9d1bf3d172c3356587e2d0c4f1b667ccc7f1dfab7a97",
+      "size": 91519,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-app-pg1263.htm",
+      "scope": "official declassified diplomatic briefing",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Scowcroft presents the U.S. negotiating position on Rio's biodiversity convention, Agenda 21, forests, development finance and institutional reform before the June 1 Camp David briefing. This records policy positions, not completed agreements or disbursement."
+    },
+    {
+      "id": "nara-470417810-direct-leaf-unced-camp-david-briefing-proposed-talking-points",
+      "path": "assets/documents/1992-06-01-unced-camp-david-briefing-proposed-talking-points-nara.pdf",
+      "pages": 1,
+      "physicalPages": "54",
+      "derivativeToOriginalPhysicalPages": [
+        54
+      ],
+      "sha256": "a83e8335f3dc0f1a2eca9a1e74ebcc74b7826db84ac8839032a5806557ad7ce6",
+      "size": 12549,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book1/html/PPP-1992-book1-app-pg1263.htm",
+      "scope": "official proposed diplomatic talking points",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The draft points outline Bush's proposed opening and requests for assessments of the U.S. environmental negotiating position before the Rio conference. They do not establish what he actually said."
+    },
+    {
+      "id": "nara-470418030-direct-supplement-meeting-with-administrator-saiki-sba-disaster-assistance",
+      "path": "assets/documents/1992-09-02-meeting-with-administrator-saiki-sba-disaster-assistance-nara.pdf",
+      "pages": 2,
+      "physicalPages": "21-22",
+      "derivativeToOriginalPhysicalPages": [
+        21,
+        22
+      ],
+      "sha256": "e5f2133afa628c0b7c4ebfbda83be9012467680816f9096227f4d48116c28fd8",
+      "size": 23209,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90714-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418030",
+      "originalScanSha256": "8747cfb150858b3e9d74e3ed41b898acb64fdbdc16d78b68d8e2c5fb6526331e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-03",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-app-pg2277.htm",
+      "scope": "official domestic policy briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The White House briefing describes Hurricane Andrew recovery assistance, including plans for faster SBA loan processing than customary and distributing initial checks. It is not evidence that particular loans were disbursed."
+    },
+    {
+      "id": "nara-470418294-direct-supplement-gregg-petersmeyer-points-of-light-ceremony-memo",
+      "path": "assets/documents/1993-01-07-gregg-petersmeyer-points-of-light-ceremony-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "24",
+      "derivativeToOriginalPhysicalPages": [
+        24
+      ],
+      "sha256": "1cf7dbd4cec6052601afee6cff9e78731c3faa37d43587883daabca1978705e3",
+      "size": 17347,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1993-01-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2249.htm",
+      "scope": "official volunteer service briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Petersmeyer reports confirmations from 47 states as of January 7, before the final confirmations and January 14 ceremony. Bush's handwritten response is retained."
+    },
+    {
+      "id": "nara-470418294-direct-supplement-presidents-council-physical-fitness-sports-briefing",
+      "path": "assets/documents/1993-01-08-presidents-council-physical-fitness-sports-briefing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "19",
+      "derivativeToOriginalPhysicalPages": [
+        19
+      ],
+      "sha256": "d4637b2974ad2f228a6361bc812a0723136c91a2d3792a9b5cc781bacff32f7b",
+      "size": 16812,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1993/41-bpr-ootp-daily_files-90748-001.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418294",
+      "originalScanSha256": "fc773ee12a8d123f21d1627069cb6efd3c6c8b6ae7c2fc04803ce0f0f6f70873",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1993-01-11",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official administrative meeting briefing",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The revised briefing describes the proposed final meeting on January 11 and notes council chairman Arnold Schwarzenegger's inability to attend. The other version names him among participants; neither briefing alone establishes actual attendance."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "9f6747d41e9808c587848a78b99a35e1d5e4fa212ba86c3e6e4b9d09e3b51af0",
+    "assets/documents/1991-12-04-nam-executive-committee-event-briefing-nara.pdf": "b2ddcd394171c48c6e1d1a66a9fea26c9c6abc9ee611476eb5e785d0e589550b",
+    "assets/documents/1991-12-05-nam-executive-committee-proposed-talking-points-nara.pdf": "8f31306fc56af2bb24be41a56fbe2ceb1821064b402beac2a9810ca40e87ba5a",
+    "assets/documents/1991-12-04-porter-memo-nam-executive-committee-nara.pdf": "a809e96c1e52d26b3fd36f127287b1401d56ad4d2e43164111c739eb01d3a15d",
+    "assets/documents/1992-04-09-farrar-bush-resignation-ustr-chief-of-staff-nara.pdf": "25ee6a7d08be15ee2f3be12973d8f3d7e0e82b3945acf4d19d99470b4d6729d1",
+    "assets/documents/1992-04-28-bush-farrar-resignation-acceptance-nara.pdf": "c809165ecc35494cd39dfba17ac3bdc994d1723c012a495f3b2b9f191be8a18a",
+    "assets/documents/1992-05-30-scowcroft-bush-unced-camp-david-briefing-nara.pdf": "f498e00b6e289813ec1d9d1bf3d172c3356587e2d0c4f1b667ccc7f1dfab7a97",
+    "assets/documents/1992-06-01-unced-camp-david-briefing-proposed-talking-points-nara.pdf": "a83e8335f3dc0f1a2eca9a1e74ebcc74b7826db84ac8839032a5806557ad7ce6",
+    "assets/documents/1992-09-02-meeting-with-administrator-saiki-sba-disaster-assistance-nara.pdf": "e5f2133afa628c0b7c4ebfbda83be9012467680816f9096227f4d48116c28fd8",
+    "assets/documents/1993-01-07-gregg-petersmeyer-points-of-light-ceremony-memo-nara.pdf": "1cf7dbd4cec6052601afee6cff9e78731c3faa37d43587883daabca1978705e3",
+    "assets/documents/1993-01-08-presidents-council-physical-fitness-sports-briefing-nara.pdf": "d4637b2974ad2f228a6361bc812a0723136c91a2d3792a9b5cc781bacff32f7b",
+    "assets/documents/1991-12-1993-01-economic-environmental-memoranda-checksums.tsv": "46a1ded6cd6155c2ffe26060ad4ec9eb3f1f61ecf475052e9fa7fc6bb68ef989"
+  },
+  "change": "Ten complete distinct historical official records; 16 original physical leaves. December 1991 manufacturing economic briefing, talking points and Porter trade memorandum; April 1992 Farrar resignation and Bush acceptance; May UNCED negotiating position and June proposed talking points; September hurricane disaster assistance briefing; January Points of Light and physical fitness meeting preparations. All prior PDF paths and original source routes preserved.",
+  "countDefinition": "Verified standalone PDF paths; may include distinct source editions or repackaged copies, not a unique historical-document total.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 415,
+    "priorUniqueExactLocators": 413,
+    "currentPathsWithParseableExactLocators": 425,
+    "currentUniqueExactLocators": 423,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
