@@ -1,0 +1,223 @@
+{
+  "commit": "6b76e7f12fe9c5a5c82327db1e6fa06ef3f3d427",
+  "tree": "2faa3c7b66390f60988d24eabfd79a516819b394",
+  "count": 1199,
+  "totalPdfBytes": 77992723,
+  "sha256": "6d07b84ac2d7e74b495811efd84df46f9424fc2c88938729037b9df778237ca4",
+  "preservedPriorPdfCount": 1189,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/6b76e7f12fe9c5a5c82327db1e6fa06ef3f3d427",
+  "archiveZipBytes": 75526182,
+  "archiveZipObservedSha256": "070941731cdded4ac2bcff36d7619eca5f55bd3432ff647584d533d97c5eafd8",
+  "previousLiveCount": 1189,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 12,
+  "records": [
+    {
+      "id": "nara-470417565-direct-leaf-treasury-investment-tax-allowance",
+      "path": "assets/documents/1992-01-28-treasury-investment-tax-allowance-nara.pdf",
+      "pages": 1,
+      "physicalPages": "89",
+      "derivativeToOriginalPhysicalPages": [
+        89
+      ],
+      "sha256": "0e8a330c715c36816a7405be9e883878bc93d680162997ce19a1bbb281bcfd5d",
+      "size": 34767,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury described a proposed additional first-year depreciation allowance of 15 percent for newly acquired equipment, with specified eligibility and in-service dates."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-amt-depreciation",
+      "path": "assets/documents/1992-01-28-treasury-amt-depreciation-nara.pdf",
+      "pages": 1,
+      "physicalPages": "90",
+      "derivativeToOriginalPhysicalPages": [
+        90
+      ],
+      "sha256": "3362b887b1f5cf0ab94523edb392a08fcb4a516bb3ae0a689b64c8c4fbc2ea9d",
+      "size": 30244,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury described the proposed repeal of the adjusted-current-earnings depreciation adjustment for newly placed equipment."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-targeted-jobs-tax-credit",
+      "path": "assets/documents/1992-01-28-treasury-targeted-jobs-tax-credit-nara.pdf",
+      "pages": 1,
+      "physicalPages": "91",
+      "derivativeToOriginalPhysicalPages": [
+        91
+      ],
+      "sha256": "1ede7ad0c8f557bd1a762adef4fa8f46f078989a9a8c5e4d7de351fa7ea213dd",
+      "size": 18596,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The administration proposed a one-year extension through 1993; the fact sheet describes the existing elective credit for qualifying first-year wages."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-enterprise-zones",
+      "path": "assets/documents/1992-01-28-treasury-enterprise-zones-nara.pdf",
+      "pages": 2,
+      "physicalPages": "92-93",
+      "derivativeToOriginalPhysicalPages": [
+        92,
+        93
+      ],
+      "sha256": "2c19105aae97a253c739ebe865d1a9a46b7a7bc37b1d29ef5cda817c4eb48631",
+      "size": 64386,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The Treasury fact sheet outlines proposed federal tax incentives and the phased selection of up to 50 designated zones, at least one-third rural."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-tax-free-mass-transit-benefits",
+      "path": "assets/documents/1992-01-28-treasury-tax-free-mass-transit-benefits-nara.pdf",
+      "pages": 1,
+      "physicalPages": "94",
+      "derivativeToOriginalPhysicalPages": [
+        94
+      ],
+      "sha256": "4958923b982d16c095b2af60860098af1344cbc2722e86ec48b43ca3ceeb0fee",
+      "size": 14090,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The president proposed raising the monthly tax-free mass transit benefit from $21 to $60, citing congestion, energy conservation and emissions."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-permanent-research-experimentation-credit",
+      "path": "assets/documents/1992-01-28-treasury-permanent-research-experimentation-credit-nara.pdf",
+      "pages": 2,
+      "physicalPages": "96-97",
+      "derivativeToOriginalPhysicalPages": [
+        96,
+        97
+      ],
+      "sha256": "ea8e7628ab871b4f039e292b083eda2067e672272b2d7fba8ed2b822d3242aa1",
+      "size": 54303,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury outlined the proposal to make permanent the 20-percent research credit otherwise expiring at the end of 1992, and distinguished the forecast effects from actual expenditures."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-first-time-homebuyers",
+      "path": "assets/documents/1992-01-28-treasury-first-time-homebuyers-nara.pdf",
+      "pages": 1,
+      "physicalPages": "101",
+      "derivativeToOriginalPhysicalPages": [
+        101
+      ],
+      "sha256": "75ccd604134ab3ac72ef06d9c75f539f1bde63821f51cf7ebc296126f5bf6c08",
+      "size": 36806,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury discussed a proposed individual income-tax credit for first-time homebuyers as part of the president's housing and economic recovery program."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-low-income-housing-credit",
+      "path": "assets/documents/1992-01-28-treasury-low-income-housing-credit-nara.pdf",
+      "pages": 1,
+      "physicalPages": "104",
+      "derivativeToOriginalPhysicalPages": [
+        104
+      ],
+      "sha256": "25b6a8f6a15910c377dbbacd6e30bf28748985c40e7c9a5e8c730c0c7b065994",
+      "size": 21503,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The fact sheet describes proposed renewal of the low-income housing tax credit, its private investment rationale and federal allocation framework."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-student-loan-interest",
+      "path": "assets/documents/1992-01-28-treasury-student-loan-interest-nara.pdf",
+      "pages": 1,
+      "physicalPages": "107",
+      "derivativeToOriginalPhysicalPages": [
+        107
+      ],
+      "sha256": "7d7712f216308c68408328231da903a5e45f3ad04e7348c61586ca337ebb0b7f",
+      "size": 13360,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury outlined a proposed deduction for interest paid on student loans, explaining the effect on education financing and new labor-market entrants."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-treasury-unemployment-benefits",
+      "path": "assets/documents/1992-01-28-treasury-unemployment-benefits-nara.pdf",
+      "pages": 1,
+      "physicalPages": "108",
+      "derivativeToOriginalPhysicalPages": [
+        108
+      ],
+      "sha256": "8b2bb914cc1dd8ef4499899377521c701e5810af49acfa8e576916fc3f48f065",
+      "size": 13195,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Treasury News — complete named historical policy fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Treasury described a proposal to extend emergency unemployment compensation for workers affected by the recession, distinguishing the request from enacted benefits."
+    }
+  ],
+  "canonicalPagesVerification": "Pending exact anonymous canonical index/file readbacks; five bounded connection timeouts. Pages workflow 51488185217 completed successfully. Immutable archive and all exact changed paths independently verified.",
+  "change": "Ten complete individually titled Treasury News constituent historical policy fact sheets within the January 28, 1992 growth-plan release (TOC physical p81), NARA NAID470417565. All 12 source leaves reproduce exact scan boundaries, original printed pages 9–14,16–17,21,24,27–28. Each complete for its own section, not the full collection. Proposal/forecast status retained. All prior bytes and routes preserved."
+}
