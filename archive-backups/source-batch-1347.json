@@ -1,0 +1,269 @@
+{
+  "commit": "08002d729375b53847c740222fe366f796c81075",
+  "tree": "3f8216e8071c02c36f4d9198d8f916ff8d5b6884",
+  "count": 1347,
+  "totalPdfBytes": 89160176,
+  "sha256": "d4a1eec0abf7ec44b09b6ea0174cea4cc30a8b2fceed4390e5615aec6855e683",
+  "preservedPriorPdfCount": 1337,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/08002d729375b53847c740222fe366f796c81075",
+  "archiveZipBytes": 85508369,
+  "archiveZipObservedSha256": "98ae9c8ee42e4fee23eed229811be97387df389ec6093bc0a3b1f2ca842b91b4",
+  "previousLiveCount": 1337,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 10,
+  "records": [
+    {
+      "id": "nara-470417649-direct-leaf-brady-steeltech-remarks-staffing",
+      "path": "assets/documents/1992-03-13-brady-steeltech-remarks-staffing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "3",
+      "derivativeToOriginalPhysicalPages": [
+        3
+      ],
+      "sha256": "ed3c2966638eaaf310f8ae5b0b178f143a0cbfcc2566148116b815ff85ac2699",
+      "size": 200175,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90661-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417649",
+      "originalScanSha256": "bc6b2ea67111ae460ee9781d28291b864d51a976555b13d9011119d8014fff9d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-16",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staffing memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The Staff Secretary records forwarding the proposed March 16 Steeltech remarks to the President and marks informational distribution to senior White House officials. The form establishes administrative routing rather than delivery of the speech."
+    },
+    {
+      "id": "nara-470417649-direct-supplement-secretary-brady-call-note",
+      "path": "assets/documents/1992-03-12-secretary-brady-call-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "56",
+      "derivativeToOriginalPhysicalPages": [
+        56
+      ],
+      "sha256": "c835ba19576b4145b7aa358f33433808617ebd40ef686e52bdae72304879017f",
+      "size": 5625,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90661-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417649",
+      "originalScanSha256": "bc6b2ea67111ae460ee9781d28291b864d51a976555b13d9011119d8014fff9d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-03-16",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staff call note",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The note records Treasury Secretary Nicholas Brady's request to speak with the President, with a subsequent handwritten notation about material brought after the call. It records a request and follow-up notation, not a transcript or detailed readout."
+    },
+    {
+      "id": "nara-470417566-direct-leaf-urban-families-commission-nlc-officials-list",
+      "path": "assets/documents/1992-01-30-urban-families-commission-nlc-officials-list-nara.pdf",
+      "pages": 1,
+      "physicalPages": "10",
+      "derivativeToOriginalPhysicalPages": [
+        10
+      ],
+      "sha256": "becd0c3b85c2f41ddee78a247435d6e0a2d1985cfac30c3a5746eb7be257974e",
+      "size": 18726,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417566",
+      "originalScanSha256": "992c3bfd721ab6c4114bb2467101311e806050a07141a76691e299ee334da660",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential correspondence enclosure (undated; transmitted January 30, 1992)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The undated list identifies city officials and their National League of Cities roles. It accompanies the January 30 presidential letter to Governor Ashcroft as a suggested source of advice, not a formal list of commission members."
+    },
+    {
+      "id": "nara-470417566-direct-leaf-strauss-urban-families-commission-call-note",
+      "path": "assets/documents/1992-01-29-strauss-urban-families-commission-call-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "19",
+      "derivativeToOriginalPhysicalPages": [
+        19
+      ],
+      "sha256": "8453014ba52b50d0f8d8b6e82b2150c38f2310dc76e3f60469e9bfa5be384206",
+      "size": 130370,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417566",
+      "originalScanSha256": "992c3bfd721ab6c4114bb2467101311e806050a07141a76691e299ee334da660",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staff note",
+      "registryAction": "separate from previously grouped record",
+      "summary": "A White House note records that former Dallas mayor Annette Strauss called to thank the President for her appointment and expressed readiness to work on the commission. The note uses an informal commission name; the formal title appears in Bush's separately filed official correspondence."
+    },
+    {
+      "id": "nara-470417810-direct-supplement-rebuild-la-commerce-eda-grant-note",
+      "path": "assets/documents/1992-06-01-rebuild-la-commerce-eda-grant-note-nara.pdf",
+      "pages": 1,
+      "physicalPages": "81",
+      "derivativeToOriginalPhysicalPages": [
+        81
+      ],
+      "sha256": "d4ba0a3119617ac5d3e03a6a57e5de2fb1fd2a31859d721febd3153dbcabadb1",
+      "size": 22134,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90684-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417810",
+      "originalScanSha256": "c5a33ed5229ac742debb1706564e4d28017549de75aaaa01d33bf7ecc7a042a7",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-06-01",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House domestic economic policy note (undated; seen June 1, 1992)",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The handwritten note reports that Commerce decided to provide an Economic Development Administration grant of $3 million for Rebuild L.A. operating expenses and planned a later announcement. This is a contemporaneous report of a decision, not proof of disbursement or an announcement."
+    },
+    {
+      "id": "nara-470417718-direct-leaf-bush-darman-gray-regulatory-paperwork-query",
+      "path": "assets/documents/1992-04-20-bush-darman-gray-regulatory-paperwork-query-nara.pdf",
+      "pages": 1,
+      "physicalPages": "46",
+      "derivativeToOriginalPhysicalPages": [
+        46
+      ],
+      "sha256": "aa7e24794aa12100b4d9399e84f1d915f64897f86cb6a7d7df2a7097b15111cb",
+      "size": 131227,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90671-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417718",
+      "originalScanSha256": "8cd5d92220082e16ba1bd27fe866769baa1b9b3c0ab3ad3a2aa9dc44fe7b1091",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-04-20",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential regulatory administration inquiry",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush asks Darman and Gray to verify the highlighted figures in accompanying reading material; later staff notes trace pending follow-up and record that Darman had discussed the issue with the President. The query is not proof the figures are correct."
+    },
+    {
+      "id": "nara-470418248-direct-leaf-zoellick-sunkist-citrus-marketing-order-memo",
+      "path": "assets/documents/1992-12-14-zoellick-sunkist-citrus-marketing-order-memo-nara.pdf",
+      "pages": 1,
+      "physicalPages": "18",
+      "derivativeToOriginalPhysicalPages": [
+        18
+      ],
+      "sha256": "426aa5bcc1a010afc25b24a85e87284068283b622dd9b90195539d45856437cf",
+      "size": 14581,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90742-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418248",
+      "originalScanSha256": "2e08e51599e90c61e226d5046708f47d46cf5628052f3c04fddddd41752d39c1",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-14",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House agricultural policy memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Zoellick reports returning Sunkist president Russ Hanlin's call about maintaining citrus marketing orders and describes Secretary Madigan's stated intention to act on a waiver. The memo reports conversations and intended action, not independently confirmed implementation."
+    },
+    {
+      "id": "nara-470418117-direct-leaf-brady-port-new-orleans-remarks-staffing",
+      "path": "assets/documents/1992-10-07-brady-port-new-orleans-remarks-staffing-nara.pdf",
+      "pages": 1,
+      "physicalPages": "89",
+      "derivativeToOriginalPhysicalPages": [
+        89
+      ],
+      "sha256": "18e398ea5353cc47600ad8644461a44577599225933a49917aeb01e58744e666",
+      "size": 203739,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90726-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418117",
+      "originalScanSha256": "305ff58b13914e87770898eb0d181f96417fc189b43f884a0fbf062c1eec7cf6",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-08",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official White House staffing memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The staff secretary records forwarding the proposed October 8 presidential welcome remarks at the Port of New Orleans and identifies offices receiving informational copies. The form is evidence of administrative routing, not delivery or agreement."
+    },
+    {
+      "id": "nara-470417985-direct-leaf-madigan-bush-agricultural-economic-claims",
+      "path": "assets/documents/1992-08-10-madigan-bush-agricultural-economic-claims-nara.pdf",
+      "pages": 1,
+      "physicalPages": "20",
+      "derivativeToOriginalPhysicalPages": [
+        20
+      ],
+      "sha256": "2d527f4e833d949b6026c0047d2bd0db9d9c2466f50dec937ca3fa91f3035c97",
+      "size": 34139,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90707-007.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417985",
+      "originalScanSha256": "90d2d37c932b23af8971834e50528a4addcc14bfe1625c801eb98baca6197186",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-17",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official cabinet-level agricultural economic correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Madigan reports agricultural economic figures he has cited in public remarks, including changes in farm debt, farm income and trade with Canada. Bush's handwritten comments indicate an interest in retaining these figures for reference. They are the secretary's contemporaneous claims, not independently verified statistics."
+    },
+    {
+      "id": "nara-470418006-direct-supplement-president-baker-ethanol-recusal-memorandum",
+      "path": "assets/documents/1992-08-24-president-baker-ethanol-recusal-memorandum-nara.pdf",
+      "pages": 1,
+      "physicalPages": "44",
+      "derivativeToOriginalPhysicalPages": [
+        44
+      ],
+      "sha256": "7115465a1ef46b9353f001b3eba30ecc17d8ce237f7ce2d9836b2b9d0124cfda",
+      "size": 26729,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90710-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418006",
+      "originalScanSha256": "37c1661288ad2e6a25e9790c0e091b1bb4427f30958512c1064cf5f02ce44735",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-25",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": null,
+      "scope": "official presidential energy policy memorandum",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush notes Baker's recusal from energy matters, asks him to identify someone to handle the ethanol dispute and describes his intention to share the documentation with Boyden Gray. It records delegation deliberations, not a resolution or any final ethanol policy."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "01fd2be7641696cc71fab3a455896eac2d25289ce3f4ef05c47adab337689b94",
+    "assets/documents/1992-03-13-brady-steeltech-remarks-staffing-nara.pdf": "ed3c2966638eaaf310f8ae5b0b178f143a0cbfcc2566148116b815ff85ac2699",
+    "assets/documents/1992-03-12-secretary-brady-call-note-nara.pdf": "c835ba19576b4145b7aa358f33433808617ebd40ef686e52bdae72304879017f",
+    "assets/documents/1992-01-30-urban-families-commission-nlc-officials-list-nara.pdf": "becd0c3b85c2f41ddee78a247435d6e0a2d1985cfac30c3a5746eb7be257974e",
+    "assets/documents/1992-01-29-strauss-urban-families-commission-call-note-nara.pdf": "8453014ba52b50d0f8d8b6e82b2150c38f2310dc76e3f60469e9bfa5be384206",
+    "assets/documents/1992-06-01-rebuild-la-commerce-eda-grant-note-nara.pdf": "d4ba0a3119617ac5d3e03a6a57e5de2fb1fd2a31859d721febd3153dbcabadb1",
+    "assets/documents/1992-04-20-bush-darman-gray-regulatory-paperwork-query-nara.pdf": "aa7e24794aa12100b4d9399e84f1d915f64897f86cb6a7d7df2a7097b15111cb",
+    "assets/documents/1992-12-14-zoellick-sunkist-citrus-marketing-order-memo-nara.pdf": "426aa5bcc1a010afc25b24a85e87284068283b622dd9b90195539d45856437cf",
+    "assets/documents/1992-10-07-brady-port-new-orleans-remarks-staffing-nara.pdf": "18e398ea5353cc47600ad8644461a44577599225933a49917aeb01e58744e666",
+    "assets/documents/1992-08-10-madigan-bush-agricultural-economic-claims-nara.pdf": "2d527f4e833d949b6026c0047d2bd0db9d9c2466f50dec937ca3fa91f3035c97",
+    "assets/documents/1992-08-24-president-baker-ethanol-recusal-memorandum-nara.pdf": "7115465a1ef46b9353f001b3eba30ecc17d8ce237f7ce2d9836b2b9d0124cfda",
+    "assets/documents/1992-01-29-domestic-policy-correspondence-checksums.tsv": "59a6be649b988623a06bc856a16b1260d323f6f7783eb110c224a950fb9713fa"
+  },
+  "change": "Ten distinct complete public official NARA administrative and domestic policy records, 10 source folios; prior bytes and original folder routes preserved.",
+  "locatorAudit": {
+    "parseableExactLocatorPaths": 485,
+    "uniqueExactLocatorKeys": 483,
+    "legacyAliasGroups": 2,
+    "newAliasGroups": 0,
+    "newOverlappingLocatorRanges": 0,
+    "note": "Standalone PDF paths are not a count of unique historical documents. Two previously verified legacy aliases are preserved; exact locators were checked against all previously parsed ranges."
+  },
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 475,
+    "priorUniqueExactLocators": 473,
+    "currentPathsWithParseableExactLocators": 485,
+    "currentUniqueExactLocators": 483,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. Ten new exact locator keys are distinct and disjoint from every prior parsed physical interval; no new aliases."
+  }
+}
