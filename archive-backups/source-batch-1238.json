@@ -1,0 +1,223 @@
+{
+  "commit": "0f70e4f5f47907124d935d62c078813d6a0bce97",
+  "tree": "5e439cf1c5edef2225997743bbb4e2ff2d369ffe",
+  "count": 1238,
+  "totalPdfBytes": 79794870,
+  "sha256": "dda0b740a5c7c3770056276a0bd42fd08e05f837c2866166482fda9959140903",
+  "preservedPriorPdfCount": 1229,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 11,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/0f70e4f5f47907124d935d62c078813d6a0bce97",
+  "archiveZipBytes": 77306148,
+  "archiveZipObservedSha256": "298f971a7a730e53c79d5fb3b09194cd01ad5ff6887350e4f929319233f124d4",
+  "previousLiveCount": 1229,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 9,
+  "extractedPhysicalFolios": 19,
+  "records": [
+    {
+      "id": "nara-470417989-direct-supplement-daily-point-light-bethlehem-house-first-copy",
+      "path": "assets/documents/1992-08-18-daily-point-light-bethlehem-house-first-copy-nara.pdf",
+      "pages": 1,
+      "physicalPages": "96",
+      "derivativeToOriginalPhysicalPages": [
+        96
+      ],
+      "sha256": "658f42881481be8d54a21f5f9b863d12c9f60a41fec4fd0a990a5c5254978cd8",
+      "size": 35377,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90708-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417989",
+      "originalScanSha256": "0367ab13042f44f390a1eb097ba6351457d1213db161db74d395ef829a4b79fc",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-18",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete historical official civic recognition release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush recognized volunteers at the Bethlehem House Project, Redlands, California, for community shelter and assistance."
+    },
+    {
+      "id": "nara-470418094-direct-supplement-daily-point-of-light-holy-angels",
+      "path": "assets/documents/1992-09-29-daily-point-of-light-holy-angels-nara.pdf",
+      "pages": 1,
+      "physicalPages": "20",
+      "derivativeToOriginalPhysicalPages": [
+        20
+      ],
+      "sha256": "3ef8ba1576ef020a51915f4892222a6e3b9277fa3ae581dfefb3696ea800c35a",
+      "size": 41933,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90722-009.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418094",
+      "originalScanSha256": "72ac272aa1fdf99f39bc37f2773bcb77ed097ff28d0a54bf18287fbc2809fb7b",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-09-29",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete historical official civic recognition release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The volunteers of Holy Angels, Belmont, North Carolina, were recognized as the 907th Daily Point of Light for community care and companionship."
+    },
+    {
+      "id": "nara-470418143-direct-supplement-daily-point-of-light-mobile-aids-support-services",
+      "path": "assets/documents/1992-10-20-daily-point-of-light-mobile-aids-support-services-nara.pdf",
+      "pages": 1,
+      "physicalPages": "83",
+      "derivativeToOriginalPhysicalPages": [
+        83
+      ],
+      "sha256": "7ea599c248edc41614a33d412435c43ba9d5dc5049e3a5ffe79d130b39bb49ef",
+      "size": 37059,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90729-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418143",
+      "originalScanSha256": "64a719d2d8a7a5c8b1f1894caad4ab7a63f0842739a929dc42118c5fdc7aca86",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-20",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete historical official civic recognition release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "Bush recognized the volunteers of Mobile AIDS Support Services, Mobile, Alabama, as the 928th Daily Point of Light for community health care and support."
+    },
+    {
+      "id": "nara-470418120-direct-supplement-daily-point-of-light-920-dorothy-william-pahl",
+      "path": "assets/documents/1992-10-09-daily-point-of-light-920-dorothy-william-pahl-nara.pdf",
+      "pages": 1,
+      "physicalPages": "7",
+      "derivativeToOriginalPhysicalPages": [
+        7
+      ],
+      "sha256": "b810741ee1cbd1320b4e7c1b075a2c4196d424a3087f09e653022c575564793e",
+      "size": 35328,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90726-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418120",
+      "originalScanSha256": "a69845b068bf882ec0a3a4f6475f3764047d64f041293fceab27cf987ff2b548",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-09",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete historical official civic recognition release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The White House announced recognition of Dorothy and William Pahl, Bridgeport, Ohio, for volunteer assistance in their community."
+    },
+    {
+      "id": "nara-470418120-direct-supplement-daily-point-of-light-918-grace-hiddleson",
+      "path": "assets/documents/1992-10-09-daily-point-of-light-918-grace-hiddleson-nara.pdf",
+      "pages": 1,
+      "physicalPages": "8",
+      "derivativeToOriginalPhysicalPages": [
+        8
+      ],
+      "sha256": "e890358949f9d508ed4845a3a31abf3af33e0958ca695f9aa6ca39cb238c0655",
+      "size": 31946,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90726-005.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418120",
+      "originalScanSha256": "a69845b068bf882ec0a3a4f6475f3764047d64f041293fceab27cf987ff2b548",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-10-09",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete historical official civic recognition release",
+      "registryAction": "upgrade existing index entry",
+      "summary": "The White House announced recognition of Grace Hiddleson, Woodland, California, for community volunteer nursing and related services."
+    },
+    {
+      "id": "nara-470417253-direct-leaf-fitzwater-secretary-baker-return-middle-east",
+      "path": "assets/documents/1991-07-15-fitzwater-secretary-baker-return-middle-east-nara.pdf",
+      "pages": 1,
+      "physicalPages": "75",
+      "derivativeToOriginalPhysicalPages": [
+        75
+      ],
+      "sha256": "c9fecdbf6dfab2527386261035526dc583dd642608f01e30c98eea57c8801f5c",
+      "size": 22963,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1991/41-bpr-ootp-daily_files-90609-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417253",
+      "originalScanSha256": "a0a2b3c323f578057efaf1184f49c819cbd4e77d241268bbc799d82745bf7791",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1991-07-15",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete historical official diplomatic statement",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Fitzwater announced Bush had asked Secretary Baker to return to the Middle East after the G7 summit to continue diplomatic efforts toward a conference."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-fy1993-budget-growth-agenda-overview",
+      "path": "assets/documents/1992-01-29-fy1993-budget-growth-agenda-overview-nara.pdf",
+      "pages": 5,
+      "physicalPages": "23-27",
+      "derivativeToOriginalPhysicalPages": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "sha256": "c9e94ed61b3a5459c706ca8597b99877cd34da14b405085e3698ce960284cb87",
+      "size": 125694,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical economic fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The budget fact sheet presented proposed short-term and longer-term measures to stimulate growth, connecting executive actions with tax, spending and other policy recommendations."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-fy1993-budget-investment-families-homebuyers",
+      "path": "assets/documents/1992-01-29-fy1993-budget-investment-families-homebuyers-nara.pdf",
+      "pages": 5,
+      "physicalPages": "28-32",
+      "derivativeToOriginalPhysicalPages": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "sha256": "774afd5bf4aeb3e5a3c2dc654800dcb442a06707cb07c2895992253f84b88894",
+      "size": 174050,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical economic fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Administration proposals for investment, family and housing incentives were outlined in the FY 1993 budget release."
+    },
+    {
+      "id": "nara-470417565-direct-leaf-fy1993-budget-transportation-infrastructure",
+      "path": "assets/documents/1992-01-29-fy1993-budget-transportation-infrastructure-nara.pdf",
+      "pages": 3,
+      "physicalPages": "53-55",
+      "derivativeToOriginalPhysicalPages": [
+        53,
+        54,
+        55
+      ],
+      "sha256": "88c32c9c2e83f9db805ffd8d123521d9c972ca2bb471914e0c983111b84ea999",
+      "size": 86644,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90649-003.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417565",
+      "originalScanSha256": "1e231b2b422c72a8b438a6185220be954c6f4a43130d1810934290cae765214d",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-01-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical economic fact sheet",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The budget fact sheet summarized proposed infrastructure funding and transportation policy measures."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "af2dc1082660d60aff2defafac95473e18fcba098d33515e1e64d99e3914b876",
+    "assets/documents/1992-08-18-daily-point-light-bethlehem-house-first-copy-nara.pdf": "658f42881481be8d54a21f5f9b863d12c9f60a41fec4fd0a990a5c5254978cd8",
+    "assets/documents/1992-09-29-daily-point-of-light-holy-angels-nara.pdf": "3ef8ba1576ef020a51915f4892222a6e3b9277fa3ae581dfefb3696ea800c35a",
+    "assets/documents/1992-10-20-daily-point-of-light-mobile-aids-support-services-nara.pdf": "7ea599c248edc41614a33d412435c43ba9d5dc5049e3a5ffe79d130b39bb49ef",
+    "assets/documents/1992-10-09-daily-point-of-light-920-dorothy-william-pahl-nara.pdf": "b810741ee1cbd1320b4e7c1b075a2c4196d424a3087f09e653022c575564793e",
+    "assets/documents/1992-10-09-daily-point-of-light-918-grace-hiddleson-nara.pdf": "e890358949f9d508ed4845a3a31abf3af33e0958ca695f9aa6ca39cb238c0655",
+    "assets/documents/1991-07-15-fitzwater-secretary-baker-return-middle-east-nara.pdf": "c9fecdbf6dfab2527386261035526dc583dd642608f01e30c98eea57c8801f5c",
+    "assets/documents/1992-01-29-fy1993-budget-growth-agenda-overview-nara.pdf": "c9e94ed61b3a5459c706ca8597b99877cd34da14b405085e3698ce960284cb87",
+    "assets/documents/1992-01-29-fy1993-budget-investment-families-homebuyers-nara.pdf": "774afd5bf4aeb3e5a3c2dc654800dcb442a06707cb07c2895992253f84b88894",
+    "assets/documents/1992-01-29-fy1993-budget-transportation-infrastructure-nara.pdf": "88c32c9c2e83f9db805ffd8d123521d9c972ca2bb471914e0c983111b84ea999",
+    "assets/documents/1991-1992-official-releases-civic-budget-checksums.tsv": "e8cc6a4154647b4af3218aab860b2cb31f672f3d6890f72e2ecfcf5dc2ce7685"
+  },
+  "change": "Nine exact original official 1991-1992 White House civic and diplomatic releases and fiscal fact sheets, 19 physical folios. Embargo and filing dates distinct. Five existing entries upgraded, four exact standalone records separately itemized; duplicate Bethlehem House copy excluded; no internal schedules or private correspondence copied. All prior bytes and routes preserved."
+}
