@@ -1,0 +1,237 @@
+{
+  "commit": "c2c1b94d8b062f2b84cc429378e26881d9a969ad",
+  "tree": "b6b115de73dcbd9738521a2a565e73e072a97ce6",
+  "count": 1257,
+  "totalPdfBytes": 80610414,
+  "sha256": "2d38098c3e51e6e4c18ae4efdc52c39e0464f3b867c6a9681e538d02229892d3",
+  "preservedPriorPdfCount": 1247,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 12,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/c2c1b94d8b062f2b84cc429378e26881d9a969ad",
+  "archiveZipBytes": 78072273,
+  "archiveZipObservedSha256": "baa2cce41a12dc3a04ff45c409347d7705ce82bc4897101986fed9a5711b45b6",
+  "previousLiveCount": 1247,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 10,
+  "extractedPhysicalFolios": 13,
+  "records": [
+    {
+      "id": "nara-470417991-direct-leaf-fitzwater-cabinet-changes-kemp-filing-copy",
+      "path": "assets/documents/1992-08-19-fitzwater-cabinet-changes-kemp-filing-copy-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "6356be7269c980632650c5d7804035b994a642634a94313a3fa847e26d3dbad8",
+      "size": 182218,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90708-006.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470417991",
+      "originalScanSha256": "dba7ed4291447f883db8e4a0aa392d817e1561091f5d97c34390021bdc9f9503",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-08-19",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1376.htm",
+      "scope": "Complete historical public official administrative statement",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The White House clarified Bush’s remarks on possible routine second-term Cabinet changes and said he had not singled out Secretary Jack Kemp."
+    },
+    {
+      "id": "nara-470418212-direct-leaf-fitzwater-yeltsin-reform-call-facsimile",
+      "path": "assets/documents/1992-11-30-fitzwater-yeltsin-reform-call-facsimile-nara.pdf",
+      "pages": 1,
+      "physicalPages": "2",
+      "derivativeToOriginalPhysicalPages": [
+        2
+      ],
+      "sha256": "4e0961cdfb86be58242fb52bfd1da1574744065bb6001189d0cdb0575805229e",
+      "size": 24696,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90738-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418212",
+      "originalScanSha256": "4e2b591b7b5d2335f3c7eb5aaf93043e9898c164f5cc51af7e21838af4b04d0e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-11-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2170.htm",
+      "scope": "Complete official historical diplomatic press statement",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The White House reported Bush’s reaffirmation of U.S. support for democracy and economic reform in Russia on the eve of the Russian Congress of People’s Deputies."
+    },
+    {
+      "id": "nara-470418212-direct-leaf-national-american-indian-heritage-month-1992",
+      "path": "assets/documents/1992-11-25-national-american-indian-heritage-month-1992-nara.pdf",
+      "pages": 2,
+      "physicalPages": "3-4",
+      "derivativeToOriginalPhysicalPages": [
+        3,
+        4
+      ],
+      "sha256": "b507e44ed91a75e636e50ac04db61ac76d0f238400612bb487806414aa64ac05",
+      "size": 54829,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90738-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418212",
+      "originalScanSha256": "4e2b591b7b5d2335f3c7eb5aaf93043e9898c164f5cc51af7e21838af4b04d0e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-11-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg2584.pdf",
+      "scope": "Complete official historical commemorative proclamation",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush proclaimed November 1992 as National American Indian Heritage Month and discussed the federal–tribal relationship and recent Native American language legislation."
+    },
+    {
+      "id": "nara-470418212-direct-leaf-bates-buddy-program-daily-point-of-light-969",
+      "path": "assets/documents/1992-11-30-bates-buddy-program-daily-point-of-light-969-nara.pdf",
+      "pages": 1,
+      "physicalPages": "5",
+      "derivativeToOriginalPhysicalPages": [
+        5
+      ],
+      "sha256": "de57b3ef15d93dc734e59197391da3f357d980336c0809576de32893a3bb548c",
+      "size": 30399,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90738-004.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418212",
+      "originalScanSha256": "4e2b591b7b5d2335f3c7eb5aaf93043e9898c164f5cc51af7e21838af4b04d0e",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-11-30",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete official historical civic recognition release",
+      "registryAction": "separate from previously grouped record",
+      "summary": "The White House recognized volunteers of the Bates Buddy Program, Tacoma, Washington, for mentoring elementary students."
+    },
+    {
+      "id": "nara-470418265-direct-leaf-willkie-bush-norway-whaling-pelly-recommendation",
+      "path": "assets/documents/1992-12-21-willkie-bush-norway-whaling-pelly-recommendation-nara.pdf",
+      "pages": 2,
+      "physicalPages": "42-43",
+      "derivativeToOriginalPhysicalPages": [
+        42,
+        43
+      ],
+      "sha256": "2bbb280eb3388ab6805cdfac7058418d0e17b4ea4dc4ed3fdd9ee6449f8ae22b",
+      "size": 65647,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90744-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418265",
+      "originalScanSha256": "84de37868779ff399bcf59c8571b9777e96ff275ba1c4c3a118dee6b12919215",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2213-2.htm",
+      "scope": "Complete released historical government policy letter (letter only, not enclosure set)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Willkie recommended against imposing Norwegian import sanctions at that time while urging continued diplomatic communication about commercial whaling and the International Whaling Commission."
+    },
+    {
+      "id": "nara-470418265-direct-leaf-blumenthal-bush-gsp-ethiopia-recommendation",
+      "path": "assets/documents/1992-12-22-blumenthal-bush-gsp-ethiopia-recommendation-nara.pdf",
+      "pages": 1,
+      "physicalPages": "36",
+      "derivativeToOriginalPhysicalPages": [
+        36
+      ],
+      "sha256": "d8566a9e1f898e58ec734be8d5b47f1e7b99e5d6117fb69344a62fd98440dc7e",
+      "size": 32435,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90744-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418265",
+      "originalScanSha256": "84de37868779ff399bcf59c8571b9777e96ff275ba1c4c3a118dee6b12919215",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2213.htm",
+      "scope": "Complete released historical decision memorandum (memorandum only)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Blumenthal transmitted interagency recommendations for Ethiopian GSP eligibility and a separate tariff-product change. The approval box is checked in the copy."
+    },
+    {
+      "id": "nara-470418265-direct-leaf-wonnacott-bush-november-personal-income-outlays",
+      "path": "assets/documents/1992-12-22-wonnacott-bush-november-personal-income-outlays-nara.pdf",
+      "pages": 1,
+      "physicalPages": "45",
+      "derivativeToOriginalPhysicalPages": [
+        45
+      ],
+      "sha256": "b3b0f6a82b6fb9e44580c6ff95fef0a027dd129f6d0fa142157f0733d345c345",
+      "size": 26423,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90744-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418265",
+      "originalScanSha256": "84de37868779ff399bcf59c8571b9777e96ff275ba1c4c3a118dee6b12919215",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete released historical government economic memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Wonnacott reported advance aggregate November income and consumer spending and discussed implications for fourth-quarter growth."
+    },
+    {
+      "id": "nara-470418265-direct-leaf-wonnacott-bush-november-durable-goods",
+      "path": "assets/documents/1992-12-22-wonnacott-bush-november-durable-goods-nara.pdf",
+      "pages": 1,
+      "physicalPages": "46",
+      "derivativeToOriginalPhysicalPages": [
+        46
+      ],
+      "sha256": "0fb97599f7ef941f31468f16391e122165484f6bcfeabe552767be942e3aab30",
+      "size": 29422,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90744-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418265",
+      "originalScanSha256": "84de37868779ff399bcf59c8571b9777e96ff275ba1c4c3a118dee6b12919215",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "",
+      "scope": "Complete released historical government economic memorandum",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Wonnacott reported advance aggregate November durable-goods orders and shipments, distinguishing order changes, shipments and nondefense capital-goods investment."
+    },
+    {
+      "id": "nara-470418265-direct-leaf-blumenthal-bush-norway-pelly-certification",
+      "path": "assets/documents/1992-12-23-blumenthal-bush-norway-pelly-certification-nara.pdf",
+      "pages": 1,
+      "physicalPages": "37",
+      "derivativeToOriginalPhysicalPages": [
+        37
+      ],
+      "sha256": "bb1628dff67f34117c7974d614214f8d3a66e0913e39cc78dc26c7701066e817",
+      "size": 40559,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90744-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418265",
+      "originalScanSha256": "84de37868779ff399bcf59c8571b9777e96ff275ba1c4c3a118dee6b12919215",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2213-2.htm",
+      "scope": "Complete released historical decision memorandum (memorandum only)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Blumenthal summarized Commerce certification and recommendations against immediate sanctions, transmitting proposed letters to Congress."
+    },
+    {
+      "id": "nara-470418265-direct-leaf-bush-foley-norway-whaling-pelly-signed-letter",
+      "path": "assets/documents/1992-12-23-bush-foley-norway-whaling-pelly-signed-letter-nara.pdf",
+      "pages": 2,
+      "physicalPages": "38-39",
+      "derivativeToOriginalPhysicalPages": [
+        38,
+        39
+      ],
+      "sha256": "787f88acf0da845af60c89e5c46a92c5ea58e7841453248c4a065eb4d523908f",
+      "size": 58585,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90744-008.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418265",
+      "originalScanSha256": "84de37868779ff399bcf59c8571b9777e96ff275ba1c4c3a118dee6b12919215",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/daily-record?date=1992-12-23",
+      "officialFindingAidScope": "Source index and NARA file marker verify local ID and folder date; NARA catalog confirms NAID. The daily record is a date-level lead only.",
+      "contextualOfficialPublication": "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg2213-2.htm",
+      "scope": "Complete official historical signed congressional report letter (Foley copy)",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush reported he was not directing immediate sanctions on Norwegian products, while requesting senior-level conservation consultations."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "aaeedddd822ce14d24d1f0466c0e46df8abb9603af4356096c7174debc492c27",
+    "assets/documents/1992-08-19-fitzwater-cabinet-changes-kemp-filing-copy-nara.pdf": "6356be7269c980632650c5d7804035b994a642634a94313a3fa847e26d3dbad8",
+    "assets/documents/1992-11-30-fitzwater-yeltsin-reform-call-facsimile-nara.pdf": "4e0961cdfb86be58242fb52bfd1da1574744065bb6001189d0cdb0575805229e",
+    "assets/documents/1992-11-25-national-american-indian-heritage-month-1992-nara.pdf": "b507e44ed91a75e636e50ac04db61ac76d0f238400612bb487806414aa64ac05",
+    "assets/documents/1992-11-30-bates-buddy-program-daily-point-of-light-969-nara.pdf": "de57b3ef15d93dc734e59197391da3f357d980336c0809576de32893a3bb548c",
+    "assets/documents/1992-12-21-willkie-bush-norway-whaling-pelly-recommendation-nara.pdf": "2bbb280eb3388ab6805cdfac7058418d0e17b4ea4dc4ed3fdd9ee6449f8ae22b",
+    "assets/documents/1992-12-22-blumenthal-bush-gsp-ethiopia-recommendation-nara.pdf": "d8566a9e1f898e58ec734be8d5b47f1e7b99e5d6117fb69344a62fd98440dc7e",
+    "assets/documents/1992-12-22-wonnacott-bush-november-personal-income-outlays-nara.pdf": "b3b0f6a82b6fb9e44580c6ff95fef0a027dd129f6d0fa142157f0733d345c345",
+    "assets/documents/1992-12-22-wonnacott-bush-november-durable-goods-nara.pdf": "0fb97599f7ef941f31468f16391e122165484f6bcfeabe552767be942e3aab30",
+    "assets/documents/1992-12-23-blumenthal-bush-norway-pelly-certification-nara.pdf": "bb1628dff67f34117c7974d614214f8d3a66e0913e39cc78dc26c7701066e817",
+    "assets/documents/1992-12-23-bush-foley-norway-whaling-pelly-signed-letter-nara.pdf": "787f88acf0da845af60c89e5c46a92c5ea58e7841453248c4a065eb4d523908f",
+    "assets/documents/1992-08-11-12-government-policy-checksums.tsv": "a8b6d1f9ddfcae49f010f7a9b1e31c65fd8376b3d9e85d2c8696a117571d00e8"
+  },
+  "change": "Ten separately bounded official 1992 historical records, thirteen source folios. Cabinet clarification, Bush–Yeltsin press statement facsimile, Native American heritage proclamation, Bates Buddy recognition, Norway whaling agency and White House recommendation and signed congressional report, Ethiopia GSP decision memo, and two separate CEA economic memoranda. Duplicate same-body Quayle letter omitted, original typeset texts retained separately. All prior bytes and routes preserved."
+}
