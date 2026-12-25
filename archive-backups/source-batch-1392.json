@@ -1,0 +1,75 @@
+{
+  "commit": "21f421d6ccb71f12e8cd100fb5cec0af89adb33f",
+  "tree": "6dbfb9485f67284fb344ff288318ed38c5b4fcb4",
+  "count": 1392,
+  "totalPdfBytes": 91808770,
+  "sha256": "4a24525875b64333c1684d2106f604bfa677b538931aec72e9ad506f173966ba",
+  "preservedPriorPdfCount": 1391,
+  "originalFolderCount": 1028,
+  "pinnedExactPaths": 3,
+  "archiveZip": "https://codeload.github.com/therealjameswilson/Hang-In/zip/21f421d6ccb71f12e8cd100fb5cec0af89adb33f",
+  "archiveZipBytes": 87928427,
+  "archiveZipObservedSha256": "7f26aa7325fb949a07b4ea17fe9e49bdde9ce9dd98ee160b12c50f9aea231aa5",
+  "previousLiveCount": 1391,
+  "preservedOriginalFolderLinks": 1028,
+  "newPdfCount": 1,
+  "extractedPhysicalFolios": 2,
+  "records": [
+    {
+      "id": "nara-470418243-direct-leaf-bush-garment-willis-conover-medal-freedom-reply",
+      "path": "assets/documents/1992-12-11-bush-garment-willis-conover-medal-freedom-reply-nara.pdf",
+      "pages": 2,
+      "physicalPages": "13-14",
+      "derivativeToOriginalPhysicalPages": [
+        13,
+        14
+      ],
+      "sha256": "02c294df85de4d0ccb5b969ec3328c57d073f87fb367e289abd393b651fb3871",
+      "size": 19556,
+      "original": "https://catalog.archives.gov/medialz/presidential-libraries/bush/gb-gbpp/Pres_Daily_Files_595141/1992/41-bpr-ootp-daily_files-90742-002.pdf",
+      "sourceCatalog": "https://catalog.archives.gov/id/470418243",
+      "originalScanSha256": "db07a5d018889fb6bfd637c49b5886120a4db8cbf013638a7c8e1e559fa668be",
+      "officialFindingAid": "https://www.bush41library.gov/digital-research-room/finding-aid/george-h-w-bush-papers?full_text=Presidential+Daily+Files&page=%2C42%2C%2C0&status=",
+      "officialFindingAidScope": "Bush Library finding aid verifies folder label, local ID, and NAID; actual memo date and physical extent derive from the scanned page.",
+      "contextualOfficialPublication": null,
+      "scope": "Presidential Correspondence",
+      "registryAction": "separate from previously grouped record",
+      "summary": "Bush replies to Leonard Garment concerning Voice of America broadcaster Willis Conover, expressing regret that Conover did not make the selection and acknowledging the advocacy. This is the official outgoing presidential correspondence, not an award or evidence of a later award. The incoming private recommendation is excluded."
+    }
+  ],
+  "liveVerified": {
+    "assets/app.js": "ef2edaac8a6168e2818d12038eaabd97575fb4168e91f2f62b7b5acb881694dd",
+    "assets/documents/1992-12-11-bush-garment-willis-conover-medal-freedom-reply-nara.pdf": "02c294df85de4d0ccb5b969ec3328c57d073f87fb367e289abd393b651fb3871",
+    "assets/documents/1992-12-11-conover-medal-correspondence-checksums.tsv": "4af696263d89b15cb82eb65c0d518d3850026e7dcccd02cd05cbe6d9825d9e2a"
+  },
+  "change": "One distinct complete public official NARA presidential correspondence record, 2 source folios; prior bytes and original folder routes preserved.",
+  "sourceLocatorAudit": {
+    "method": "Parse exact physical PDF pages keyed by catalog NAID in document records and folio corrections; not a comprehensive content deduplication audit.",
+    "priorPathsWithParseableExactLocators": 529,
+    "priorUniqueExactLocators": 527,
+    "currentPathsWithParseableExactLocators": 530,
+    "currentUniqueExactLocators": 528,
+    "newExactLocatorAliases": 0,
+    "preservedAliases": [
+      {
+        "naid": "470418239",
+        "physicalPage": 103,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-november-ppi-unemployment-president",
+          "nara-470418239-direct-leaf-boskin-producer-prices-november-unemployment-claims-note"
+        ]
+      },
+      {
+        "naid": "470418239",
+        "physicalPage": 104,
+        "ids": [
+          "nara-470418239-direct-leaf-boskin-ppi-november-senior-staff",
+          "nara-470418239-direct-leaf-boskin-producer-price-indexes-november-1992-memo"
+        ]
+      }
+    ],
+    "verification": "All four legacy alias paths remain byte-identical to the previous immutable manifest; historically verified at 72/155 dpi against respectively p103/p104 of 90741-005. One new exact locator key is distinct and disjoint from every prior parsed physical interval; no new aliases."
+  },
+  "pagesWorkflowRun": 51690706632,
+  "pagesWorkflowConclusion": "success"
+}
